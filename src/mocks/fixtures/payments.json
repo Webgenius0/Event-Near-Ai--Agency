@@ -1,0 +1,1980 @@
+{
+  "payments": [
+    {
+      "id": "7001",
+      "booking_id": "1001",
+      "booking_reference": "EN-1001",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "amount": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "4242"
+      },
+      "paid_at": "2026-11-17T13:11:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7001.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7001",
+        "charge_id": "ch_mock_7001"
+      }
+    },
+    {
+      "id": "7002",
+      "booking_id": "1002",
+      "booking_reference": "EN-1002",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 13500,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "amex",
+        "last4": "0005"
+      },
+      "paid_at": "2026-11-17T00:39:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7002.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7002",
+        "charge_id": "ch_mock_7002"
+      }
+    },
+    {
+      "id": "7003",
+      "booking_id": "1003",
+      "booking_reference": "EN-1003",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 3800,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "1881"
+      },
+      "paid_at": "2026-11-17T12:04:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7003.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7003",
+        "charge_id": "ch_mock_7003"
+      }
+    },
+    {
+      "id": "7004",
+      "booking_id": "1004",
+      "booking_reference": "EN-1004",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 11400,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "1881"
+      },
+      "paid_at": "2026-11-15T15:29:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7004.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7004",
+        "charge_id": "ch_mock_7004"
+      }
+    },
+    {
+      "id": "7005",
+      "booking_id": "1005",
+      "booking_reference": "EN-1005",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "125",
+        "full_name": "Michael O'Brien",
+        "email": "michael.obrien@example.com",
+        "phone": "+12125550179",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 9000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "discover",
+        "last4": "1117"
+      },
+      "paid_at": "2026-11-16T16:59:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7005.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7005",
+        "charge_id": "ch_mock_7005"
+      }
+    },
+    {
+      "id": "7006",
+      "booking_id": "1006",
+      "booking_reference": "EN-1006",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "amount": {
+        "amount_cents": 6000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "4242"
+      },
+      "paid_at": "2026-11-13T14:19:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7006.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7006",
+        "charge_id": "ch_mock_7006"
+      }
+    },
+    {
+      "id": "7007",
+      "booking_id": "1007",
+      "booking_reference": "EN-1007",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "amex",
+        "last4": "0005"
+      },
+      "paid_at": "2026-11-11T21:44:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7007.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7007",
+        "charge_id": "ch_mock_7007"
+      }
+    },
+    {
+      "id": "7008",
+      "booking_id": "1008",
+      "booking_reference": "EN-1008",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "amount": {
+        "amount_cents": 13500,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "4242"
+      },
+      "paid_at": "2026-11-15T02:09:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7008.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7008",
+        "charge_id": "ch_mock_7008"
+      }
+    },
+    {
+      "id": "7009",
+      "booking_id": "1009",
+      "booking_reference": "EN-1009",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "1881"
+      },
+      "paid_at": "2026-11-12T15:59:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7009.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7009",
+        "charge_id": "ch_mock_7009"
+      }
+    },
+    {
+      "id": "7010",
+      "booking_id": "1010",
+      "booking_reference": "EN-1010",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "amount": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "release_pending",
+      "release_status": "pending",
+      "card": {
+        "brand": "visa",
+        "last4": "4242"
+      },
+      "paid_at": "2026-11-08T14:59:00Z",
+      "release": {
+        "id": "7601",
+        "payment_id": "7010",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "amount": {
+          "amount_cents": 8400,
+          "currency": "USD"
+        },
+        "eligible_at": null,
+        "released_at": null,
+        "reversed_amount": null,
+        "failure_reason": null,
+        "stripe_transfer_id": null,
+        "status": "pending"
+      },
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7010.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7010",
+        "charge_id": "ch_mock_7010"
+      }
+    },
+    {
+      "id": "7011",
+      "booking_id": "1011",
+      "booking_reference": "EN-1011",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 13500,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "released",
+      "release_status": "released",
+      "card": {
+        "brand": "amex",
+        "last4": "0005"
+      },
+      "paid_at": "2026-11-02T13:59:00Z",
+      "release": {
+        "id": "7602",
+        "payment_id": "7011",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "amount": {
+          "amount_cents": 13500,
+          "currency": "USD"
+        },
+        "eligible_at": "2026-11-08T17:57:00Z",
+        "released_at": "2026-11-10T17:57:00Z",
+        "reversed_amount": null,
+        "failure_reason": null,
+        "stripe_transfer_id": "tr_mock_7011",
+        "status": "released"
+      },
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7011.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7011",
+        "charge_id": "ch_mock_7011"
+      }
+    },
+    {
+      "id": "7012",
+      "booking_id": "1012",
+      "booking_reference": "EN-1012",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 11400,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "released",
+      "release_status": "released",
+      "card": {
+        "brand": "visa",
+        "last4": "1881"
+      },
+      "paid_at": "2026-10-30T21:59:00Z",
+      "release": {
+        "id": "7603",
+        "payment_id": "7012",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "amount": {
+          "amount_cents": 11400,
+          "currency": "USD"
+        },
+        "eligible_at": "2026-11-05T16:57:00Z",
+        "released_at": "2026-11-07T16:57:00Z",
+        "reversed_amount": null,
+        "failure_reason": null,
+        "stripe_transfer_id": "tr_mock_7012",
+        "status": "released"
+      },
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7012.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7012",
+        "charge_id": "ch_mock_7012"
+      }
+    },
+    {
+      "id": "7013",
+      "booking_id": "1013",
+      "booking_reference": "EN-1013",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "125",
+        "full_name": "Michael O'Brien",
+        "email": "michael.obrien@example.com",
+        "phone": "+12125550179",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 9000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "disputed",
+      "release_status": "pending",
+      "card": {
+        "brand": "discover",
+        "last4": "1117"
+      },
+      "paid_at": "2026-11-06T14:59:00Z",
+      "release": {
+        "id": "7604",
+        "payment_id": "7013",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "amount": {
+          "amount_cents": 9000,
+          "currency": "USD"
+        },
+        "eligible_at": null,
+        "released_at": null,
+        "reversed_amount": null,
+        "failure_reason": null,
+        "stripe_transfer_id": null,
+        "status": "pending"
+      },
+      "refunds": [],
+      "disputes": [
+        {
+          "id": "7801",
+          "payment_id": "7013",
+          "booking_id": "1013",
+          "booking_reference": "EN-1013",
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "amount": {
+            "amount_cents": 9000,
+            "currency": "USD"
+          },
+          "reason": "product_not_received",
+          "status": "needs_response",
+          "evidence_due_by": "2026-11-24T04:59:00Z",
+          "opened_at": "2026-11-16T17:00:00Z",
+          "closed_at": null,
+          "stripe_dispute_id": "dp_mock_7013"
+        }
+      ],
+      "receipt_url": "https://media.mock.invalid/receipts/7013.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7013",
+        "charge_id": "ch_mock_7013"
+      }
+    },
+    {
+      "id": "7014",
+      "booking_id": "1014",
+      "booking_reference": "EN-1014",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "amount": {
+        "amount_cents": 6000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "disputed",
+      "release_status": "reversed",
+      "card": {
+        "brand": "visa",
+        "last4": "4242"
+      },
+      "paid_at": "2026-10-23T13:59:00Z",
+      "release": {
+        "id": "7605",
+        "payment_id": "7014",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "amount": {
+          "amount_cents": 6000,
+          "currency": "USD"
+        },
+        "eligible_at": "2026-10-28T20:27:00Z",
+        "released_at": "2026-10-30T20:27:00Z",
+        "reversed_amount": {
+          "amount_cents": 6000,
+          "currency": "USD"
+        },
+        "failure_reason": null,
+        "stripe_transfer_id": "tr_mock_7014",
+        "status": "reversed"
+      },
+      "refunds": [],
+      "disputes": [
+        {
+          "id": "7802",
+          "payment_id": "7014",
+          "booking_id": "1014",
+          "booking_reference": "EN-1014",
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "amount": {
+            "amount_cents": 6000,
+            "currency": "USD"
+          },
+          "reason": "fraudulent",
+          "status": "lost",
+          "evidence_due_by": "2026-11-11T04:59:00Z",
+          "opened_at": "2026-11-03T17:00:00Z",
+          "closed_at": "2026-11-14T17:00:00Z",
+          "stripe_dispute_id": "dp_mock_7014"
+        }
+      ],
+      "receipt_url": "https://media.mock.invalid/receipts/7014.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7014",
+        "charge_id": "ch_mock_7014"
+      }
+    },
+    {
+      "id": "7015",
+      "booking_id": "1015",
+      "booking_reference": "EN-1015",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 3800,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "release_pending",
+      "release_status": "failed",
+      "card": {
+        "brand": "amex",
+        "last4": "0005"
+      },
+      "paid_at": "2026-11-09T21:59:00Z",
+      "release": {
+        "id": "7606",
+        "payment_id": "7015",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "amount": {
+          "amount_cents": 3800,
+          "currency": "USD"
+        },
+        "eligible_at": "2026-11-13T16:57:00Z",
+        "released_at": null,
+        "reversed_amount": null,
+        "failure_reason": "The Stripe transfer was rejected because the charge funds were not available yet. Operations will retry the release.",
+        "stripe_transfer_id": null,
+        "status": "failed"
+      },
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7015.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7015",
+        "charge_id": "ch_mock_7015"
+      }
+    },
+    {
+      "id": "7016",
+      "booking_id": "1016",
+      "booking_reference": "EN-1016",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 4000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "release_pending",
+      "release_status": "pending",
+      "card": {
+        "brand": "visa",
+        "last4": "1881"
+      },
+      "paid_at": "2026-11-10T14:29:00Z",
+      "release": {
+        "id": "7607",
+        "payment_id": "7016",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "amount": {
+          "amount_cents": 4000,
+          "currency": "USD"
+        },
+        "eligible_at": null,
+        "released_at": null,
+        "reversed_amount": null,
+        "failure_reason": null,
+        "stripe_transfer_id": null,
+        "status": "pending"
+      },
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7016.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7016",
+        "charge_id": "ch_mock_7016"
+      }
+    },
+    {
+      "id": "7017",
+      "booking_id": "1017",
+      "booking_reference": "EN-1017",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "125",
+        "full_name": "Michael O'Brien",
+        "email": "michael.obrien@example.com",
+        "phone": "+12125550179",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 18000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 18000,
+        "currency": "USD"
+      },
+      "status": "refunded",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "discover",
+        "last4": "1117"
+      },
+      "paid_at": "2026-11-16T13:59:00Z",
+      "release": null,
+      "refunds": [
+        {
+          "id": "7501",
+          "payment_id": "7017",
+          "booking_id": "1017",
+          "booking_reference": "EN-1017",
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "amount": {
+            "amount_cents": 18000,
+            "currency": "USD"
+          },
+          "reason": "booking_declined",
+          "reason_note": null,
+          "status": "succeeded",
+          "created_at": "2026-11-16T18:18:00Z",
+          "stripe_refund_id": "re_mock_7017"
+        }
+      ],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7017.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7017",
+        "charge_id": "ch_mock_7017"
+      }
+    },
+    {
+      "id": "7018",
+      "booking_id": "1018",
+      "booking_reference": "EN-1018",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "amount": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "status": "refunded",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "4242"
+      },
+      "paid_at": "2026-11-03T14:59:00Z",
+      "release": null,
+      "refunds": [
+        {
+          "id": "7502",
+          "payment_id": "7018",
+          "booking_id": "1018",
+          "booking_reference": "EN-1018",
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "amount": {
+            "amount_cents": 8400,
+            "currency": "USD"
+          },
+          "reason": "booking_cancelled",
+          "reason_note": null,
+          "status": "succeeded",
+          "created_at": "2026-11-10T23:34:00Z",
+          "stripe_refund_id": "re_mock_7018"
+        }
+      ],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7018.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7018",
+        "charge_id": "ch_mock_7018"
+      }
+    },
+    {
+      "id": "7019",
+      "booking_id": "1019",
+      "booking_reference": "EN-1019",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 11400,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 11400,
+        "currency": "USD"
+      },
+      "status": "refunded",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "amex",
+        "last4": "0005"
+      },
+      "paid_at": "2026-11-11T16:59:00Z",
+      "release": null,
+      "refunds": [
+        {
+          "id": "7503",
+          "payment_id": "7019",
+          "booking_id": "1019",
+          "booking_reference": "EN-1019",
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "amount": {
+            "amount_cents": 11400,
+            "currency": "USD"
+          },
+          "reason": "booking_cancelled",
+          "reason_note": null,
+          "status": "succeeded",
+          "created_at": "2026-11-16T20:24:00Z",
+          "stripe_refund_id": "re_mock_7019"
+        }
+      ],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7019.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7019",
+        "charge_id": "ch_mock_7019"
+      }
+    },
+    {
+      "id": "7020",
+      "booking_id": "1020",
+      "booking_reference": "EN-1020",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 3800,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 1900,
+        "currency": "USD"
+      },
+      "status": "partially_refunded",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "1881"
+      },
+      "paid_at": "2026-11-11T12:59:00Z",
+      "release": null,
+      "refunds": [
+        {
+          "id": "7504",
+          "payment_id": "7020",
+          "booking_id": "1020",
+          "booking_reference": "EN-1020",
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "amount": {
+            "amount_cents": 1900,
+            "currency": "USD"
+          },
+          "reason": "booking_cancelled",
+          "reason_note": "Cancelled less than 24 hours before the visit — 50% refunded under the demo cancellation policy.",
+          "status": "succeeded",
+          "created_at": "2026-11-16T12:19:00Z",
+          "stripe_refund_id": "re_mock_7020"
+        }
+      ],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7020.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7020",
+        "charge_id": "ch_mock_7020"
+      }
+    },
+    {
+      "id": "7021",
+      "booking_id": "1021",
+      "booking_reference": "EN-1021",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "125",
+        "full_name": "Michael O'Brien",
+        "email": "michael.obrien@example.com",
+        "phone": "+12125550179",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "status": "refunded",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "discover",
+        "last4": "1117"
+      },
+      "paid_at": "2026-11-10T12:59:00Z",
+      "release": null,
+      "refunds": [
+        {
+          "id": "7505",
+          "payment_id": "7021",
+          "booking_id": "1021",
+          "booking_reference": "EN-1021",
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "amount": {
+            "amount_cents": 8400,
+            "currency": "USD"
+          },
+          "reason": "booking_expired",
+          "reason_note": null,
+          "status": "succeeded",
+          "created_at": "2026-11-13T13:04:00Z",
+          "stripe_refund_id": "re_mock_7021"
+        }
+      ],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7021.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7021",
+        "charge_id": "ch_mock_7021"
+      }
+    },
+    {
+      "id": "7022",
+      "booking_id": "1022",
+      "booking_reference": "EN-1022",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "amount": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "released",
+      "release_status": "released",
+      "card": {
+        "brand": "visa",
+        "last4": "4242"
+      },
+      "paid_at": "2026-10-12T13:59:00Z",
+      "release": {
+        "id": "7608",
+        "payment_id": "7022",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "amount": {
+          "amount_cents": 8400,
+          "currency": "USD"
+        },
+        "eligible_at": "2026-10-18T19:57:00Z",
+        "released_at": "2026-10-20T19:57:00Z",
+        "reversed_amount": null,
+        "failure_reason": null,
+        "stripe_transfer_id": "tr_mock_7022",
+        "status": "released"
+      },
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7022.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7022",
+        "charge_id": "ch_mock_7022"
+      }
+    },
+    {
+      "id": "7023",
+      "booking_id": "1023",
+      "booking_reference": "EN-1023",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 6000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "released",
+      "release_status": "released",
+      "card": {
+        "brand": "amex",
+        "last4": "0005"
+      },
+      "paid_at": "2026-10-28T13:59:00Z",
+      "release": {
+        "id": "7609",
+        "payment_id": "7023",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "amount": {
+          "amount_cents": 6000,
+          "currency": "USD"
+        },
+        "eligible_at": "2026-11-02T21:27:00Z",
+        "released_at": "2026-11-04T21:27:00Z",
+        "reversed_amount": null,
+        "failure_reason": null,
+        "stripe_transfer_id": "tr_mock_7023",
+        "status": "released"
+      },
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7023.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7023",
+        "charge_id": "ch_mock_7023"
+      }
+    },
+    {
+      "id": "7024",
+      "booking_id": "1024",
+      "booking_reference": "EN-1024",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "125",
+        "full_name": "Michael O'Brien",
+        "email": "michael.obrien@example.com",
+        "phone": "+12125550179",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 3800,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "discover",
+        "last4": "1117"
+      },
+      "paid_at": "2026-11-15T18:59:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7024.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7024",
+        "charge_id": "ch_mock_7024"
+      }
+    },
+    {
+      "id": "7025",
+      "booking_id": "1025",
+      "booking_reference": "EN-1025",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 7600,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "disputed",
+      "release_status": "released",
+      "card": {
+        "brand": "visa",
+        "last4": "1881"
+      },
+      "paid_at": "2026-11-01T14:59:00Z",
+      "release": {
+        "id": "7610",
+        "payment_id": "7025",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "amount": {
+          "amount_cents": 7600,
+          "currency": "USD"
+        },
+        "eligible_at": "2026-11-07T16:57:00Z",
+        "released_at": "2026-11-09T16:57:00Z",
+        "reversed_amount": null,
+        "failure_reason": null,
+        "stripe_transfer_id": "tr_mock_7025",
+        "status": "released"
+      },
+      "refunds": [],
+      "disputes": [
+        {
+          "id": "7803",
+          "payment_id": "7025",
+          "booking_id": "1025",
+          "booking_reference": "EN-1025",
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "amount": {
+            "amount_cents": 7600,
+            "currency": "USD"
+          },
+          "reason": "duplicate",
+          "status": "under_review",
+          "evidence_due_by": "2026-11-17T04:59:00Z",
+          "opened_at": "2026-11-13T17:00:00Z",
+          "closed_at": null,
+          "stripe_dispute_id": "dp_mock_7025"
+        }
+      ],
+      "receipt_url": "https://media.mock.invalid/receipts/7025.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7025",
+        "charge_id": "ch_mock_7025"
+      }
+    },
+    {
+      "id": "7026",
+      "booking_id": "1031",
+      "booking_reference": "EN-1031",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 7200,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "5556"
+      },
+      "paid_at": "2026-11-17T11:49:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7026.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7026",
+        "charge_id": "ch_mock_7026"
+      }
+    },
+    {
+      "id": "7027",
+      "booking_id": "1032",
+      "booking_reference": "EN-1032",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "family": {
+        "id": "129",
+        "full_name": "Kevin Lau",
+        "email": "kevin.lau@example.com",
+        "phone": "+12125550188",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 12000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": null,
+      "paid_at": "2026-11-16T15:59:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7027.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7027",
+        "charge_id": "ch_mock_7027"
+      }
+    },
+    {
+      "id": "7028",
+      "booking_id": "1033",
+      "booking_reference": "EN-1033",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "family": {
+        "id": "129",
+        "full_name": "Kevin Lau",
+        "email": "kevin.lau@example.com",
+        "phone": "+12125550188",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 7200,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": null,
+      "paid_at": "2026-11-14T19:59:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7028.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7028",
+        "charge_id": "ch_mock_7028"
+      }
+    },
+    {
+      "id": "7029",
+      "booking_id": "1034",
+      "booking_reference": "EN-1034",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 7000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "5556"
+      },
+      "paid_at": "2026-11-13T14:59:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7029.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7029",
+        "charge_id": "ch_mock_7029"
+      }
+    },
+    {
+      "id": "7030",
+      "booking_id": "1035",
+      "booking_reference": "EN-1035",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 12000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "release_pending",
+      "release_status": "pending",
+      "card": {
+        "brand": "visa",
+        "last4": "5556"
+      },
+      "paid_at": "2026-11-07T14:59:00Z",
+      "release": {
+        "id": "7611",
+        "payment_id": "7030",
+        "agency": {
+          "id": "12",
+          "name": "Lotus Bridge Companions",
+          "logo_url": "https://media.mock.invalid/logos/12.png"
+        },
+        "amount": {
+          "amount_cents": 12000,
+          "currency": "USD"
+        },
+        "eligible_at": null,
+        "released_at": null,
+        "reversed_amount": null,
+        "failure_reason": "Waiting for the agency's Stripe account to enable payouts.",
+        "stripe_transfer_id": null,
+        "status": "pending"
+      },
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7030.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7030",
+        "charge_id": "ch_mock_7030"
+      }
+    },
+    {
+      "id": "7031",
+      "booking_id": "1036",
+      "booking_reference": "EN-1036",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "family": {
+        "id": "129",
+        "full_name": "Kevin Lau",
+        "email": "kevin.lau@example.com",
+        "phone": "+12125550188",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 7000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "release_pending",
+      "release_status": "pending",
+      "card": null,
+      "paid_at": "2026-11-05T14:59:00Z",
+      "release": {
+        "id": "7612",
+        "payment_id": "7031",
+        "agency": {
+          "id": "12",
+          "name": "Lotus Bridge Companions",
+          "logo_url": "https://media.mock.invalid/logos/12.png"
+        },
+        "amount": {
+          "amount_cents": 7000,
+          "currency": "USD"
+        },
+        "eligible_at": null,
+        "released_at": null,
+        "reversed_amount": null,
+        "failure_reason": "Waiting for the agency's Stripe account to enable payouts.",
+        "stripe_transfer_id": null,
+        "status": "pending"
+      },
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7031.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7031",
+        "charge_id": "ch_mock_7031"
+      }
+    },
+    {
+      "id": "7032",
+      "booking_id": "1037",
+      "booking_reference": "EN-1037",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 7000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 7000,
+        "currency": "USD"
+      },
+      "status": "refunded",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "5556"
+      },
+      "paid_at": "2026-11-15T13:59:00Z",
+      "release": null,
+      "refunds": [
+        {
+          "id": "7506",
+          "payment_id": "7032",
+          "booking_id": "1037",
+          "booking_reference": "EN-1037",
+          "agency": {
+            "id": "12",
+            "name": "Lotus Bridge Companions",
+            "logo_url": "https://media.mock.invalid/logos/12.png"
+          },
+          "amount": {
+            "amount_cents": 7000,
+            "currency": "USD"
+          },
+          "reason": "booking_declined",
+          "reason_note": null,
+          "status": "succeeded",
+          "created_at": "2026-11-15T21:43:00Z",
+          "stripe_refund_id": "re_mock_7032"
+        }
+      ],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7032.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7032",
+        "charge_id": "ch_mock_7032"
+      }
+    },
+    {
+      "id": "7033",
+      "booking_id": "1038",
+      "booking_reference": "EN-1038",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "family": {
+        "id": "129",
+        "full_name": "Kevin Lau",
+        "email": "kevin.lau@example.com",
+        "phone": "+12125550188",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 3600,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 3600,
+        "currency": "USD"
+      },
+      "status": "refunded",
+      "release_status": "not_eligible",
+      "card": null,
+      "paid_at": "2026-11-11T13:59:00Z",
+      "release": null,
+      "refunds": [
+        {
+          "id": "7507",
+          "payment_id": "7033",
+          "booking_id": "1038",
+          "booking_reference": "EN-1038",
+          "agency": {
+            "id": "12",
+            "name": "Lotus Bridge Companions",
+            "logo_url": "https://media.mock.invalid/logos/12.png"
+          },
+          "amount": {
+            "amount_cents": 3600,
+            "currency": "USD"
+          },
+          "reason": "booking_expired",
+          "reason_note": null,
+          "status": "succeeded",
+          "created_at": "2026-11-14T14:04:00Z",
+          "stripe_refund_id": "re_mock_7033"
+        }
+      ],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7033.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7033",
+        "charge_id": "ch_mock_7033"
+      }
+    },
+    {
+      "id": "7034",
+      "booking_id": "1039",
+      "booking_reference": "EN-1039",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 3500,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "refunded",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "5556"
+      },
+      "paid_at": "2026-11-14T14:59:00Z",
+      "release": null,
+      "refunds": [
+        {
+          "id": "7508",
+          "payment_id": "7034",
+          "booking_id": "1039",
+          "booking_reference": "EN-1039",
+          "agency": {
+            "id": "12",
+            "name": "Lotus Bridge Companions",
+            "logo_url": "https://media.mock.invalid/logos/12.png"
+          },
+          "amount": {
+            "amount_cents": 3500,
+            "currency": "USD"
+          },
+          "reason": "booking_cancelled",
+          "reason_note": null,
+          "status": "pending",
+          "created_at": "2026-11-17T01:04:00Z",
+          "stripe_refund_id": "re_mock_7034"
+        }
+      ],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7034.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7034",
+        "charge_id": "ch_mock_7034"
+      }
+    },
+    {
+      "id": "7035",
+      "booking_id": "1040",
+      "booking_reference": "EN-1040",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 7000,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "paid_held",
+      "release_status": "not_eligible",
+      "card": {
+        "brand": "visa",
+        "last4": "5556"
+      },
+      "paid_at": "2026-11-15T16:29:00Z",
+      "release": null,
+      "refunds": [],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7035.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7035",
+        "charge_id": "ch_mock_7035"
+      }
+    },
+    {
+      "id": "7036",
+      "booking_id": "1045",
+      "booking_reference": "EN-1045",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "family": {
+        "id": "130",
+        "full_name": "Marcus Johnson",
+        "email": "marcus.johnson@example.com",
+        "phone": "+12125550189",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 8800,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 0,
+        "currency": "USD"
+      },
+      "status": "released",
+      "release_status": "released",
+      "card": null,
+      "paid_at": "2026-10-03T13:59:00Z",
+      "release": {
+        "id": "7613",
+        "payment_id": "7036",
+        "agency": {
+          "id": "15",
+          "name": "Chelsea Evergreen Companions",
+          "logo_url": null
+        },
+        "amount": {
+          "amount_cents": 8800,
+          "currency": "USD"
+        },
+        "eligible_at": "2026-10-08T16:57:00Z",
+        "released_at": "2026-10-10T16:57:00Z",
+        "reversed_amount": null,
+        "failure_reason": null,
+        "stripe_transfer_id": "tr_mock_7036",
+        "status": "released"
+      },
+      "refunds": [],
+      "disputes": [
+        {
+          "id": "7804",
+          "payment_id": "7036",
+          "booking_id": "1045",
+          "booking_reference": "EN-1045",
+          "agency": {
+            "id": "15",
+            "name": "Chelsea Evergreen Companions",
+            "logo_url": null
+          },
+          "amount": {
+            "amount_cents": 8800,
+            "currency": "USD"
+          },
+          "reason": "product_unacceptable",
+          "status": "won",
+          "evidence_due_by": "2026-10-26T03:59:00Z",
+          "opened_at": "2026-10-18T16:00:00Z",
+          "closed_at": "2026-11-05T17:00:00Z",
+          "stripe_dispute_id": "dp_mock_7036"
+        }
+      ],
+      "receipt_url": "https://media.mock.invalid/receipts/7036.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7036",
+        "charge_id": "ch_mock_7036"
+      }
+    },
+    {
+      "id": "7037",
+      "booking_id": "1046",
+      "booking_reference": "EN-1046",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "family": {
+        "id": "130",
+        "full_name": "Marcus Johnson",
+        "email": "marcus.johnson@example.com",
+        "phone": "+12125550189",
+        "avatar_url": null
+      },
+      "amount": {
+        "amount_cents": 8200,
+        "currency": "USD"
+      },
+      "refunded_amount": {
+        "amount_cents": 8200,
+        "currency": "USD"
+      },
+      "status": "refunded",
+      "release_status": "not_eligible",
+      "card": null,
+      "paid_at": "2026-11-05T14:59:00Z",
+      "release": null,
+      "refunds": [
+        {
+          "id": "7509",
+          "payment_id": "7037",
+          "booking_id": "1046",
+          "booking_reference": "EN-1046",
+          "agency": {
+            "id": "15",
+            "name": "Chelsea Evergreen Companions",
+            "logo_url": null
+          },
+          "amount": {
+            "amount_cents": 8200,
+            "currency": "USD"
+          },
+          "reason": "booking_cancelled",
+          "reason_note": null,
+          "status": "succeeded",
+          "created_at": "2026-11-09T15:04:00Z",
+          "stripe_refund_id": "re_mock_7037"
+        }
+      ],
+      "disputes": [],
+      "receipt_url": "https://media.mock.invalid/receipts/7037.pdf",
+      "stripe": {
+        "payment_intent_id": "pi_mock_7037",
+        "charge_id": "ch_mock_7037"
+      }
+    }
+  ]
+}

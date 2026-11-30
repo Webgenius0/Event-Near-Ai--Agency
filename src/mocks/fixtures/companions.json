@@ -1,0 +1,2435 @@
+{
+  "companions": [
+    {
+      "id": "141",
+      "full_name": "Mei Lin",
+      "display_name": "Mei L.",
+      "email": "mei.lin@example.com",
+      "phone": "+19175550141",
+      "avatar_url": "https://media.mock.invalid/avatars/141.jpg",
+      "bio": "I grew up in Chinatown helping my grandmother with her shopping and her stories. I love long conversations, calligraphy and slow walks by the river.",
+      "experience": "Six years as a companion for older adults in Manhattan, including weekly visits with Mandarin and Cantonese speakers.",
+      "years_experience": 6,
+      "skills": [
+        "Conversation & reminiscence",
+        "Calligraphy",
+        "Walks & light exercise",
+        "Grocery shopping"
+      ],
+      "languages": [
+        "en",
+        "zh-Hans",
+        "yue"
+      ],
+      "qualifications": [
+        "CPR & First Aid (American Red Cross)",
+        "NYC Aging volunteer training"
+      ],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "status": "active"
+        },
+        {
+          "agency": {
+            "id": "12",
+            "name": "Lotus Bridge Companions",
+            "logo_url": "https://media.mock.invalid/logos/12.png"
+          },
+          "status": "active"
+        }
+      ],
+      "created_at": "2025-03-20T15:00:00Z"
+    },
+    {
+      "id": "142",
+      "full_name": "Daniel Okafor",
+      "display_name": "Daniel O.",
+      "email": "daniel.okafor@example.com",
+      "phone": "+19175550142",
+      "avatar_url": "https://media.mock.invalid/avatars/142.jpg",
+      "bio": "Former high-school history teacher who now spends his days playing chess, telling stories and running errands with the people he visits.",
+      "experience": "Four years with Hudson Care Companions and two with Lotus Bridge Companions, focused on errands, home organizing and appointment escorts.",
+      "years_experience": 6,
+      "skills": [
+        "Chess & board games",
+        "Errands",
+        "Home organizing",
+        "Appointment escort"
+      ],
+      "languages": [
+        "en",
+        "yo"
+      ],
+      "qualifications": [
+        "CPR & First Aid (American Heart Association)"
+      ],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "status": "active"
+        },
+        {
+          "agency": {
+            "id": "12",
+            "name": "Lotus Bridge Companions",
+            "logo_url": "https://media.mock.invalid/logos/12.png"
+          },
+          "status": "active"
+        }
+      ],
+      "created_at": "2025-03-22T15:00:00Z"
+    },
+    {
+      "id": "143",
+      "full_name": "Rosa Delgado",
+      "display_name": "Rosa D.",
+      "email": "rosa.delgado@example.com",
+      "phone": "+19175550143",
+      "avatar_url": "https://media.mock.invalid/avatars/143.jpg",
+      "bio": "Warm and practical — I enjoy cooking together, windowsill gardening and Spanish-language telenovelas.",
+      "experience": "Eight years helping older adults on the Upper East Side with meals, light housekeeping and good company.",
+      "years_experience": 8,
+      "skills": [
+        "Meal preparation help",
+        "Light housekeeping",
+        "Spanish conversation",
+        "Windowsill gardening"
+      ],
+      "languages": [
+        "en",
+        "es"
+      ],
+      "qualifications": [
+        "NYC Food Protection Certificate"
+      ],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "status": "active"
+        },
+        {
+          "agency": {
+            "id": "12",
+            "name": "Lotus Bridge Companions",
+            "logo_url": "https://media.mock.invalid/logos/12.png"
+          },
+          "status": "invited"
+        }
+      ],
+      "created_at": "2025-04-02T15:00:00Z"
+    },
+    {
+      "id": "144",
+      "full_name": "Thomas Brennan",
+      "display_name": "Thomas B.",
+      "email": "thomas.brennan@example.com",
+      "phone": "+19175550144",
+      "avatar_url": "https://media.mock.invalid/avatars/144.jpg",
+      "bio": "Retired MTA conductor who knows every museum bench and park path in Manhattan.",
+      "experience": "Three years leading outings to museums, parks and community events.",
+      "years_experience": 3,
+      "skills": [
+        "Museum & park outings",
+        "Subway & bus navigation",
+        "Photography"
+      ],
+      "languages": [
+        "en"
+      ],
+      "qualifications": [
+        "CPR & First Aid (American Red Cross)"
+      ],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "status": "active"
+        }
+      ],
+      "created_at": "2025-04-10T15:00:00Z"
+    },
+    {
+      "id": "145",
+      "full_name": "Aisha Rahman",
+      "display_name": "Aisha R.",
+      "email": "aisha.rahman@example.com",
+      "phone": "+19175550145",
+      "avatar_url": "https://media.mock.invalid/avatars/145.jpg",
+      "bio": "Patient and cheerful; I love crossword puzzles, reading aloud and Bengali home cooking.",
+      "experience": "Five years of companionship visits, including memory-friendly activities such as photo albums and music.",
+      "years_experience": 5,
+      "skills": [
+        "Reading aloud",
+        "Crossword puzzles",
+        "Music & singing",
+        "Photo-album reminiscence"
+      ],
+      "languages": [
+        "en",
+        "bn"
+      ],
+      "qualifications": [
+        "Dementia Friends awareness session",
+        "CPR & First Aid (American Red Cross)"
+      ],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "status": "active"
+        }
+      ],
+      "created_at": "2025-05-06T15:00:00Z"
+    },
+    {
+      "id": "146",
+      "full_name": "Kevin Park",
+      "display_name": "Kevin P.",
+      "email": "kevin.park@example.com",
+      "phone": "+19175550146",
+      "avatar_url": "https://media.mock.invalid/avatars/146.jpg",
+      "bio": "Tech-friendly companion who enjoys setting up video calls with grandchildren and exploring the city’s parks.",
+      "experience": "Two years as a companion; previously a retail tech-support associate.",
+      "years_experience": 2,
+      "skills": [
+        "Video calls & smartphones",
+        "Park walks",
+        "Errands"
+      ],
+      "languages": [
+        "en",
+        "ko"
+      ],
+      "qualifications": [
+        "CPR & First Aid (American Red Cross)"
+      ],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "status": "active"
+        }
+      ],
+      "created_at": "2025-06-15T15:00:00Z"
+    },
+    {
+      "id": "147",
+      "full_name": "Naomi Feldman",
+      "display_name": "Naomi F.",
+      "email": "naomi.feldman@example.com",
+      "phone": "+19175550147",
+      "avatar_url": "https://media.mock.invalid/avatars/147.jpg",
+      "bio": "Former librarian who loves book clubs, knitting and a good cup of tea.",
+      "experience": "Seven years of weekly visits with older adults on the Upper West Side.",
+      "years_experience": 7,
+      "skills": [
+        "Book discussions",
+        "Knitting",
+        "Letter writing"
+      ],
+      "languages": [
+        "en",
+        "he"
+      ],
+      "qualifications": [],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "status": "active"
+        }
+      ],
+      "created_at": "2025-06-20T15:00:00Z"
+    },
+    {
+      "id": "148",
+      "full_name": "Luis Ortega",
+      "display_name": "Luis O.",
+      "email": "luis.ortega@example.com",
+      "phone": "+19175550148",
+      "avatar_url": "https://media.mock.invalid/avatars/148.jpg",
+      "bio": "Easygoing companion who enjoys baseball, dominoes and walks in Central Park.",
+      "experience": "Three years of companionship visits in Midtown and Hell's Kitchen.",
+      "years_experience": 3,
+      "skills": [
+        "Dominoes",
+        "Baseball talk",
+        "Park walks"
+      ],
+      "languages": [
+        "en",
+        "es"
+      ],
+      "qualifications": [
+        "CPR & First Aid (American Red Cross)"
+      ],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "status": "suspended"
+        }
+      ],
+      "created_at": "2025-07-01T15:00:00Z"
+    },
+    {
+      "id": "149",
+      "full_name": "Priya Shah",
+      "display_name": "Priya S.",
+      "email": "priya.shah@example.com",
+      "phone": "+19175550149",
+      "avatar_url": null,
+      "bio": "",
+      "experience": "",
+      "years_experience": null,
+      "skills": [],
+      "languages": [
+        "en",
+        "hi",
+        "gu"
+      ],
+      "qualifications": [],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "status": "active"
+        }
+      ],
+      "created_at": "2026-11-10T16:05:00Z"
+    },
+    {
+      "id": "150",
+      "full_name": "Wen Zhao",
+      "display_name": "Wen Z.",
+      "email": "wen.zhao@example.com",
+      "phone": "+19175550150",
+      "avatar_url": "https://media.mock.invalid/avatars/150.jpg",
+      "bio": "I teach tai chi in Columbus Park on weekends and love sharing tea and conversation in Mandarin or Cantonese.",
+      "experience": "Nine years supporting older adults in Chinatown and Two Bridges.",
+      "years_experience": 9,
+      "skills": [
+        "Tai chi",
+        "Mandarin & Cantonese conversation",
+        "Market errands",
+        "Mahjong"
+      ],
+      "languages": [
+        "zh-Hans",
+        "yue",
+        "en"
+      ],
+      "qualifications": [
+        "CPR & First Aid (American Red Cross)",
+        "Tai Chi for Arthritis instructor"
+      ],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "12",
+            "name": "Lotus Bridge Companions",
+            "logo_url": "https://media.mock.invalid/logos/12.png"
+          },
+          "status": "active"
+        }
+      ],
+      "created_at": "2025-08-25T15:00:00Z"
+    },
+    {
+      "id": "151",
+      "full_name": "Hui Fang Wu",
+      "display_name": "Hui Fang W.",
+      "email": "huifang.wu@example.com",
+      "phone": "+19175550151",
+      "avatar_url": "https://media.mock.invalid/avatars/151.jpg",
+      "bio": "Cheerful and organized. I enjoy mahjong, Cantonese opera and helping with weekly shopping lists.",
+      "experience": "Four years of community-center outings and home visits.",
+      "years_experience": 4,
+      "skills": [
+        "Mahjong",
+        "Cantonese opera",
+        "Shopping lists & errands"
+      ],
+      "languages": [
+        "yue",
+        "zh-Hans",
+        "en"
+      ],
+      "qualifications": [],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "12",
+            "name": "Lotus Bridge Companions",
+            "logo_url": "https://media.mock.invalid/logos/12.png"
+          },
+          "status": "active"
+        }
+      ],
+      "created_at": "2025-09-02T15:00:00Z"
+    },
+    {
+      "id": "152",
+      "full_name": "Jian Li",
+      "display_name": "Jian L.",
+      "email": "jian.li@example.com",
+      "phone": "+19175550152",
+      "avatar_url": "https://media.mock.invalid/avatars/152.jpg",
+      "bio": "Calm companion who enjoys xiangqi and calligraphy.",
+      "experience": "Two years with Lotus Bridge Companions.",
+      "years_experience": 2,
+      "skills": [
+        "Xiangqi",
+        "Calligraphy"
+      ],
+      "languages": [
+        "zh-Hans",
+        "en"
+      ],
+      "qualifications": [],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "12",
+            "name": "Lotus Bridge Companions",
+            "logo_url": "https://media.mock.invalid/logos/12.png"
+          },
+          "status": "inactive"
+        }
+      ],
+      "created_at": "2025-09-10T15:00:00Z"
+    },
+    {
+      "id": "153",
+      "full_name": "Patrick Moore",
+      "display_name": "Patrick M.",
+      "email": "patrick.moore@example.com",
+      "phone": "+19175550153",
+      "avatar_url": "https://media.mock.invalid/avatars/153.jpg",
+      "bio": "Art lover and long-time Chelsea resident; gallery walks are my favorite visits.",
+      "experience": "Five years of outings on the West Side.",
+      "years_experience": 5,
+      "skills": [
+        "Gallery visits",
+        "High Line walks"
+      ],
+      "languages": [
+        "en"
+      ],
+      "qualifications": [
+        "CPR & First Aid (American Red Cross)"
+      ],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "15",
+            "name": "Chelsea Evergreen Companions",
+            "logo_url": null
+          },
+          "status": "active"
+        }
+      ],
+      "created_at": "2025-05-15T15:00:00Z"
+    },
+    {
+      "id": "154",
+      "full_name": "Grace Adeyemi",
+      "display_name": "Grace A.",
+      "email": "grace.adeyemi@example.com",
+      "phone": "+19175550154",
+      "avatar_url": "https://media.mock.invalid/avatars/154.jpg",
+      "bio": "Gentle companion who enjoys gospel music, baking and good conversation.",
+      "experience": "Three years of home companionship visits.",
+      "years_experience": 3,
+      "skills": [
+        "Baking together",
+        "Gospel music",
+        "Conversation"
+      ],
+      "languages": [
+        "en",
+        "yo"
+      ],
+      "qualifications": [],
+      "status": "active",
+      "agencies": [
+        {
+          "agency": {
+            "id": "15",
+            "name": "Chelsea Evergreen Companions",
+            "logo_url": null
+          },
+          "status": "active"
+        }
+      ],
+      "created_at": "2025-05-20T15:00:00Z"
+    }
+  ],
+  "profile_completion": {
+    "141": {
+      "percent": 100,
+      "missing": []
+    },
+    "142": {
+      "percent": 100,
+      "missing": []
+    },
+    "143": {
+      "percent": 100,
+      "missing": []
+    },
+    "144": {
+      "percent": 100,
+      "missing": []
+    },
+    "145": {
+      "percent": 100,
+      "missing": []
+    },
+    "146": {
+      "percent": 100,
+      "missing": []
+    },
+    "147": {
+      "percent": 86,
+      "missing": [
+        "qualifications"
+      ]
+    },
+    "148": {
+      "percent": 100,
+      "missing": []
+    },
+    "149": {
+      "percent": 29,
+      "missing": [
+        "avatar",
+        "bio",
+        "experience",
+        "skills",
+        "qualifications"
+      ]
+    },
+    "150": {
+      "percent": 100,
+      "missing": []
+    },
+    "151": {
+      "percent": 86,
+      "missing": [
+        "qualifications"
+      ]
+    },
+    "152": {
+      "percent": 86,
+      "missing": [
+        "qualifications"
+      ]
+    },
+    "153": {
+      "percent": 100,
+      "missing": []
+    },
+    "154": {
+      "percent": 86,
+      "missing": [
+        "qualifications"
+      ]
+    }
+  },
+  "agency_companions": {
+    "11": [
+      {
+        "companion": {
+          "id": "141",
+          "full_name": "Mei Lin",
+          "display_name": "Mei L.",
+          "email": "mei.lin@example.com",
+          "phone": "+19175550141",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg",
+          "bio": "I grew up in Chinatown helping my grandmother with her shopping and her stories. I love long conversations, calligraphy and slow walks by the river.",
+          "experience": "Six years as a companion for older adults in Manhattan, including weekly visits with Mandarin and Cantonese speakers.",
+          "years_experience": 6,
+          "skills": [
+            "Conversation & reminiscence",
+            "Calligraphy",
+            "Walks & light exercise",
+            "Grocery shopping"
+          ],
+          "languages": [
+            "en",
+            "zh-Hans",
+            "yue"
+          ],
+          "qualifications": [
+            "CPR & First Aid (American Red Cross)",
+            "NYC Aging volunteer training"
+          ]
+        },
+        "status": "active",
+        "invited_at": "2025-03-18T15:00:00Z",
+        "activated_at": "2025-03-20T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "201",
+            "name": "Afternoon companionship visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "202",
+            "name": "Reading, puzzles & reminiscence",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "205",
+            "name": "Central Park walk & museum outing",
+            "category": "outings_social"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 3,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1,
+        "completed_booking_count": 3,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      },
+      {
+        "companion": {
+          "id": "142",
+          "full_name": "Daniel Okafor",
+          "display_name": "Daniel O.",
+          "email": "daniel.okafor@example.com",
+          "phone": "+19175550142",
+          "avatar_url": "https://media.mock.invalid/avatars/142.jpg",
+          "bio": "Former high-school history teacher who now spends his days playing chess, telling stories and running errands with the people he visits.",
+          "experience": "Four years with Hudson Care Companions and two with Lotus Bridge Companions, focused on errands, home organizing and appointment escorts.",
+          "years_experience": 6,
+          "skills": [
+            "Chess & board games",
+            "Errands",
+            "Home organizing",
+            "Appointment escort"
+          ],
+          "languages": [
+            "en",
+            "yo"
+          ],
+          "qualifications": [
+            "CPR & First Aid (American Heart Association)"
+          ]
+        },
+        "status": "active",
+        "invited_at": "2025-03-19T15:00:00Z",
+        "activated_at": "2025-03-22T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "203",
+            "name": "Light housekeeping & meal prep help",
+            "category": "everyday_help"
+          },
+          {
+            "id": "204",
+            "name": "Grocery run & errands",
+            "category": "everyday_help"
+          },
+          {
+            "id": "206",
+            "name": "Appointment escort (non-medical)",
+            "category": "outings_social"
+          }
+        ],
+        "documents": {
+          "missing": 1,
+          "under_review": 0,
+          "approved": 1,
+          "rejected": 0,
+          "expired": 1
+        },
+        "upcoming_booking_count": 1,
+        "completed_booking_count": 1,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      },
+      {
+        "companion": {
+          "id": "143",
+          "full_name": "Rosa Delgado",
+          "display_name": "Rosa D.",
+          "email": "rosa.delgado@example.com",
+          "phone": "+19175550143",
+          "avatar_url": "https://media.mock.invalid/avatars/143.jpg",
+          "bio": "Warm and practical — I enjoy cooking together, windowsill gardening and Spanish-language telenovelas.",
+          "experience": "Eight years helping older adults on the Upper East Side with meals, light housekeeping and good company.",
+          "years_experience": 8,
+          "skills": [
+            "Meal preparation help",
+            "Light housekeeping",
+            "Spanish conversation",
+            "Windowsill gardening"
+          ],
+          "languages": [
+            "en",
+            "es"
+          ],
+          "qualifications": [
+            "NYC Food Protection Certificate"
+          ]
+        },
+        "status": "active",
+        "invited_at": "2025-03-30T15:00:00Z",
+        "activated_at": "2025-04-02T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "201",
+            "name": "Afternoon companionship visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "203",
+            "name": "Light housekeeping & meal prep help",
+            "category": "everyday_help"
+          },
+          {
+            "id": "204",
+            "name": "Grocery run & errands",
+            "category": "everyday_help"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1,
+        "completed_booking_count": 1,
+        "rating": {
+          "average": 5,
+          "count": 1
+        }
+      },
+      {
+        "companion": {
+          "id": "144",
+          "full_name": "Thomas Brennan",
+          "display_name": "Thomas B.",
+          "email": "thomas.brennan@example.com",
+          "phone": "+19175550144",
+          "avatar_url": "https://media.mock.invalid/avatars/144.jpg",
+          "bio": "Retired MTA conductor who knows every museum bench and park path in Manhattan.",
+          "experience": "Three years leading outings to museums, parks and community events.",
+          "years_experience": 3,
+          "skills": [
+            "Museum & park outings",
+            "Subway & bus navigation",
+            "Photography"
+          ],
+          "languages": [
+            "en"
+          ],
+          "qualifications": [
+            "CPR & First Aid (American Red Cross)"
+          ]
+        },
+        "status": "active",
+        "invited_at": "2025-04-08T15:00:00Z",
+        "activated_at": "2025-04-10T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "205",
+            "name": "Central Park walk & museum outing",
+            "category": "outings_social"
+          },
+          {
+            "id": "206",
+            "name": "Appointment escort (non-medical)",
+            "category": "outings_social"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0,
+        "completed_booking_count": 1,
+        "rating": {
+          "average": 5,
+          "count": 1
+        }
+      },
+      {
+        "companion": {
+          "id": "145",
+          "full_name": "Aisha Rahman",
+          "display_name": "Aisha R.",
+          "email": "aisha.rahman@example.com",
+          "phone": "+19175550145",
+          "avatar_url": "https://media.mock.invalid/avatars/145.jpg",
+          "bio": "Patient and cheerful; I love crossword puzzles, reading aloud and Bengali home cooking.",
+          "experience": "Five years of companionship visits, including memory-friendly activities such as photo albums and music.",
+          "years_experience": 5,
+          "skills": [
+            "Reading aloud",
+            "Crossword puzzles",
+            "Music & singing",
+            "Photo-album reminiscence"
+          ],
+          "languages": [
+            "en",
+            "bn"
+          ],
+          "qualifications": [
+            "Dementia Friends awareness session",
+            "CPR & First Aid (American Red Cross)"
+          ]
+        },
+        "status": "active",
+        "invited_at": "2025-05-01T15:00:00Z",
+        "activated_at": "2025-05-06T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "201",
+            "name": "Afternoon companionship visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "202",
+            "name": "Reading, puzzles & reminiscence",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "203",
+            "name": "Light housekeeping & meal prep help",
+            "category": "everyday_help"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1,
+        "completed_booking_count": 1,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      },
+      {
+        "companion": {
+          "id": "146",
+          "full_name": "Kevin Park",
+          "display_name": "Kevin P.",
+          "email": "kevin.park@example.com",
+          "phone": "+19175550146",
+          "avatar_url": "https://media.mock.invalid/avatars/146.jpg",
+          "bio": "Tech-friendly companion who enjoys setting up video calls with grandchildren and exploring the city’s parks.",
+          "experience": "Two years as a companion; previously a retail tech-support associate.",
+          "years_experience": 2,
+          "skills": [
+            "Video calls & smartphones",
+            "Park walks",
+            "Errands"
+          ],
+          "languages": [
+            "en",
+            "ko"
+          ],
+          "qualifications": [
+            "CPR & First Aid (American Red Cross)"
+          ]
+        },
+        "status": "active",
+        "invited_at": "2025-06-10T15:00:00Z",
+        "activated_at": "2025-06-15T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "204",
+            "name": "Grocery run & errands",
+            "category": "everyday_help"
+          },
+          {
+            "id": "205",
+            "name": "Central Park walk & museum outing",
+            "category": "outings_social"
+          },
+          {
+            "id": "206",
+            "name": "Appointment escort (non-medical)",
+            "category": "outings_social"
+          },
+          {
+            "id": "207",
+            "name": "Video calls & smartphone help",
+            "category": "at_home_activities"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 1,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1,
+        "completed_booking_count": 2,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      },
+      {
+        "companion": {
+          "id": "147",
+          "full_name": "Naomi Feldman",
+          "display_name": "Naomi F.",
+          "email": "naomi.feldman@example.com",
+          "phone": "+19175550147",
+          "avatar_url": "https://media.mock.invalid/avatars/147.jpg",
+          "bio": "Former librarian who loves book clubs, knitting and a good cup of tea.",
+          "experience": "Seven years of weekly visits with older adults on the Upper West Side.",
+          "years_experience": 7,
+          "skills": [
+            "Book discussions",
+            "Knitting",
+            "Letter writing"
+          ],
+          "languages": [
+            "en",
+            "he"
+          ],
+          "qualifications": []
+        },
+        "status": "active",
+        "invited_at": "2025-06-18T15:00:00Z",
+        "activated_at": "2025-06-20T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "201",
+            "name": "Afternoon companionship visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "202",
+            "name": "Reading, puzzles & reminiscence",
+            "category": "at_home_activities"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0,
+        "completed_booking_count": 1,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      },
+      {
+        "companion": {
+          "id": "148",
+          "full_name": "Luis Ortega",
+          "display_name": "Luis O.",
+          "email": "luis.ortega@example.com",
+          "phone": "+19175550148",
+          "avatar_url": "https://media.mock.invalid/avatars/148.jpg",
+          "bio": "Easygoing companion who enjoys baseball, dominoes and walks in Central Park.",
+          "experience": "Three years of companionship visits in Midtown and Hell's Kitchen.",
+          "years_experience": 3,
+          "skills": [
+            "Dominoes",
+            "Baseball talk",
+            "Park walks"
+          ],
+          "languages": [
+            "en",
+            "es"
+          ],
+          "qualifications": [
+            "CPR & First Aid (American Red Cross)"
+          ]
+        },
+        "status": "suspended",
+        "invited_at": "2025-06-28T15:00:00Z",
+        "activated_at": "2025-07-01T15:00:00Z",
+        "status_reason": "Missed two confirmed visits in October without notice.",
+        "eligible_services": [
+          {
+            "id": "205",
+            "name": "Central Park walk & museum outing",
+            "category": "outings_social"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 1,
+          "rejected": 0,
+          "expired": 1
+        },
+        "upcoming_booking_count": 0,
+        "completed_booking_count": 0,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      },
+      {
+        "companion": {
+          "id": "149",
+          "full_name": "Priya Shah",
+          "display_name": "Priya S.",
+          "email": "priya.shah@example.com",
+          "phone": "+19175550149",
+          "avatar_url": null,
+          "bio": "",
+          "experience": "",
+          "years_experience": null,
+          "skills": [],
+          "languages": [
+            "en",
+            "hi",
+            "gu"
+          ],
+          "qualifications": []
+        },
+        "status": "active",
+        "invited_at": "2026-11-03T15:00:00Z",
+        "activated_at": "2026-11-10T16:05:00Z",
+        "status_reason": null,
+        "eligible_services": [],
+        "documents": {
+          "missing": 2,
+          "under_review": 1,
+          "approved": 0,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0,
+        "completed_booking_count": 0,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      }
+    ],
+    "12": [
+      {
+        "companion": {
+          "id": "141",
+          "full_name": "Mei Lin",
+          "display_name": "Mei L.",
+          "email": "mei.lin@example.com",
+          "phone": "+19175550141",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg",
+          "bio": "I grew up in Chinatown helping my grandmother with her shopping and her stories. I love long conversations, calligraphy and slow walks by the river.",
+          "experience": "Six years as a companion for older adults in Manhattan, including weekly visits with Mandarin and Cantonese speakers.",
+          "years_experience": 6,
+          "skills": [
+            "Conversation & reminiscence",
+            "Calligraphy",
+            "Walks & light exercise",
+            "Grocery shopping"
+          ],
+          "languages": [
+            "en",
+            "zh-Hans",
+            "yue"
+          ],
+          "qualifications": [
+            "CPR & First Aid (American Red Cross)",
+            "NYC Aging volunteer training"
+          ]
+        },
+        "status": "active",
+        "invited_at": "2025-08-28T15:00:00Z",
+        "activated_at": "2025-08-29T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "211",
+            "name": "Mandarin & Cantonese conversation visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "212",
+            "name": "Chinatown market errands",
+            "category": "everyday_help"
+          },
+          {
+            "id": "213",
+            "name": "Mahjong & community center outing",
+            "category": "outings_social"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 1,
+          "approved": 1,
+          "rejected": 1,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1,
+        "completed_booking_count": 1,
+        "rating": {
+          "average": 5,
+          "count": 1
+        }
+      },
+      {
+        "companion": {
+          "id": "142",
+          "full_name": "Daniel Okafor",
+          "display_name": "Daniel O.",
+          "email": "daniel.okafor@example.com",
+          "phone": "+19175550142",
+          "avatar_url": "https://media.mock.invalid/avatars/142.jpg",
+          "bio": "Former high-school history teacher who now spends his days playing chess, telling stories and running errands with the people he visits.",
+          "experience": "Four years with Hudson Care Companions and two with Lotus Bridge Companions, focused on errands, home organizing and appointment escorts.",
+          "years_experience": 6,
+          "skills": [
+            "Chess & board games",
+            "Errands",
+            "Home organizing",
+            "Appointment escort"
+          ],
+          "languages": [
+            "en",
+            "yo"
+          ],
+          "qualifications": [
+            "CPR & First Aid (American Heart Association)"
+          ]
+        },
+        "status": "active",
+        "invited_at": "2025-09-01T15:00:00Z",
+        "activated_at": "2025-09-03T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "212",
+            "name": "Chinatown market errands",
+            "category": "everyday_help"
+          },
+          {
+            "id": "214",
+            "name": "Home organizing help",
+            "category": "everyday_help"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 3,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1,
+        "completed_booking_count": 0,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      },
+      {
+        "companion": {
+          "id": "150",
+          "full_name": "Wen Zhao",
+          "display_name": "Wen Z.",
+          "email": "wen.zhao@example.com",
+          "phone": "+19175550150",
+          "avatar_url": "https://media.mock.invalid/avatars/150.jpg",
+          "bio": "I teach tai chi in Columbus Park on weekends and love sharing tea and conversation in Mandarin or Cantonese.",
+          "experience": "Nine years supporting older adults in Chinatown and Two Bridges.",
+          "years_experience": 9,
+          "skills": [
+            "Tai chi",
+            "Mandarin & Cantonese conversation",
+            "Market errands",
+            "Mahjong"
+          ],
+          "languages": [
+            "zh-Hans",
+            "yue",
+            "en"
+          ],
+          "qualifications": [
+            "CPR & First Aid (American Red Cross)",
+            "Tai Chi for Arthritis instructor"
+          ]
+        },
+        "status": "active",
+        "invited_at": "2025-08-22T15:00:00Z",
+        "activated_at": "2025-08-25T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "211",
+            "name": "Mandarin & Cantonese conversation visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "212",
+            "name": "Chinatown market errands",
+            "category": "everyday_help"
+          },
+          {
+            "id": "213",
+            "name": "Mahjong & community center outing",
+            "category": "outings_social"
+          },
+          {
+            "id": "214",
+            "name": "Home organizing help",
+            "category": "everyday_help"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 3,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1,
+        "completed_booking_count": 0,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      },
+      {
+        "companion": {
+          "id": "151",
+          "full_name": "Hui Fang Wu",
+          "display_name": "Hui Fang W.",
+          "email": "huifang.wu@example.com",
+          "phone": "+19175550151",
+          "avatar_url": "https://media.mock.invalid/avatars/151.jpg",
+          "bio": "Cheerful and organized. I enjoy mahjong, Cantonese opera and helping with weekly shopping lists.",
+          "experience": "Four years of community-center outings and home visits.",
+          "years_experience": 4,
+          "skills": [
+            "Mahjong",
+            "Cantonese opera",
+            "Shopping lists & errands"
+          ],
+          "languages": [
+            "yue",
+            "zh-Hans",
+            "en"
+          ],
+          "qualifications": []
+        },
+        "status": "active",
+        "invited_at": "2025-08-30T15:00:00Z",
+        "activated_at": "2025-09-02T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "211",
+            "name": "Mandarin & Cantonese conversation visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "213",
+            "name": "Mahjong & community center outing",
+            "category": "outings_social"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 1,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0,
+        "completed_booking_count": 1,
+        "rating": {
+          "average": 5,
+          "count": 1
+        }
+      },
+      {
+        "companion": {
+          "id": "152",
+          "full_name": "Jian Li",
+          "display_name": "Jian L.",
+          "email": "jian.li@example.com",
+          "phone": "+19175550152",
+          "avatar_url": "https://media.mock.invalid/avatars/152.jpg",
+          "bio": "Calm companion who enjoys xiangqi and calligraphy.",
+          "experience": "Two years with Lotus Bridge Companions.",
+          "years_experience": 2,
+          "skills": [
+            "Xiangqi",
+            "Calligraphy"
+          ],
+          "languages": [
+            "zh-Hans",
+            "en"
+          ],
+          "qualifications": []
+        },
+        "status": "inactive",
+        "invited_at": "2025-09-08T15:00:00Z",
+        "activated_at": "2025-09-10T15:00:00Z",
+        "status_reason": "Moved out of New York in August 2026.",
+        "eligible_services": [
+          {
+            "id": "212",
+            "name": "Chinatown market errands",
+            "category": "everyday_help"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 1,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0,
+        "completed_booking_count": 0,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      },
+      {
+        "companion": {
+          "id": "143",
+          "full_name": "Rosa Delgado",
+          "display_name": "Rosa D.",
+          "email": "rosa.delgado@example.com",
+          "phone": "+19175550143",
+          "avatar_url": "https://media.mock.invalid/avatars/143.jpg",
+          "bio": "Warm and practical — I enjoy cooking together, windowsill gardening and Spanish-language telenovelas.",
+          "experience": "Eight years helping older adults on the Upper East Side with meals, light housekeeping and good company.",
+          "years_experience": 8,
+          "skills": [
+            "Meal preparation help",
+            "Light housekeeping",
+            "Spanish conversation",
+            "Windowsill gardening"
+          ],
+          "languages": [
+            "en",
+            "es"
+          ],
+          "qualifications": [
+            "NYC Food Protection Certificate"
+          ]
+        },
+        "status": "invited",
+        "invited_at": "2026-11-15T15:30:00Z",
+        "activated_at": null,
+        "status_reason": null,
+        "eligible_services": [],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 0,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0,
+        "completed_booking_count": 0,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      }
+    ],
+    "15": [
+      {
+        "companion": {
+          "id": "153",
+          "full_name": "Patrick Moore",
+          "display_name": "Patrick M.",
+          "email": "patrick.moore@example.com",
+          "phone": "+19175550153",
+          "avatar_url": "https://media.mock.invalid/avatars/153.jpg",
+          "bio": "Art lover and long-time Chelsea resident; gallery walks are my favorite visits.",
+          "experience": "Five years of outings on the West Side.",
+          "years_experience": 5,
+          "skills": [
+            "Gallery visits",
+            "High Line walks"
+          ],
+          "languages": [
+            "en"
+          ],
+          "qualifications": [
+            "CPR & First Aid (American Red Cross)"
+          ]
+        },
+        "status": "active",
+        "invited_at": "2025-05-12T15:00:00Z",
+        "activated_at": "2025-05-15T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "221",
+            "name": "High Line walk companion",
+            "category": "outings_social"
+          },
+          {
+            "id": "222",
+            "name": "Home companionship visit",
+            "category": "at_home_activities"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0,
+        "completed_booking_count": 1,
+        "rating": {
+          "average": 4,
+          "count": 1
+        }
+      },
+      {
+        "companion": {
+          "id": "154",
+          "full_name": "Grace Adeyemi",
+          "display_name": "Grace A.",
+          "email": "grace.adeyemi@example.com",
+          "phone": "+19175550154",
+          "avatar_url": "https://media.mock.invalid/avatars/154.jpg",
+          "bio": "Gentle companion who enjoys gospel music, baking and good conversation.",
+          "experience": "Three years of home companionship visits.",
+          "years_experience": 3,
+          "skills": [
+            "Baking together",
+            "Gospel music",
+            "Conversation"
+          ],
+          "languages": [
+            "en",
+            "yo"
+          ],
+          "qualifications": []
+        },
+        "status": "active",
+        "invited_at": "2025-05-18T15:00:00Z",
+        "activated_at": "2025-05-20T15:00:00Z",
+        "status_reason": null,
+        "eligible_services": [
+          {
+            "id": "221",
+            "name": "High Line walk companion",
+            "category": "outings_social"
+          },
+          {
+            "id": "222",
+            "name": "Home companionship visit",
+            "category": "at_home_activities"
+          }
+        ],
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0,
+        "completed_booking_count": 0,
+        "rating": {
+          "average": null,
+          "count": 0
+        }
+      }
+    ]
+  },
+  "companion_agencies": {
+    "141": [
+      {
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "201",
+            "name": "Afternoon companionship visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "202",
+            "name": "Reading, puzzles & reminiscence",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "205",
+            "name": "Central Park walk & museum outing",
+            "category": "outings_social"
+          }
+        ],
+        "invited_at": "2025-03-18T15:00:00Z",
+        "activated_at": "2025-03-20T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 3,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1
+      },
+      {
+        "agency": {
+          "id": "12",
+          "name": "Lotus Bridge Companions",
+          "logo_url": "https://media.mock.invalid/logos/12.png"
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "211",
+            "name": "Mandarin & Cantonese conversation visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "212",
+            "name": "Chinatown market errands",
+            "category": "everyday_help"
+          },
+          {
+            "id": "213",
+            "name": "Mahjong & community center outing",
+            "category": "outings_social"
+          }
+        ],
+        "invited_at": "2025-08-28T15:00:00Z",
+        "activated_at": "2025-08-29T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 1,
+          "approved": 1,
+          "rejected": 1,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1
+      }
+    ],
+    "142": [
+      {
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "203",
+            "name": "Light housekeeping & meal prep help",
+            "category": "everyday_help"
+          },
+          {
+            "id": "204",
+            "name": "Grocery run & errands",
+            "category": "everyday_help"
+          },
+          {
+            "id": "206",
+            "name": "Appointment escort (non-medical)",
+            "category": "outings_social"
+          }
+        ],
+        "invited_at": "2025-03-19T15:00:00Z",
+        "activated_at": "2025-03-22T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 1,
+          "under_review": 0,
+          "approved": 1,
+          "rejected": 0,
+          "expired": 1
+        },
+        "upcoming_booking_count": 1
+      },
+      {
+        "agency": {
+          "id": "12",
+          "name": "Lotus Bridge Companions",
+          "logo_url": "https://media.mock.invalid/logos/12.png"
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "212",
+            "name": "Chinatown market errands",
+            "category": "everyday_help"
+          },
+          {
+            "id": "214",
+            "name": "Home organizing help",
+            "category": "everyday_help"
+          }
+        ],
+        "invited_at": "2025-09-01T15:00:00Z",
+        "activated_at": "2025-09-03T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 3,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1
+      }
+    ],
+    "143": [
+      {
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "201",
+            "name": "Afternoon companionship visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "203",
+            "name": "Light housekeeping & meal prep help",
+            "category": "everyday_help"
+          },
+          {
+            "id": "204",
+            "name": "Grocery run & errands",
+            "category": "everyday_help"
+          }
+        ],
+        "invited_at": "2025-03-30T15:00:00Z",
+        "activated_at": "2025-04-02T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1
+      },
+      {
+        "agency": {
+          "id": "12",
+          "name": "Lotus Bridge Companions",
+          "logo_url": "https://media.mock.invalid/logos/12.png"
+        },
+        "status": "invited",
+        "services": [],
+        "invited_at": "2026-11-15T15:30:00Z",
+        "activated_at": null,
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 0,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0
+      }
+    ],
+    "144": [
+      {
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "205",
+            "name": "Central Park walk & museum outing",
+            "category": "outings_social"
+          },
+          {
+            "id": "206",
+            "name": "Appointment escort (non-medical)",
+            "category": "outings_social"
+          }
+        ],
+        "invited_at": "2025-04-08T15:00:00Z",
+        "activated_at": "2025-04-10T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0
+      }
+    ],
+    "145": [
+      {
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "201",
+            "name": "Afternoon companionship visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "202",
+            "name": "Reading, puzzles & reminiscence",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "203",
+            "name": "Light housekeeping & meal prep help",
+            "category": "everyday_help"
+          }
+        ],
+        "invited_at": "2025-05-01T15:00:00Z",
+        "activated_at": "2025-05-06T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1
+      }
+    ],
+    "146": [
+      {
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "204",
+            "name": "Grocery run & errands",
+            "category": "everyday_help"
+          },
+          {
+            "id": "205",
+            "name": "Central Park walk & museum outing",
+            "category": "outings_social"
+          },
+          {
+            "id": "206",
+            "name": "Appointment escort (non-medical)",
+            "category": "outings_social"
+          },
+          {
+            "id": "207",
+            "name": "Video calls & smartphone help",
+            "category": "at_home_activities"
+          }
+        ],
+        "invited_at": "2025-06-10T15:00:00Z",
+        "activated_at": "2025-06-15T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 1,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1
+      }
+    ],
+    "147": [
+      {
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "201",
+            "name": "Afternoon companionship visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "202",
+            "name": "Reading, puzzles & reminiscence",
+            "category": "at_home_activities"
+          }
+        ],
+        "invited_at": "2025-06-18T15:00:00Z",
+        "activated_at": "2025-06-20T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0
+      }
+    ],
+    "148": [
+      {
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "status": "suspended",
+        "services": [
+          {
+            "id": "205",
+            "name": "Central Park walk & museum outing",
+            "category": "outings_social"
+          }
+        ],
+        "invited_at": "2025-06-28T15:00:00Z",
+        "activated_at": "2025-07-01T15:00:00Z",
+        "status_reason": "Missed two confirmed visits in October without notice.",
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 1,
+          "rejected": 0,
+          "expired": 1
+        },
+        "upcoming_booking_count": 0
+      }
+    ],
+    "149": [
+      {
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "status": "active",
+        "services": [],
+        "invited_at": "2026-11-03T15:00:00Z",
+        "activated_at": "2026-11-10T16:05:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 2,
+          "under_review": 1,
+          "approved": 0,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0
+      }
+    ],
+    "150": [
+      {
+        "agency": {
+          "id": "12",
+          "name": "Lotus Bridge Companions",
+          "logo_url": "https://media.mock.invalid/logos/12.png"
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "211",
+            "name": "Mandarin & Cantonese conversation visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "212",
+            "name": "Chinatown market errands",
+            "category": "everyday_help"
+          },
+          {
+            "id": "213",
+            "name": "Mahjong & community center outing",
+            "category": "outings_social"
+          },
+          {
+            "id": "214",
+            "name": "Home organizing help",
+            "category": "everyday_help"
+          }
+        ],
+        "invited_at": "2025-08-22T15:00:00Z",
+        "activated_at": "2025-08-25T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 3,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 1
+      }
+    ],
+    "151": [
+      {
+        "agency": {
+          "id": "12",
+          "name": "Lotus Bridge Companions",
+          "logo_url": "https://media.mock.invalid/logos/12.png"
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "211",
+            "name": "Mandarin & Cantonese conversation visit",
+            "category": "at_home_activities"
+          },
+          {
+            "id": "213",
+            "name": "Mahjong & community center outing",
+            "category": "outings_social"
+          }
+        ],
+        "invited_at": "2025-08-30T15:00:00Z",
+        "activated_at": "2025-09-02T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 1,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0
+      }
+    ],
+    "152": [
+      {
+        "agency": {
+          "id": "12",
+          "name": "Lotus Bridge Companions",
+          "logo_url": "https://media.mock.invalid/logos/12.png"
+        },
+        "status": "inactive",
+        "services": [
+          {
+            "id": "212",
+            "name": "Chinatown market errands",
+            "category": "everyday_help"
+          }
+        ],
+        "invited_at": "2025-09-08T15:00:00Z",
+        "activated_at": "2025-09-10T15:00:00Z",
+        "status_reason": "Moved out of New York in August 2026.",
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 1,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0
+      }
+    ],
+    "153": [
+      {
+        "agency": {
+          "id": "15",
+          "name": "Chelsea Evergreen Companions",
+          "logo_url": null
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "221",
+            "name": "High Line walk companion",
+            "category": "outings_social"
+          },
+          {
+            "id": "222",
+            "name": "Home companionship visit",
+            "category": "at_home_activities"
+          }
+        ],
+        "invited_at": "2025-05-12T15:00:00Z",
+        "activated_at": "2025-05-15T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0
+      }
+    ],
+    "154": [
+      {
+        "agency": {
+          "id": "15",
+          "name": "Chelsea Evergreen Companions",
+          "logo_url": null
+        },
+        "status": "active",
+        "services": [
+          {
+            "id": "221",
+            "name": "High Line walk companion",
+            "category": "outings_social"
+          },
+          {
+            "id": "222",
+            "name": "Home companionship visit",
+            "category": "at_home_activities"
+          }
+        ],
+        "invited_at": "2025-05-18T15:00:00Z",
+        "activated_at": "2025-05-20T15:00:00Z",
+        "status_reason": null,
+        "documents": {
+          "missing": 0,
+          "under_review": 0,
+          "approved": 2,
+          "rejected": 0,
+          "expired": 0
+        },
+        "upcoming_booking_count": 0
+      }
+    ]
+  },
+  "availability_blocks": {
+    "141": [
+      {
+        "id": "801",
+        "type": "blocked",
+        "starts_at": "2026-11-19T14:00:00Z",
+        "ends_at": "2026-11-19T18:00:00Z",
+        "note": "Dentist appointment"
+      },
+      {
+        "id": "802",
+        "type": "available",
+        "starts_at": "2026-11-20T15:00:00Z",
+        "ends_at": "2026-11-20T23:00:00Z",
+        "note": null
+      },
+      {
+        "id": "803",
+        "type": "blocked",
+        "starts_at": "2026-11-29T05:00:00Z",
+        "ends_at": "2026-12-02T05:00:00Z",
+        "note": "Family trip to Boston"
+      }
+    ],
+    "142": [
+      {
+        "id": "804",
+        "type": "available",
+        "starts_at": "2026-11-19T14:00:00Z",
+        "ends_at": "2026-11-19T22:00:00Z",
+        "note": null
+      },
+      {
+        "id": "805",
+        "type": "blocked",
+        "starts_at": "2026-11-22T17:00:00Z",
+        "ends_at": "2026-11-22T23:00:00Z",
+        "note": "Teaching a chess workshop at the library"
+      }
+    ],
+    "143": [
+      {
+        "id": "806",
+        "type": "blocked",
+        "starts_at": "2026-11-24T13:00:00Z",
+        "ends_at": "2026-11-25T01:00:00Z",
+        "note": "Personal day"
+      }
+    ],
+    "150": [
+      {
+        "id": "807",
+        "type": "available",
+        "starts_at": "2026-11-18T14:00:00Z",
+        "ends_at": "2026-11-18T20:00:00Z",
+        "note": null
+      }
+    ]
+  },
+  "weekly_schedules": {
+    "141": {
+      "entries": [
+        {
+          "weekday": 1,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start_time": "10:00",
+          "end_time": "14:00"
+        }
+      ]
+    },
+    "142": {
+      "entries": [
+        {
+          "weekday": 1,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        },
+        {
+          "weekday": 6,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        }
+      ]
+    },
+    "143": {
+      "entries": [
+        {
+          "weekday": 1,
+          "start_time": "08:00",
+          "end_time": "14:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "08:00",
+          "end_time": "14:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "08:00",
+          "end_time": "14:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "08:00",
+          "end_time": "14:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "08:00",
+          "end_time": "14:00"
+        }
+      ]
+    },
+    "144": {
+      "entries": [
+        {
+          "weekday": 2,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        }
+      ]
+    },
+    "145": {
+      "entries": [
+        {
+          "weekday": 1,
+          "start_time": "12:00",
+          "end_time": "19:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "12:00",
+          "end_time": "19:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "12:00",
+          "end_time": "19:00"
+        }
+      ]
+    },
+    "146": {
+      "entries": [
+        {
+          "weekday": 1,
+          "start_time": "10:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "10:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "10:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "10:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "10:00",
+          "end_time": "18:00"
+        }
+      ]
+    },
+    "147": {
+      "entries": [
+        {
+          "weekday": 1,
+          "start_time": "13:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "13:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "13:00",
+          "end_time": "18:00"
+        }
+      ]
+    },
+    "149": {
+      "entries": []
+    },
+    "150": {
+      "entries": [
+        {
+          "weekday": 1,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        },
+        {
+          "weekday": 6,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        },
+        {
+          "weekday": 7,
+          "start_time": "08:00",
+          "end_time": "16:00"
+        }
+      ]
+    },
+    "151": {
+      "entries": [
+        {
+          "weekday": 2,
+          "start_time": "10:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "10:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "10:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start_time": "10:00",
+          "end_time": "17:00"
+        }
+      ]
+    },
+    "153": {
+      "entries": [
+        {
+          "weekday": 1,
+          "start_time": "09:00",
+          "end_time": "15:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "09:00",
+          "end_time": "15:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "09:00",
+          "end_time": "15:00"
+        }
+      ]
+    },
+    "154": {
+      "entries": [
+        {
+          "weekday": 4,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        }
+      ]
+    }
+  }
+}

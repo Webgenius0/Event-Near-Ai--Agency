@@ -1,0 +1,551 @@
+{
+  "agencies": [
+    {
+      "id": "11",
+      "name": "Hudson Care Companions",
+      "logo_url": "https://media.mock.invalid/logos/11.png",
+      "about": "Hudson Care Companions has matched Manhattan families with friendly, background-checked companions since 2019. We plan each visit around the person's routine — conversation, card games, a walk along Riverside Park or help with the week's errands.",
+      "service_area_label": "Upper West Side · Upper East Side · Midtown",
+      "service_area_zip_codes": [
+        "10019",
+        "10021",
+        "10022",
+        "10023",
+        "10024",
+        "10025",
+        "10027",
+        "10028",
+        "10036",
+        "10065",
+        "10069",
+        "10075",
+        "10128"
+      ],
+      "operating_hours": [
+        {
+          "weekday": 1,
+          "start_time": "08:00",
+          "end_time": "20:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "08:00",
+          "end_time": "20:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "08:00",
+          "end_time": "20:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "08:00",
+          "end_time": "20:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "08:00",
+          "end_time": "20:00"
+        },
+        {
+          "weekday": 6,
+          "start_time": "09:00",
+          "end_time": "19:00"
+        },
+        {
+          "weekday": 7,
+          "start_time": "10:00",
+          "end_time": "18:00"
+        }
+      ],
+      "rating": {
+        "average": 4.7,
+        "count": 3
+      },
+      "service_categories": [
+        "at_home_activities",
+        "everyday_help",
+        "outings_social"
+      ],
+      "languages": [
+        "bn",
+        "en",
+        "es",
+        "gu",
+        "he",
+        "hi",
+        "ko",
+        "yo",
+        "yue",
+        "zh-Hans"
+      ],
+      "phone": "+12125550142",
+      "email": "hello@hudsoncare.example",
+      "office_address": "2109 Broadway, Suite 4, New York, NY 10023",
+      "starting_hourly_rate": {
+        "amount_cents": 3800,
+        "currency": "USD"
+      },
+      "status": "active",
+      "status_reason": null,
+      "stripe_account_status": "enabled",
+      "created_at": "2025-03-04T15:00:00Z",
+      "approved_at": "2025-03-11T16:30:00Z",
+      "admin": {
+        "user_id": "101",
+        "full_name": "Olivia Hartman",
+        "email": "olivia.hartman@hudsoncare.example"
+      },
+      "counts": {
+        "active_companions": 8,
+        "families": 4,
+        "bookings": 25
+      }
+    },
+    {
+      "id": "12",
+      "name": "Lotus Bridge Companions",
+      "logo_url": "https://media.mock.invalid/logos/12.png",
+      "about": "Lotus Bridge Companions serves Chinatown and the Lower East Side with bilingual companions who speak English, Mandarin and Cantonese. We help older neighbors stay connected — market trips, mahjong at the community center and conversation in their own language.",
+      "service_area_label": "Chinatown · Lower East Side · Financial District · East Village",
+      "service_area_zip_codes": [
+        "10002",
+        "10003",
+        "10004",
+        "10007",
+        "10009",
+        "10012",
+        "10013",
+        "10038"
+      ],
+      "operating_hours": [
+        {
+          "weekday": 1,
+          "start_time": "08:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "08:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "08:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "08:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "08:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 6,
+          "start_time": "09:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 7,
+          "start_time": "10:00",
+          "end_time": "16:00"
+        }
+      ],
+      "rating": {
+        "average": 5,
+        "count": 2
+      },
+      "service_categories": [
+        "at_home_activities",
+        "everyday_help",
+        "outings_social"
+      ],
+      "languages": [
+        "en",
+        "yo",
+        "yue",
+        "zh-Hans"
+      ],
+      "phone": "+12125550152",
+      "email": "care@lotusbridge.example",
+      "office_address": "41 Elizabeth Street, 3rd Floor, New York, NY 10013",
+      "starting_hourly_rate": {
+        "amount_cents": 3500,
+        "currency": "USD"
+      },
+      "status": "active",
+      "status_reason": null,
+      "stripe_account_status": "pending_verification",
+      "created_at": "2025-08-12T15:00:00Z",
+      "approved_at": "2025-08-20T18:10:00Z",
+      "admin": {
+        "user_id": "102",
+        "full_name": "Kenneth Yip",
+        "email": "kenneth.yip@lotusbridge.example"
+      },
+      "counts": {
+        "active_companions": 4,
+        "families": 2,
+        "bookings": 10
+      }
+    },
+    {
+      "id": "13",
+      "name": "Harlem Hearth Companions",
+      "logo_url": null,
+      "about": "Harlem Hearth Companions is a new neighborhood agency bringing companionship visits, errands and outings to Harlem and East Harlem.",
+      "service_area_label": "Harlem · East Harlem",
+      "service_area_zip_codes": [
+        "10026",
+        "10027",
+        "10029",
+        "10030",
+        "10035",
+        "10037",
+        "10039"
+      ],
+      "operating_hours": [
+        {
+          "weekday": 1,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "09:00",
+          "end_time": "17:00"
+        }
+      ],
+      "rating": {
+        "average": null,
+        "count": 0
+      },
+      "service_categories": [],
+      "languages": [],
+      "phone": "+12125550162",
+      "email": "hello@harlemhearth.example",
+      "office_address": "2340 Frederick Douglass Blvd, New York, NY 10027",
+      "starting_hourly_rate": null,
+      "status": "active",
+      "status_reason": null,
+      "stripe_account_status": "not_started",
+      "created_at": "2026-11-05T15:00:00Z",
+      "approved_at": "2026-11-12T17:00:00Z",
+      "admin": {
+        "user_id": "103",
+        "full_name": "Denise Carter",
+        "email": "denise.carter@harlemhearth.example"
+      },
+      "counts": {
+        "active_companions": 0,
+        "families": 0,
+        "bookings": 0
+      }
+    },
+    {
+      "id": "14",
+      "name": "Gramercy Golden Hours",
+      "logo_url": null,
+      "about": "Gramercy Golden Hours offers afternoon companionship, board games and neighborhood outings in Gramercy, Murray Hill and the East Village.",
+      "service_area_label": "Gramercy · Murray Hill · East Village",
+      "service_area_zip_codes": [
+        "10003",
+        "10010",
+        "10016"
+      ],
+      "operating_hours": [
+        {
+          "weekday": 1,
+          "start_time": "12:00",
+          "end_time": "19:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "12:00",
+          "end_time": "19:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "12:00",
+          "end_time": "19:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "12:00",
+          "end_time": "19:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "12:00",
+          "end_time": "19:00"
+        }
+      ],
+      "rating": {
+        "average": null,
+        "count": 0
+      },
+      "service_categories": [],
+      "languages": [],
+      "phone": "+12125550172",
+      "email": "team@gramercygolden.example",
+      "office_address": "215 Park Avenue South, Suite 1102, New York, NY 10003",
+      "starting_hourly_rate": null,
+      "status": "pending_review",
+      "status_reason": null,
+      "stripe_account_status": "not_started",
+      "created_at": "2026-11-14T16:20:00Z",
+      "approved_at": null,
+      "admin": {
+        "user_id": "104",
+        "full_name": "Marcus Bell",
+        "email": "marcus.bell@gramercygolden.example"
+      },
+      "counts": {
+        "active_companions": 0,
+        "families": 0,
+        "bookings": 0
+      }
+    },
+    {
+      "id": "15",
+      "name": "Chelsea Evergreen Companions",
+      "logo_url": null,
+      "about": "Chelsea Evergreen Companions provides High Line walks, gallery visits and companionship at home on the West Side.",
+      "service_area_label": "Chelsea · West Village · Hell's Kitchen",
+      "service_area_zip_codes": [
+        "10001",
+        "10011",
+        "10014",
+        "10018",
+        "10036"
+      ],
+      "operating_hours": [
+        {
+          "weekday": 1,
+          "start_time": "09:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 2,
+          "start_time": "09:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "09:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "09:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "09:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 6,
+          "start_time": "10:00",
+          "end_time": "16:00"
+        }
+      ],
+      "rating": {
+        "average": 4,
+        "count": 1
+      },
+      "service_categories": [
+        "at_home_activities",
+        "outings_social"
+      ],
+      "languages": [
+        "en",
+        "yo"
+      ],
+      "phone": "+12125550182",
+      "email": "office@chelseaevergreen.example",
+      "office_address": "180 Eighth Avenue, New York, NY 10011",
+      "starting_hourly_rate": {
+        "amount_cents": 4100,
+        "currency": "USD"
+      },
+      "status": "suspended",
+      "status_reason": "Suspended on Nov 9, 2026 while EverNear reviews an open safety report.",
+      "stripe_account_status": "restricted",
+      "created_at": "2025-05-02T15:00:00Z",
+      "approved_at": "2025-05-09T15:00:00Z",
+      "admin": {
+        "user_id": "105",
+        "full_name": "Elena Russo",
+        "email": "elena.russo@chelseaevergreen.example"
+      },
+      "counts": {
+        "active_companions": 2,
+        "families": 1,
+        "bookings": 2
+      }
+    },
+    {
+      "id": "16",
+      "name": "Battery Park Helping Hands",
+      "logo_url": null,
+      "about": "Battery Park Helping Hands offers errands and companionship for residents of Battery Park City and the Financial District.",
+      "service_area_label": "Battery Park City · Financial District",
+      "service_area_zip_codes": [
+        "10004",
+        "10280",
+        "10282"
+      ],
+      "operating_hours": [
+        {
+          "weekday": 1,
+          "start_time": "10:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 3,
+          "start_time": "10:00",
+          "end_time": "18:00"
+        },
+        {
+          "weekday": 5,
+          "start_time": "10:00",
+          "end_time": "18:00"
+        }
+      ],
+      "rating": {
+        "average": null,
+        "count": 0
+      },
+      "service_categories": [],
+      "languages": [],
+      "phone": "+12125550192",
+      "email": "info@batteryhelpinghands.example",
+      "office_address": "300 Rector Place, New York, NY 10280",
+      "starting_hourly_rate": null,
+      "status": "rejected",
+      "status_reason": "We could not verify the business registration. Please resubmit with a current New York State filing receipt.",
+      "stripe_account_status": "not_started",
+      "created_at": "2026-10-20T15:00:00Z",
+      "approved_at": null,
+      "admin": {
+        "user_id": "106",
+        "full_name": "Samuel Grant",
+        "email": "samuel.grant@batteryhelpinghands.example"
+      },
+      "counts": {
+        "active_companions": 0,
+        "families": 0,
+        "bookings": 0
+      }
+    }
+  ],
+  "agency_settings": {
+    "11": {
+      "visit_photos_enabled": true,
+      "visit_notes_enabled": true,
+      "default_companion_preference": "agency_choice"
+    },
+    "12": {
+      "visit_photos_enabled": false,
+      "visit_notes_enabled": true,
+      "default_companion_preference": "agency_choice"
+    },
+    "13": {
+      "visit_photos_enabled": false,
+      "visit_notes_enabled": true,
+      "default_companion_preference": "agency_choice"
+    },
+    "14": {
+      "visit_photos_enabled": false,
+      "visit_notes_enabled": true,
+      "default_companion_preference": "agency_choice"
+    },
+    "15": {
+      "visit_photos_enabled": true,
+      "visit_notes_enabled": true,
+      "default_companion_preference": "agency_choice"
+    },
+    "16": {
+      "visit_photos_enabled": false,
+      "visit_notes_enabled": true,
+      "default_companion_preference": "agency_choice"
+    }
+  },
+  "stripe_accounts": {
+    "11": {
+      "status": "enabled",
+      "charges_enabled": true,
+      "payouts_enabled": true,
+      "requirements_due": [],
+      "disabled_reason": null,
+      "updated_at": "2025-03-11T16:30:00Z"
+    },
+    "12": {
+      "status": "pending_verification",
+      "charges_enabled": true,
+      "payouts_enabled": false,
+      "requirements_due": [
+        "individual.verification.document",
+        "external_account"
+      ],
+      "disabled_reason": "requirements.pending_verification",
+      "updated_at": "2026-11-14T19:20:00Z"
+    },
+    "13": {
+      "status": "not_started",
+      "charges_enabled": false,
+      "payouts_enabled": false,
+      "requirements_due": [],
+      "disabled_reason": null,
+      "updated_at": null
+    },
+    "14": {
+      "status": "not_started",
+      "charges_enabled": false,
+      "payouts_enabled": false,
+      "requirements_due": [],
+      "disabled_reason": null,
+      "updated_at": null
+    },
+    "15": {
+      "status": "restricted",
+      "charges_enabled": false,
+      "payouts_enabled": false,
+      "requirements_due": [
+        "business_profile.url",
+        "company.tax_id"
+      ],
+      "disabled_reason": "requirements.past_due",
+      "updated_at": "2025-05-09T15:00:00Z"
+    },
+    "16": {
+      "status": "not_started",
+      "charges_enabled": false,
+      "payouts_enabled": false,
+      "requirements_due": [],
+      "disabled_reason": null,
+      "updated_at": null
+    }
+  }
+}

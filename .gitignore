@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+.env*.local
+!.env.example
+
+# Playwright (npm run test:e2e)
+/test-results/
+/playwright-report/
+config.bat

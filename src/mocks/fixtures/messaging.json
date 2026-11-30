@@ -1,0 +1,1909 @@
+{
+  "conversations": [
+    {
+      "id": "9001",
+      "booking_id": "1001",
+      "booking_reference": "EN-1001",
+      "booking_status": "pending",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen",
+          "avatar_url": null,
+          "joined_at": "2026-11-17T13:12:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-17T13:12:00Z"
+        }
+      ],
+      "last_message": {
+        "id": "9102",
+        "conversation_id": "9001",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "body": "We're checking companion availability and will confirm today.",
+        "attachments": [],
+        "created_at": "2026-11-17T13:41:00Z"
+      },
+      "unread_count": 0,
+      "updated_at": "2026-11-17T13:41:00Z"
+    },
+    {
+      "id": "9002",
+      "booking_id": "1002",
+      "booking_reference": "EN-1002",
+      "booking_status": "pending",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg",
+          "avatar_url": null,
+          "joined_at": "2026-11-17T00:40:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-17T00:40:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-17T00:40:00Z"
+    },
+    {
+      "id": "9003",
+      "booking_id": "1003",
+      "booking_reference": "EN-1003",
+      "booking_status": "pending",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales",
+          "avatar_url": null,
+          "joined_at": "2026-11-17T12:05:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-17T12:05:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-17T12:05:00Z"
+    },
+    {
+      "id": "9004",
+      "booking_id": "1004",
+      "booking_reference": "EN-1004",
+      "booking_status": "confirmed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales",
+          "avatar_url": null,
+          "joined_at": "2026-11-15T15:30:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-15T15:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-15T15:30:00Z"
+    },
+    {
+      "id": "9005",
+      "booking_id": "1005",
+      "booking_reference": "EN-1005",
+      "booking_status": "confirmed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien",
+          "avatar_url": null,
+          "joined_at": "2026-11-16T17:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-16T17:00:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-16T17:00:00Z"
+    },
+    {
+      "id": "9006",
+      "booking_id": "1006",
+      "booking_reference": "EN-1006",
+      "booking_status": "assigned",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen",
+          "avatar_url": null,
+          "joined_at": "2026-11-13T14:20:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-13T14:20:00Z"
+        },
+        {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg",
+          "joined_at": "2026-11-14T14:50:00Z"
+        }
+      ],
+      "last_message": {
+        "id": "9107",
+        "conversation_id": "9006",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "body": "Got it, thank you! See you tomorrow.",
+        "attachments": [],
+        "created_at": "2026-11-17T12:55:00Z"
+      },
+      "unread_count": 1,
+      "updated_at": "2026-11-17T12:55:00Z"
+    },
+    {
+      "id": "9007",
+      "booking_id": "1007",
+      "booking_reference": "EN-1007",
+      "booking_status": "assigned",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg",
+          "avatar_url": null,
+          "joined_at": "2026-11-11T21:45:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-11T21:45:00Z"
+        },
+        {
+          "user_id": "145",
+          "role": "companion",
+          "display_name": "Aisha R.",
+          "avatar_url": "https://media.mock.invalid/avatars/145.jpg",
+          "joined_at": "2026-11-12T22:15:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-11T21:45:00Z"
+    },
+    {
+      "id": "9008",
+      "booking_id": "1008",
+      "booking_reference": "EN-1008",
+      "booking_status": "assigned",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen",
+          "avatar_url": null,
+          "joined_at": "2026-11-15T02:10:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-15T02:10:00Z"
+        },
+        {
+          "user_id": "146",
+          "role": "companion",
+          "display_name": "Kevin P.",
+          "avatar_url": "https://media.mock.invalid/avatars/146.jpg",
+          "joined_at": "2026-11-16T02:40:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-15T02:10:00Z"
+    },
+    {
+      "id": "9009",
+      "booking_id": "1009",
+      "booking_reference": "EN-1009",
+      "booking_status": "in_progress",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales",
+          "avatar_url": null,
+          "joined_at": "2026-11-12T16:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-12T16:00:00Z"
+        },
+        {
+          "user_id": "143",
+          "role": "companion",
+          "display_name": "Rosa D.",
+          "avatar_url": "https://media.mock.invalid/avatars/143.jpg",
+          "joined_at": "2026-11-13T16:30:00Z"
+        }
+      ],
+      "last_message": {
+        "id": "9109",
+        "conversation_id": "9009",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009110",
+        "sender": {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales"
+        },
+        "body": "Wonderful, thank you Rosa!",
+        "attachments": [],
+        "created_at": "2026-11-17T13:40:00Z"
+      },
+      "unread_count": 0,
+      "updated_at": "2026-11-17T13:40:00Z"
+    },
+    {
+      "id": "9010",
+      "booking_id": "1010",
+      "booking_reference": "EN-1010",
+      "booking_status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen",
+          "avatar_url": null,
+          "joined_at": "2026-11-08T15:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-08T15:00:00Z"
+        },
+        {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg",
+          "joined_at": "2026-11-09T15:30:00Z"
+        }
+      ],
+      "last_message": {
+        "id": "9111",
+        "conversation_id": "9010",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009112",
+        "sender": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "body": "That made his week — thank you, Mei.",
+        "attachments": [],
+        "created_at": "2026-11-15T23:30:00Z"
+      },
+      "unread_count": 0,
+      "updated_at": "2026-11-15T23:30:00Z"
+    },
+    {
+      "id": "9011",
+      "booking_id": "1011",
+      "booking_reference": "EN-1011",
+      "booking_status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg",
+          "avatar_url": null,
+          "joined_at": "2026-11-02T14:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-02T14:00:00Z"
+        },
+        {
+          "user_id": "144",
+          "role": "companion",
+          "display_name": "Thomas B.",
+          "avatar_url": "https://media.mock.invalid/avatars/144.jpg",
+          "joined_at": "2026-11-03T14:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-02T14:00:00Z"
+    },
+    {
+      "id": "9012",
+      "booking_id": "1012",
+      "booking_reference": "EN-1012",
+      "booking_status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales",
+          "avatar_url": null,
+          "joined_at": "2026-10-30T22:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-10-30T22:00:00Z"
+        },
+        {
+          "user_id": "143",
+          "role": "companion",
+          "display_name": "Rosa D.",
+          "avatar_url": "https://media.mock.invalid/avatars/143.jpg",
+          "joined_at": "2026-10-31T22:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-10-30T22:00:00Z"
+    },
+    {
+      "id": "9013",
+      "booking_id": "1013",
+      "booking_reference": "EN-1013",
+      "booking_status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien",
+          "avatar_url": null,
+          "joined_at": "2026-11-06T15:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-06T15:00:00Z"
+        },
+        {
+          "user_id": "146",
+          "role": "companion",
+          "display_name": "Kevin P.",
+          "avatar_url": "https://media.mock.invalid/avatars/146.jpg",
+          "joined_at": "2026-11-07T15:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-06T15:00:00Z"
+    },
+    {
+      "id": "9014",
+      "booking_id": "1014",
+      "booking_reference": "EN-1014",
+      "booking_status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen",
+          "avatar_url": null,
+          "joined_at": "2026-10-23T14:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-10-23T14:00:00Z"
+        },
+        {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg",
+          "joined_at": "2026-10-24T14:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-10-23T14:00:00Z"
+    },
+    {
+      "id": "9015",
+      "booking_id": "1015",
+      "booking_reference": "EN-1015",
+      "booking_status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg",
+          "avatar_url": null,
+          "joined_at": "2026-11-09T22:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-09T22:00:00Z"
+        },
+        {
+          "user_id": "146",
+          "role": "companion",
+          "display_name": "Kevin P.",
+          "avatar_url": "https://media.mock.invalid/avatars/146.jpg",
+          "joined_at": "2026-11-10T22:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-09T22:00:00Z"
+    },
+    {
+      "id": "9016",
+      "booking_id": "1016",
+      "booking_reference": "EN-1016",
+      "booking_status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales",
+          "avatar_url": null,
+          "joined_at": "2026-11-10T14:30:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-10T14:30:00Z"
+        },
+        {
+          "user_id": "147",
+          "role": "companion",
+          "display_name": "Naomi F.",
+          "avatar_url": "https://media.mock.invalid/avatars/147.jpg",
+          "joined_at": "2026-11-11T15:00:00Z"
+        }
+      ],
+      "last_message": {
+        "id": "9113",
+        "conversation_id": "9016",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "body": "I'm sorry about that, Linda. We've opened a review and will follow up by Friday.",
+        "attachments": [],
+        "created_at": "2026-11-16T00:02:00Z"
+      },
+      "unread_count": 0,
+      "updated_at": "2026-11-16T00:02:00Z"
+    },
+    {
+      "id": "9017",
+      "booking_id": "1017",
+      "booking_reference": "EN-1017",
+      "booking_status": "declined",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien",
+          "avatar_url": null,
+          "joined_at": "2026-11-16T14:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-16T14:00:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "id": "9018",
+      "booking_id": "1018",
+      "booking_reference": "EN-1018",
+      "booking_status": "cancelled",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen",
+          "avatar_url": null,
+          "joined_at": "2026-11-03T15:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-03T15:00:00Z"
+        },
+        {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg",
+          "joined_at": "2026-11-04T15:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-03T15:00:00Z"
+    },
+    {
+      "id": "9019",
+      "booking_id": "1019",
+      "booking_reference": "EN-1019",
+      "booking_status": "cancelled",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg",
+          "avatar_url": null,
+          "joined_at": "2026-11-11T17:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-11T17:00:00Z"
+        },
+        {
+          "user_id": "143",
+          "role": "companion",
+          "display_name": "Rosa D.",
+          "avatar_url": "https://media.mock.invalid/avatars/143.jpg",
+          "joined_at": "2026-11-12T17:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-11T17:00:00Z"
+    },
+    {
+      "id": "9020",
+      "booking_id": "1020",
+      "booking_reference": "EN-1020",
+      "booking_status": "cancelled",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales",
+          "avatar_url": null,
+          "joined_at": "2026-11-11T13:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-11T13:00:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-11T13:00:00Z"
+    },
+    {
+      "id": "9021",
+      "booking_id": "1021",
+      "booking_reference": "EN-1021",
+      "booking_status": "expired",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien",
+          "avatar_url": null,
+          "joined_at": "2026-11-10T13:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-10T13:00:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-10T13:00:00Z"
+    },
+    {
+      "id": "9022",
+      "booking_id": "1022",
+      "booking_reference": "EN-1022",
+      "booking_status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen",
+          "avatar_url": null,
+          "joined_at": "2026-10-12T14:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-10-12T14:00:00Z"
+        },
+        {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg",
+          "joined_at": "2026-10-13T14:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-10-12T14:00:00Z"
+    },
+    {
+      "id": "9023",
+      "booking_id": "1023",
+      "booking_reference": "EN-1023",
+      "booking_status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg",
+          "avatar_url": null,
+          "joined_at": "2026-10-28T14:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-10-28T14:00:00Z"
+        },
+        {
+          "user_id": "145",
+          "role": "companion",
+          "display_name": "Aisha R.",
+          "avatar_url": "https://media.mock.invalid/avatars/145.jpg",
+          "joined_at": "2026-10-29T14:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-10-28T14:00:00Z"
+    },
+    {
+      "id": "9024",
+      "booking_id": "1024",
+      "booking_reference": "EN-1024",
+      "booking_status": "assigned",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien",
+          "avatar_url": null,
+          "joined_at": "2026-11-15T19:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-15T19:00:00Z"
+        },
+        {
+          "user_id": "142",
+          "role": "companion",
+          "display_name": "Daniel O.",
+          "avatar_url": "https://media.mock.invalid/avatars/142.jpg",
+          "joined_at": "2026-11-16T19:30:00Z"
+        }
+      ],
+      "last_message": {
+        "id": "9115",
+        "conversation_id": "9024",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009116",
+        "sender": {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien"
+        },
+        "body": "Here's his list — the store on Ninth Avenue has everything.",
+        "attachments": [
+          {
+            "id": "9505",
+            "mime": "image/jpeg",
+            "size_bytes": 414386,
+            "width": 1200,
+            "height": 1600,
+            "url": "https://media.mock.invalid/chat/9505.jpg",
+            "url_expires_at": "2026-11-17T15:00:00Z"
+          }
+        ],
+        "created_at": "2026-11-16T22:25:00Z"
+      },
+      "unread_count": 0,
+      "updated_at": "2026-11-16T22:25:00Z"
+    },
+    {
+      "id": "9025",
+      "booking_id": "1025",
+      "booking_reference": "EN-1025",
+      "booking_status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "participants": [
+        {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales",
+          "avatar_url": null,
+          "joined_at": "2026-11-01T15:00:00Z"
+        },
+        {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman · Hudson Care Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-01T15:00:00Z"
+        },
+        {
+          "user_id": "142",
+          "role": "companion",
+          "display_name": "Daniel O.",
+          "avatar_url": "https://media.mock.invalid/avatars/142.jpg",
+          "joined_at": "2026-11-02T15:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-01T15:00:00Z"
+    },
+    {
+      "id": "9026",
+      "booking_id": "1031",
+      "booking_reference": "EN-1031",
+      "booking_status": "pending",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "participants": [
+        {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang",
+          "avatar_url": null,
+          "joined_at": "2026-11-17T11:50:00Z"
+        },
+        {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip · Lotus Bridge Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-17T11:50:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-17T11:50:00Z"
+    },
+    {
+      "id": "9027",
+      "booking_id": "1032",
+      "booking_reference": "EN-1032",
+      "booking_status": "confirmed",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "participants": [
+        {
+          "user_id": "129",
+          "role": "family",
+          "display_name": "Kevin Lau",
+          "avatar_url": null,
+          "joined_at": "2026-11-16T16:00:00Z"
+        },
+        {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip · Lotus Bridge Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-16T16:00:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-16T16:00:00Z"
+    },
+    {
+      "id": "9028",
+      "booking_id": "1033",
+      "booking_reference": "EN-1033",
+      "booking_status": "assigned",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "participants": [
+        {
+          "user_id": "129",
+          "role": "family",
+          "display_name": "Kevin Lau",
+          "avatar_url": null,
+          "joined_at": "2026-11-14T20:00:00Z"
+        },
+        {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip · Lotus Bridge Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-14T20:00:00Z"
+        },
+        {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg",
+          "joined_at": "2026-11-15T20:30:00Z"
+        }
+      ],
+      "last_message": {
+        "id": "9118",
+        "conversation_id": "9028",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "body": "没问题，我会讲广东话。See you soon!",
+        "attachments": [],
+        "created_at": "2026-11-15T22:00:00Z"
+      },
+      "unread_count": 1,
+      "updated_at": "2026-11-15T22:00:00Z"
+    },
+    {
+      "id": "9029",
+      "booking_id": "1034",
+      "booking_reference": "EN-1034",
+      "booking_status": "in_progress",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "participants": [
+        {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang",
+          "avatar_url": null,
+          "joined_at": "2026-11-13T15:00:00Z"
+        },
+        {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip · Lotus Bridge Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-13T15:00:00Z"
+        },
+        {
+          "user_id": "150",
+          "role": "companion",
+          "display_name": "Wen Z.",
+          "avatar_url": "https://media.mock.invalid/avatars/150.jpg",
+          "joined_at": "2026-11-14T15:30:00Z"
+        }
+      ],
+      "last_message": {
+        "id": "9120",
+        "conversation_id": "9029",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009121",
+        "sender": {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang"
+        },
+        "body": "好的，我马上下来。",
+        "attachments": [],
+        "created_at": "2026-11-17T12:59:00Z"
+      },
+      "unread_count": 0,
+      "updated_at": "2026-11-17T12:59:00Z"
+    },
+    {
+      "id": "9030",
+      "booking_id": "1035",
+      "booking_reference": "EN-1035",
+      "booking_status": "completed",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "participants": [
+        {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang",
+          "avatar_url": null,
+          "joined_at": "2026-11-07T15:00:00Z"
+        },
+        {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip · Lotus Bridge Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-07T15:00:00Z"
+        },
+        {
+          "user_id": "151",
+          "role": "companion",
+          "display_name": "Hui Fang W.",
+          "avatar_url": "https://media.mock.invalid/avatars/151.jpg",
+          "joined_at": "2026-11-08T15:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-07T15:00:00Z"
+    },
+    {
+      "id": "9031",
+      "booking_id": "1036",
+      "booking_reference": "EN-1036",
+      "booking_status": "completed",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "participants": [
+        {
+          "user_id": "129",
+          "role": "family",
+          "display_name": "Kevin Lau",
+          "avatar_url": null,
+          "joined_at": "2026-11-05T15:00:00Z"
+        },
+        {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip · Lotus Bridge Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-05T15:00:00Z"
+        },
+        {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg",
+          "joined_at": "2026-11-06T15:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-05T15:00:00Z"
+    },
+    {
+      "id": "9032",
+      "booking_id": "1037",
+      "booking_reference": "EN-1037",
+      "booking_status": "declined",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "participants": [
+        {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang",
+          "avatar_url": null,
+          "joined_at": "2026-11-15T14:00:00Z"
+        },
+        {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip · Lotus Bridge Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-15T14:00:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "id": "9033",
+      "booking_id": "1038",
+      "booking_reference": "EN-1038",
+      "booking_status": "expired",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "participants": [
+        {
+          "user_id": "129",
+          "role": "family",
+          "display_name": "Kevin Lau",
+          "avatar_url": null,
+          "joined_at": "2026-11-11T14:00:00Z"
+        },
+        {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip · Lotus Bridge Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-11T14:00:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "id": "9034",
+      "booking_id": "1039",
+      "booking_reference": "EN-1039",
+      "booking_status": "cancelled",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "participants": [
+        {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang",
+          "avatar_url": null,
+          "joined_at": "2026-11-14T15:00:00Z"
+        },
+        {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip · Lotus Bridge Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-14T15:00:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-14T15:00:00Z"
+    },
+    {
+      "id": "9035",
+      "booking_id": "1040",
+      "booking_reference": "EN-1040",
+      "booking_status": "assigned",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "participants": [
+        {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang",
+          "avatar_url": null,
+          "joined_at": "2026-11-15T16:30:00Z"
+        },
+        {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip · Lotus Bridge Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-15T16:30:00Z"
+        },
+        {
+          "user_id": "142",
+          "role": "companion",
+          "display_name": "Daniel O.",
+          "avatar_url": "https://media.mock.invalid/avatars/142.jpg",
+          "joined_at": "2026-11-16T17:00:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-15T16:30:00Z"
+    },
+    {
+      "id": "9036",
+      "booking_id": "1045",
+      "booking_reference": "EN-1045",
+      "booking_status": "completed",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "participants": [
+        {
+          "user_id": "130",
+          "role": "family",
+          "display_name": "Marcus Johnson",
+          "avatar_url": null,
+          "joined_at": "2026-10-03T14:00:00Z"
+        },
+        {
+          "user_id": "105",
+          "role": "agency_admin",
+          "display_name": "Elena Russo · Chelsea Evergreen Companions",
+          "avatar_url": null,
+          "joined_at": "2026-10-03T14:00:00Z"
+        },
+        {
+          "user_id": "153",
+          "role": "companion",
+          "display_name": "Patrick M.",
+          "avatar_url": "https://media.mock.invalid/avatars/153.jpg",
+          "joined_at": "2026-10-04T14:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-10-03T14:00:00Z"
+    },
+    {
+      "id": "9037",
+      "booking_id": "1046",
+      "booking_reference": "EN-1046",
+      "booking_status": "cancelled",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "participants": [
+        {
+          "user_id": "130",
+          "role": "family",
+          "display_name": "Marcus Johnson",
+          "avatar_url": null,
+          "joined_at": "2026-11-05T15:00:00Z"
+        },
+        {
+          "user_id": "105",
+          "role": "agency_admin",
+          "display_name": "Elena Russo · Chelsea Evergreen Companions",
+          "avatar_url": null,
+          "joined_at": "2026-11-05T15:00:00Z"
+        },
+        {
+          "user_id": "154",
+          "role": "companion",
+          "display_name": "Grace A.",
+          "avatar_url": "https://media.mock.invalid/avatars/154.jpg",
+          "joined_at": "2026-11-06T15:30:00Z"
+        }
+      ],
+      "last_message": null,
+      "unread_count": 0,
+      "updated_at": "2026-11-05T15:00:00Z"
+    }
+  ],
+  "messages": {
+    "9001": [
+      {
+        "id": "9101",
+        "conversation_id": "9001",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009102",
+        "sender": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "body": "Is a 2:00 PM start possible? If not, 3:00 PM works too.",
+        "attachments": [],
+        "created_at": "2026-11-17T13:20:00Z"
+      },
+      {
+        "id": "9102",
+        "conversation_id": "9001",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "body": "We're checking companion availability and will confirm today.",
+        "attachments": [],
+        "created_at": "2026-11-17T13:41:00Z"
+      }
+    ],
+    "9002": [],
+    "9003": [],
+    "9004": [],
+    "9005": [],
+    "9006": [
+      {
+        "id": "9103",
+        "conversation_id": "9006",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009104",
+        "sender": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "body": "Hi! Dad is looking forward to the visit. He prefers Mandarin, and he's usually up from his nap by 2:45.",
+        "attachments": [],
+        "created_at": "2026-11-13T14:30:00Z"
+      },
+      {
+        "id": "9104",
+        "conversation_id": "9006",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "body": "Thanks, Grace. Mei speaks Mandarin and Cantonese — she will arrive at 3:00 PM ET.",
+        "attachments": [],
+        "created_at": "2026-11-14T15:05:00Z"
+      },
+      {
+        "id": "9105",
+        "conversation_id": "9006",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "body": "Hello Grace, I'm Mei. I'll bring a xiangqi set. Is there anything he'd like to talk about?",
+        "attachments": [],
+        "created_at": "2026-11-14T17:40:00Z"
+      },
+      {
+        "id": "9106",
+        "conversation_id": "9006",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009107",
+        "sender": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "body": "This is the side entrance on 84th Street — the main door is under renovation.",
+        "attachments": [
+          {
+            "id": "9503",
+            "mime": "image/jpeg",
+            "size_bytes": 394924,
+            "width": 1200,
+            "height": 1600,
+            "url": "https://media.mock.invalid/chat/9503.jpg",
+            "url_expires_at": "2026-11-17T15:00:00Z"
+          }
+        ],
+        "created_at": "2026-11-17T01:15:00Z"
+      },
+      {
+        "id": "9107",
+        "conversation_id": "9006",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "body": "Got it, thank you! See you tomorrow.",
+        "attachments": [],
+        "created_at": "2026-11-17T12:55:00Z"
+      }
+    ],
+    "9007": [],
+    "9008": [],
+    "9009": [
+      {
+        "id": "9108",
+        "conversation_id": "9009",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "143",
+          "role": "companion",
+          "display_name": "Rosa D."
+        },
+        "body": "I've arrived and we're starting with lunch prep.",
+        "attachments": [],
+        "created_at": "2026-11-17T13:34:00Z"
+      },
+      {
+        "id": "9109",
+        "conversation_id": "9009",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009110",
+        "sender": {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales"
+        },
+        "body": "Wonderful, thank you Rosa!",
+        "attachments": [],
+        "created_at": "2026-11-17T13:40:00Z"
+      }
+    ],
+    "9010": [
+      {
+        "id": "9110",
+        "conversation_id": "9010",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "body": "Your father won two games of xiangqi today!",
+        "attachments": [
+          {
+            "id": "9504",
+            "mime": "image/jpeg",
+            "size_bytes": 404655,
+            "width": 1200,
+            "height": 1600,
+            "url": "https://media.mock.invalid/chat/9504.jpg",
+            "url_expires_at": "2026-11-17T15:00:00Z"
+          }
+        ],
+        "created_at": "2026-11-15T21:05:00Z"
+      },
+      {
+        "id": "9111",
+        "conversation_id": "9010",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009112",
+        "sender": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "body": "That made his week — thank you, Mei.",
+        "attachments": [],
+        "created_at": "2026-11-15T23:30:00Z"
+      }
+    ],
+    "9011": [],
+    "9012": [],
+    "9013": [],
+    "9014": [],
+    "9015": [],
+    "9016": [
+      {
+        "id": "9112",
+        "conversation_id": "9016",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009113",
+        "sender": {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales"
+        },
+        "body": "The visit ended about 20 minutes early. Could you look into it?",
+        "attachments": [],
+        "created_at": "2026-11-15T23:12:00Z"
+      },
+      {
+        "id": "9113",
+        "conversation_id": "9016",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "body": "I'm sorry about that, Linda. We've opened a review and will follow up by Friday.",
+        "attachments": [],
+        "created_at": "2026-11-16T00:02:00Z"
+      }
+    ],
+    "9017": [],
+    "9018": [],
+    "9019": [],
+    "9020": [],
+    "9021": [],
+    "9022": [],
+    "9023": [],
+    "9024": [
+      {
+        "id": "9114",
+        "conversation_id": "9024",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "142",
+          "role": "companion",
+          "display_name": "Daniel O."
+        },
+        "body": "Hi Michael, I'll pick up the groceries on Frank's list before I arrive.",
+        "attachments": [],
+        "created_at": "2026-11-16T22:00:00Z"
+      },
+      {
+        "id": "9115",
+        "conversation_id": "9024",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009116",
+        "sender": {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien"
+        },
+        "body": "Here's his list — the store on Ninth Avenue has everything.",
+        "attachments": [
+          {
+            "id": "9505",
+            "mime": "image/jpeg",
+            "size_bytes": 414386,
+            "width": 1200,
+            "height": 1600,
+            "url": "https://media.mock.invalid/chat/9505.jpg",
+            "url_expires_at": "2026-11-17T15:00:00Z"
+          }
+        ],
+        "created_at": "2026-11-16T22:25:00Z"
+      }
+    ],
+    "9025": [],
+    "9026": [],
+    "9027": [],
+    "9028": [
+      {
+        "id": "9116",
+        "conversation_id": "9028",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "body": "Mei will visit your grandmother at 10:00 AM ET. 梅会在上午十点到。",
+        "attachments": [],
+        "created_at": "2026-11-15T20:45:00Z"
+      },
+      {
+        "id": "9117",
+        "conversation_id": "9028",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009118",
+        "sender": {
+          "user_id": "129",
+          "role": "family",
+          "display_name": "Kevin Lau"
+        },
+        "body": "谢谢！Grandma prefers Cantonese. The buzzer for 3F is the second from the top.",
+        "attachments": [
+          {
+            "id": "9506",
+            "mime": "image/jpeg",
+            "size_bytes": 356000,
+            "width": 1200,
+            "height": 1600,
+            "url": "https://media.mock.invalid/chat/9506.jpg",
+            "url_expires_at": "2026-11-17T15:00:00Z"
+          }
+        ],
+        "created_at": "2026-11-15T21:10:00Z"
+      },
+      {
+        "id": "9118",
+        "conversation_id": "9028",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "body": "没问题，我会讲广东话。See you soon!",
+        "attachments": [],
+        "created_at": "2026-11-15T22:00:00Z"
+      }
+    ],
+    "9029": [
+      {
+        "id": "9119",
+        "conversation_id": "9029",
+        "client_message_id": null,
+        "sender": {
+          "user_id": "150",
+          "role": "companion",
+          "display_name": "Wen Z."
+        },
+        "body": "张阿姨，我已经到楼下了。",
+        "attachments": [],
+        "created_at": "2026-11-17T12:58:00Z"
+      },
+      {
+        "id": "9120",
+        "conversation_id": "9029",
+        "client_message_id": "3f1c2a9e-0d4b-4c8a-9e1f-000000009121",
+        "sender": {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang"
+        },
+        "body": "好的，我马上下来。",
+        "attachments": [],
+        "created_at": "2026-11-17T12:59:00Z"
+      }
+    ],
+    "9030": [],
+    "9031": [],
+    "9032": [],
+    "9033": [],
+    "9034": [],
+    "9035": [],
+    "9036": [],
+    "9037": []
+  },
+  "read_markers": {
+    "9001": {
+      "101": "2026-11-17T13:41:00Z",
+      "121": "2026-11-17T13:41:00Z"
+    },
+    "9002": {
+      "101": "2026-11-17T00:40:00Z",
+      "122": "2026-11-17T00:40:00Z"
+    },
+    "9003": {
+      "101": "2026-11-17T12:05:00Z",
+      "123": "2026-11-17T12:05:00Z"
+    },
+    "9004": {
+      "101": "2026-11-15T15:30:00Z",
+      "123": "2026-11-15T15:30:00Z"
+    },
+    "9005": {
+      "101": "2026-11-16T17:00:00Z",
+      "125": "2026-11-16T17:00:00Z"
+    },
+    "9006": {
+      "101": "2026-11-17T12:55:00Z",
+      "121": "2026-11-17T12:54:00Z",
+      "141": "2026-11-17T12:55:00Z"
+    },
+    "9007": {
+      "101": "2026-11-11T21:45:00Z",
+      "122": "2026-11-11T21:45:00Z",
+      "145": "2026-11-12T22:15:00Z"
+    },
+    "9008": {
+      "101": "2026-11-15T02:10:00Z",
+      "121": "2026-11-15T02:10:00Z",
+      "146": "2026-11-16T02:40:00Z"
+    },
+    "9009": {
+      "101": "2026-11-17T13:40:00Z",
+      "123": "2026-11-17T13:40:00Z",
+      "143": "2026-11-17T13:40:00Z"
+    },
+    "9010": {
+      "101": "2026-11-15T23:30:00Z",
+      "121": "2026-11-15T23:30:00Z",
+      "141": "2026-11-15T23:30:00Z"
+    },
+    "9011": {
+      "101": "2026-11-02T14:00:00Z",
+      "122": "2026-11-02T14:00:00Z",
+      "144": "2026-11-03T14:30:00Z"
+    },
+    "9012": {
+      "101": "2026-10-30T22:00:00Z",
+      "123": "2026-10-30T22:00:00Z",
+      "143": "2026-10-31T22:30:00Z"
+    },
+    "9013": {
+      "101": "2026-11-06T15:00:00Z",
+      "125": "2026-11-06T15:00:00Z",
+      "146": "2026-11-07T15:30:00Z"
+    },
+    "9014": {
+      "101": "2026-10-23T14:00:00Z",
+      "121": "2026-10-23T14:00:00Z",
+      "141": "2026-10-24T14:30:00Z"
+    },
+    "9015": {
+      "101": "2026-11-09T22:00:00Z",
+      "122": "2026-11-09T22:00:00Z",
+      "146": "2026-11-10T22:30:00Z"
+    },
+    "9016": {
+      "101": "2026-11-16T00:02:00Z",
+      "123": "2026-11-16T00:02:00Z",
+      "147": "2026-11-16T00:02:00Z"
+    },
+    "9017": {
+      "101": "2026-11-16T14:00:00Z",
+      "125": "2026-11-16T14:00:00Z"
+    },
+    "9018": {
+      "101": "2026-11-03T15:00:00Z",
+      "121": "2026-11-03T15:00:00Z",
+      "141": "2026-11-04T15:30:00Z"
+    },
+    "9019": {
+      "101": "2026-11-11T17:00:00Z",
+      "122": "2026-11-11T17:00:00Z",
+      "143": "2026-11-12T17:30:00Z"
+    },
+    "9020": {
+      "101": "2026-11-11T13:00:00Z",
+      "123": "2026-11-11T13:00:00Z"
+    },
+    "9021": {
+      "101": "2026-11-10T13:00:00Z",
+      "125": "2026-11-10T13:00:00Z"
+    },
+    "9022": {
+      "101": "2026-10-12T14:00:00Z",
+      "121": "2026-10-12T14:00:00Z",
+      "141": "2026-10-13T14:30:00Z"
+    },
+    "9023": {
+      "101": "2026-10-28T14:00:00Z",
+      "122": "2026-10-28T14:00:00Z",
+      "145": "2026-10-29T14:30:00Z"
+    },
+    "9024": {
+      "101": "2026-11-16T22:25:00Z",
+      "125": "2026-11-16T22:25:00Z",
+      "142": "2026-11-16T22:25:00Z"
+    },
+    "9025": {
+      "101": "2026-11-01T15:00:00Z",
+      "123": "2026-11-01T15:00:00Z",
+      "142": "2026-11-02T15:30:00Z"
+    },
+    "9026": {
+      "102": "2026-11-17T11:50:00Z",
+      "124": "2026-11-17T11:50:00Z"
+    },
+    "9027": {
+      "102": "2026-11-16T16:00:00Z",
+      "129": "2026-11-16T16:00:00Z"
+    },
+    "9028": {
+      "102": "2026-11-15T22:00:00Z",
+      "129": "2026-11-15T21:59:00Z",
+      "141": "2026-11-15T22:00:00Z"
+    },
+    "9029": {
+      "102": "2026-11-17T12:59:00Z",
+      "124": "2026-11-17T12:59:00Z",
+      "150": "2026-11-17T12:59:00Z"
+    },
+    "9030": {
+      "102": "2026-11-07T15:00:00Z",
+      "124": "2026-11-07T15:00:00Z",
+      "151": "2026-11-08T15:30:00Z"
+    },
+    "9031": {
+      "102": "2026-11-05T15:00:00Z",
+      "129": "2026-11-05T15:00:00Z",
+      "141": "2026-11-06T15:30:00Z"
+    },
+    "9032": {
+      "102": "2026-11-15T14:00:00Z",
+      "124": "2026-11-15T14:00:00Z"
+    },
+    "9033": {
+      "102": "2026-11-11T14:00:00Z",
+      "129": "2026-11-11T14:00:00Z"
+    },
+    "9034": {
+      "102": "2026-11-14T15:00:00Z",
+      "124": "2026-11-14T15:00:00Z"
+    },
+    "9035": {
+      "102": "2026-11-15T16:30:00Z",
+      "124": "2026-11-15T16:30:00Z",
+      "142": "2026-11-16T17:00:00Z"
+    },
+    "9036": {
+      "105": "2026-10-03T14:00:00Z",
+      "130": "2026-10-03T14:00:00Z",
+      "153": "2026-10-04T14:30:00Z"
+    },
+    "9037": {
+      "105": "2026-11-05T15:00:00Z",
+      "130": "2026-11-05T15:00:00Z",
+      "154": "2026-11-06T15:30:00Z"
+    }
+  }
+}

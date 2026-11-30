@@ -1,0 +1,131 @@
+{
+  "invitations": [
+    {
+      "id": "701",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "email": "priya.shah@example.com",
+      "full_name": "Priya Shah",
+      "existing_account": false,
+      "status": "accepted",
+      "invited_at": "2026-11-03T15:00:00Z",
+      "expires_at": "2026-11-10T15:00:00Z",
+      "responded_at": "2026-11-10T16:05:00Z"
+    },
+    {
+      "id": "702",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "email": "jordan.ellis@example.com",
+      "full_name": "Jordan Ellis",
+      "existing_account": false,
+      "status": "pending",
+      "invited_at": "2026-11-15T15:00:00Z",
+      "expires_at": "2026-11-22T15:00:00Z",
+      "responded_at": null
+    },
+    {
+      "id": "703",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "email": "marisol.vega@example.com",
+      "full_name": "Marisol Vega",
+      "existing_account": false,
+      "status": "expired",
+      "invited_at": "2026-10-27T14:00:00Z",
+      "expires_at": "2026-11-03T14:00:00Z",
+      "responded_at": null
+    },
+    {
+      "id": "704",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "email": "bianca.romano@example.com",
+      "full_name": "Bianca Romano",
+      "existing_account": false,
+      "status": "revoked",
+      "invited_at": "2026-11-08T15:00:00Z",
+      "expires_at": "2026-11-15T15:00:00Z",
+      "responded_at": "2026-11-09T14:30:00Z"
+    },
+    {
+      "id": "705",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "email": "rosa.delgado@example.com",
+      "full_name": "Rosa Delgado",
+      "existing_account": true,
+      "status": "pending",
+      "invited_at": "2026-11-15T15:30:00Z",
+      "expires_at": "2026-11-22T15:30:00Z",
+      "responded_at": null
+    },
+    {
+      "id": "706",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "email": "chen.hao@example.com",
+      "full_name": "Chen Hao",
+      "existing_account": false,
+      "status": "declined",
+      "invited_at": "2026-11-05T15:00:00Z",
+      "expires_at": "2026-11-12T15:00:00Z",
+      "responded_at": "2026-11-07T00:00:00Z"
+    },
+    {
+      "id": "707",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "email": "mei.lin@example.com",
+      "full_name": "Mei Lin",
+      "existing_account": true,
+      "status": "accepted",
+      "invited_at": "2025-08-28T15:00:00Z",
+      "expires_at": "2025-09-04T15:00:00Z",
+      "responded_at": "2025-08-29T15:00:00Z"
+    }
+  ],
+  "invitation_links": [
+    {
+      "token": "demo-invite-hudson-jordan-valid",
+      "invitation_id": "702",
+      "scenario": "Valid link — C-01 set a password and activate."
+    },
+    {
+      "token": "demo-invite-hudson-marisol-expired",
+      "invitation_id": "703",
+      "scenario": "Expired link — C-03 ask the agency for a new invitation."
+    },
+    {
+      "token": "demo-invite-hudson-bianca-revoked",
+      "invitation_id": "704",
+      "scenario": "Withdrawn by the agency — shown as an invalid link (C-04)."
+    },
+    {
+      "token": "demo-invite-lotus-rosa-existing",
+      "invitation_id": "705",
+      "scenario": "Existing companion account — sign in and accept in the app (C-59)."
+    }
+  ]
+}

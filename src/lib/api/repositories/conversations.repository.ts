@@ -1,0 +1,30 @@
+import { apiClient } from '../client';
+import type { Conversation, ImageAttachment, ListQuery, Message } from '../types';
+
+/**
+ * Booking chats (`/conversations*`, ISO-P): shared by every chat role. The agency sees only its own
+ * agency's conversations; another conversation id answers 404.
+ */
+const id = (value: string) => encodeURIComponent(value);
+
+export interface SendMessageInput {
+  body: string;
+  images: readonly File[];
+  /** One UUID per message draft: a retry sends the same id, so the message is never created twice. */
+  clientMessageId: string;
+}
+
+export const conversationsRepository = {
+  list: (query: ListQuery, signal?: AbortSignal) => apiClient.page<Conversation>('/conversations', query, signal),
+  get: (conversationId: string) => apiClient.get<Conversation>(`/conversations/${id(conversationId)}`),
+  messages: (conversationId: string, query: ListQuery, signal?: AbortSignal) => apiClient.page<Message>(`/conversations/${id(conversationId)}/messages`, query, signal),
+  send: (conversationId: string, input: SendMessageInput) => {
+    const form = new FormData();
+    if (input.body.trim()) form.append('body', input.body.trim());
+    for (const image of input.images) form.append('images', image, image.name);
+    form.append('client_message_id', input.clientMessageId);
+    return apiClient.post<Message>(`/conversations/${id(conversationId)}/messages`, form);
+  },
+  markRead: (conversationId: string) => apiClient.post<void>(`/conversations/${id(conversationId)}/read`),
+  attachment: (attachmentId: string) => apiClient.get<ImageAttachment>(`/attachments/${id(attachmentId)}`),
+};

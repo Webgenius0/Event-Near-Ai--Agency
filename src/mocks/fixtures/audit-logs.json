@@ -1,0 +1,301 @@
+{
+  "audit_logs": [
+    {
+      "id": "30010",
+      "actor": {
+        "user_id": "101",
+        "role": "agency_admin",
+        "display_name": "Olivia Hartman"
+      },
+      "action": "booking.confirmed",
+      "target_type": "booking",
+      "target_id": "1004",
+      "agency_id": "11",
+      "ip": "198.51.100.17",
+      "metadata": {},
+      "created_at": "2026-11-15T18:00:00Z"
+    },
+    {
+      "id": "30009",
+      "actor": {
+        "user_id": null,
+        "role": null,
+        "display_name": "EverNear"
+      },
+      "action": "release.failed",
+      "target_type": "payment_release",
+      "target_id": "7606",
+      "agency_id": "11",
+      "ip": null,
+      "metadata": {
+        "booking_id": "1015",
+        "stripe_error": "balance_insufficient"
+      },
+      "created_at": "2026-11-14T16:57:00Z"
+    },
+    {
+      "id": "30011",
+      "actor": {
+        "user_id": "101",
+        "role": "agency_admin",
+        "display_name": "Olivia Hartman"
+      },
+      "action": "booking.assigned",
+      "target_type": "booking",
+      "target_id": "1006",
+      "agency_id": "11",
+      "ip": "198.51.100.17",
+      "metadata": {
+        "companion_id": "141"
+      },
+      "created_at": "2026-11-14T14:50:00Z"
+    },
+    {
+      "id": "30004",
+      "actor": {
+        "user_id": "100",
+        "role": "super_admin",
+        "display_name": "Avery Collins"
+      },
+      "action": "agency.approved",
+      "target_type": "agency",
+      "target_id": "13",
+      "agency_id": "13",
+      "ip": "203.0.113.24",
+      "metadata": {
+        "name": "Harlem Hearth Companions"
+      },
+      "created_at": "2026-11-12T17:00:00Z"
+    },
+    {
+      "id": "30015",
+      "actor": {
+        "user_id": "102",
+        "role": "agency_admin",
+        "display_name": "Kenneth Yip"
+      },
+      "action": "document.rejected",
+      "target_type": "companion_document",
+      "target_id": "606",
+      "agency_id": "12",
+      "ip": "198.51.100.42",
+      "metadata": {
+        "companion_id": "141",
+        "type": "reference_letter"
+      },
+      "created_at": "2026-11-12T16:15:00Z"
+    },
+    {
+      "id": "30008",
+      "actor": {
+        "user_id": null,
+        "role": null,
+        "display_name": "EverNear"
+      },
+      "action": "refund.succeeded",
+      "target_type": "refund",
+      "target_id": "7502",
+      "agency_id": "11",
+      "ip": null,
+      "metadata": {
+        "booking_id": "1018",
+        "amount_cents": 8400
+      },
+      "created_at": "2026-11-10T23:34:00Z"
+    },
+    {
+      "id": "30007",
+      "actor": {
+        "user_id": "100",
+        "role": "super_admin",
+        "display_name": "Avery Collins"
+      },
+      "action": "booking.cancelled",
+      "target_type": "booking",
+      "target_id": "1046",
+      "agency_id": "15",
+      "ip": "203.0.113.24",
+      "metadata": {
+        "reason": "Chelsea Evergreen Companions is suspended. EverNear cancelled this visit and issued a full refund.",
+        "refund_cents": 8200
+      },
+      "created_at": "2026-11-09T15:00:00Z"
+    },
+    {
+      "id": "30006",
+      "actor": {
+        "user_id": "100",
+        "role": "super_admin",
+        "display_name": "Avery Collins"
+      },
+      "action": "agency.suspended",
+      "target_type": "agency",
+      "target_id": "15",
+      "agency_id": "15",
+      "ip": "203.0.113.24",
+      "metadata": {
+        "reason": "Suspended on Nov 9, 2026 while EverNear reviews an open safety report.",
+        "related_issue_id": "903"
+      },
+      "created_at": "2026-11-09T14:40:00Z"
+    },
+    {
+      "id": "30013",
+      "actor": {
+        "user_id": "101",
+        "role": "agency_admin",
+        "display_name": "Olivia Hartman"
+      },
+      "action": "invitation.revoked",
+      "target_type": "invitation",
+      "target_id": "704",
+      "agency_id": "11",
+      "ip": "198.51.100.17",
+      "metadata": {
+        "email": "bianca.romano@example.com"
+      },
+      "created_at": "2026-11-09T14:30:00Z"
+    },
+    {
+      "id": "30012",
+      "actor": {
+        "user_id": "101",
+        "role": "agency_admin",
+        "display_name": "Olivia Hartman"
+      },
+      "action": "companion.suspended",
+      "target_type": "agency_companion",
+      "target_id": "148",
+      "agency_id": "11",
+      "ip": "198.51.100.17",
+      "metadata": {
+        "reason": "Missed two confirmed visits in October without notice."
+      },
+      "created_at": "2026-11-05T21:00:00Z"
+    },
+    {
+      "id": "30003",
+      "actor": {
+        "user_id": "100",
+        "role": "super_admin",
+        "display_name": "Avery Collins"
+      },
+      "action": "agency.created",
+      "target_type": "agency",
+      "target_id": "13",
+      "agency_id": "13",
+      "ip": "203.0.113.24",
+      "metadata": {
+        "name": "Harlem Hearth Companions",
+        "admin_email": "denise.carter@harlemhearth.example"
+      },
+      "created_at": "2026-11-05T15:00:00Z"
+    },
+    {
+      "id": "30005",
+      "actor": {
+        "user_id": "100",
+        "role": "super_admin",
+        "display_name": "Avery Collins"
+      },
+      "action": "agency.rejected",
+      "target_type": "agency",
+      "target_id": "16",
+      "agency_id": "16",
+      "ip": "203.0.113.24",
+      "metadata": {
+        "reason": "We could not verify the business registration. Please resubmit with a current New York State filing receipt."
+      },
+      "created_at": "2026-10-28T19:00:00Z"
+    },
+    {
+      "id": "30016",
+      "actor": {
+        "user_id": "100",
+        "role": "super_admin",
+        "display_name": "Avery Collins"
+      },
+      "action": "review.hidden",
+      "target_type": "review",
+      "target_id": "953",
+      "agency_id": "11",
+      "ip": "203.0.113.24",
+      "metadata": {
+        "reason": "Shares a personal phone number to arrange private visits."
+      },
+      "created_at": "2026-10-20T14:00:00Z"
+    },
+    {
+      "id": "30017",
+      "actor": {
+        "user_id": "100",
+        "role": "super_admin",
+        "display_name": "Avery Collins"
+      },
+      "action": "settings.updated",
+      "target_type": "platform_settings",
+      "target_id": "platform",
+      "agency_id": null,
+      "ip": "203.0.113.24",
+      "metadata": {
+        "chat_image_max_mb": {
+          "from": 8,
+          "to": 10
+        }
+      },
+      "created_at": "2026-10-03T19:00:00Z"
+    },
+    {
+      "id": "30014",
+      "actor": {
+        "user_id": "101",
+        "role": "agency_admin",
+        "display_name": "Olivia Hartman"
+      },
+      "action": "document.approved",
+      "target_type": "companion_document",
+      "target_id": "603",
+      "agency_id": "11",
+      "ip": "198.51.100.17",
+      "metadata": {
+        "companion_id": "141",
+        "type": "cpr_first_aid"
+      },
+      "created_at": "2026-03-23T15:00:00Z"
+    },
+    {
+      "id": "30002",
+      "actor": {
+        "user_id": "100",
+        "role": "super_admin",
+        "display_name": "Avery Collins"
+      },
+      "action": "agency.approved",
+      "target_type": "agency",
+      "target_id": "12",
+      "agency_id": "12",
+      "ip": "203.0.113.24",
+      "metadata": {
+        "name": "Lotus Bridge Companions"
+      },
+      "created_at": "2025-08-20T18:10:00Z"
+    },
+    {
+      "id": "30001",
+      "actor": {
+        "user_id": "100",
+        "role": "super_admin",
+        "display_name": "Avery Collins"
+      },
+      "action": "agency.approved",
+      "target_type": "agency",
+      "target_id": "11",
+      "agency_id": "11",
+      "ip": "203.0.113.24",
+      "metadata": {
+        "name": "Hudson Care Companions"
+      },
+      "created_at": "2025-03-11T16:30:00Z"
+    }
+  ]
+}

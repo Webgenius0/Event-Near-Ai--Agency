@@ -1,0 +1,799 @@
+{
+  "families": [
+    {
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "status": "active",
+      "email_verified_at": "2025-03-25T15:10:00Z",
+      "created_at": "2025-03-25T15:00:00Z",
+      "agencies": [
+        {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        }
+      ],
+      "booking_count": 7,
+      "recipient_count": 2
+    },
+    {
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "status": "active",
+      "email_verified_at": "2025-04-14T13:05:00Z",
+      "created_at": "2025-04-14T13:00:00Z",
+      "agencies": [
+        {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        }
+      ],
+      "booking_count": 6,
+      "recipient_count": 1
+    },
+    {
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "status": "active",
+      "email_verified_at": "2025-05-03T22:05:00Z",
+      "created_at": "2025-05-03T22:00:00Z",
+      "agencies": [
+        {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        }
+      ],
+      "booking_count": 7,
+      "recipient_count": 2
+    },
+    {
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "status": "active",
+      "email_verified_at": "2025-09-12T14:05:00Z",
+      "created_at": "2025-09-12T14:00:00Z",
+      "agencies": [
+        {
+          "id": "12",
+          "name": "Lotus Bridge Companions",
+          "logo_url": "https://media.mock.invalid/logos/12.png"
+        }
+      ],
+      "booking_count": 6,
+      "recipient_count": 1
+    },
+    {
+      "family": {
+        "id": "125",
+        "full_name": "Michael O'Brien",
+        "email": "michael.obrien@example.com",
+        "phone": "+12125550179",
+        "avatar_url": null
+      },
+      "status": "active",
+      "email_verified_at": "2025-05-20T12:05:00Z",
+      "created_at": "2025-05-20T12:00:00Z",
+      "agencies": [
+        {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        }
+      ],
+      "booking_count": 5,
+      "recipient_count": 1
+    },
+    {
+      "family": {
+        "id": "126",
+        "full_name": "Sophie Laurent",
+        "email": "sophie.laurent@example.com",
+        "phone": "+12125550181",
+        "avatar_url": null
+      },
+      "status": "active",
+      "email_verified_at": "2026-11-16T20:05:00Z",
+      "created_at": "2026-11-16T20:00:00Z",
+      "agencies": [
+        {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        }
+      ],
+      "booking_count": 0,
+      "recipient_count": 0
+    },
+    {
+      "family": {
+        "id": "127",
+        "full_name": "James Whitfield",
+        "email": "james.whitfield@example.com",
+        "phone": "+12125550184",
+        "avatar_url": null
+      },
+      "status": "active",
+      "email_verified_at": null,
+      "created_at": "2026-11-17T13:40:00Z",
+      "agencies": [
+        {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        }
+      ],
+      "booking_count": 0,
+      "recipient_count": 0
+    },
+    {
+      "family": {
+        "id": "128",
+        "full_name": "Anita Desai",
+        "email": "anita.desai@example.com",
+        "phone": "+12125550186",
+        "avatar_url": null
+      },
+      "status": "active",
+      "email_verified_at": "2026-10-02T15:05:00Z",
+      "created_at": "2026-10-02T15:00:00Z",
+      "agencies": [
+        {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        }
+      ],
+      "booking_count": 0,
+      "recipient_count": 1
+    },
+    {
+      "family": {
+        "id": "129",
+        "full_name": "Kevin Lau",
+        "email": "kevin.lau@example.com",
+        "phone": "+12125550188",
+        "avatar_url": null
+      },
+      "status": "active",
+      "email_verified_at": "2025-08-30T14:05:00Z",
+      "created_at": "2025-08-30T14:00:00Z",
+      "agencies": [
+        {
+          "id": "12",
+          "name": "Lotus Bridge Companions",
+          "logo_url": "https://media.mock.invalid/logos/12.png"
+        }
+      ],
+      "booking_count": 4,
+      "recipient_count": 1
+    },
+    {
+      "family": {
+        "id": "130",
+        "full_name": "Marcus Johnson",
+        "email": "marcus.johnson@example.com",
+        "phone": "+12125550189",
+        "avatar_url": null
+      },
+      "status": "active",
+      "email_verified_at": "2025-08-20T14:05:00Z",
+      "created_at": "2025-08-20T14:00:00Z",
+      "agencies": [
+        {
+          "id": "15",
+          "name": "Chelsea Evergreen Companions",
+          "logo_url": null
+        }
+      ],
+      "booking_count": 2,
+      "recipient_count": 1
+    }
+  ],
+  "recipients": {
+    "121": [
+      {
+        "id": "301",
+        "full_name": "Wei Chen",
+        "relationship": "parent",
+        "phone": "+12125550172",
+        "preferred_language": "zh-Hans",
+        "notes": "Enjoys Cantonese opera and xiangqi. Usually naps until 2:30 PM.",
+        "addresses": [
+          {
+            "id": "401",
+            "recipient_id": "301",
+            "label": "Dad's apartment",
+            "line1": "215 West 84th Street",
+            "line2": "Apt 6B",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10024",
+            "access_notes": "Doorman building — give your name at the front desk.",
+            "is_default": true,
+            "has_upcoming_booking": true
+          }
+        ],
+        "has_upcoming_booking": true,
+        "created_at": "2025-03-25T15:20:00Z"
+      },
+      {
+        "id": "303",
+        "full_name": "Grace Chen",
+        "relationship": "myself",
+        "phone": "+12125550171",
+        "preferred_language": "en",
+        "notes": null,
+        "addresses": [
+          {
+            "id": "403",
+            "recipient_id": "303",
+            "label": "Home",
+            "line1": "350 East 72nd Street",
+            "line2": "Apt 11C",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10021",
+            "access_notes": null,
+            "is_default": true,
+            "has_upcoming_booking": true
+          }
+        ],
+        "has_upcoming_booking": true,
+        "created_at": "2025-10-02T15:00:00Z"
+      }
+    ],
+    "122": [
+      {
+        "id": "304",
+        "full_name": "Ruth Feinberg",
+        "relationship": "spouse",
+        "phone": "+12125550175",
+        "preferred_language": "en",
+        "notes": "Loves the Boat Basin, crossword puzzles and Broadway cast albums. Walks slowly — plan bench stops.",
+        "addresses": [
+          {
+            "id": "404",
+            "recipient_id": "304",
+            "label": "Home",
+            "line1": "160 Riverside Drive",
+            "line2": "Apt 9A",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10024",
+            "access_notes": "Use the 88th Street entrance; the elevator is on the left.",
+            "is_default": true,
+            "has_upcoming_booking": true
+          }
+        ],
+        "has_upcoming_booking": true,
+        "created_at": "2025-04-14T13:20:00Z"
+      }
+    ],
+    "123": [
+      {
+        "id": "305",
+        "full_name": "Carmen Morales",
+        "relationship": "parent",
+        "phone": "+12125550177",
+        "preferred_language": "es",
+        "notes": "Prefers Spanish. Enjoys cooking arroz con pollo and watching telenovelas.",
+        "addresses": [
+          {
+            "id": "405",
+            "recipient_id": "305",
+            "label": "Mom's apartment",
+            "line1": "1725 York Avenue",
+            "line2": "Apt 14D",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10128",
+            "access_notes": "Ring the super (1A) if the buzzer does not answer.",
+            "is_default": true,
+            "has_upcoming_booking": true
+          }
+        ],
+        "has_upcoming_booking": true,
+        "created_at": "2025-05-03T22:20:00Z"
+      },
+      {
+        "id": "306",
+        "full_name": "Joyce Whitaker",
+        "relationship": "friend",
+        "phone": "+12125550180",
+        "preferred_language": "en",
+        "notes": "Linda's neighbor and close friend. Loves jazz records and her cat, Duke.",
+        "addresses": [
+          {
+            "id": "406",
+            "recipient_id": "306",
+            "label": "Joyce's apartment",
+            "line1": "55 West 95th Street",
+            "line2": "Apt 2R",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10025",
+            "access_notes": "Walk-up, second floor. Duke may greet you at the door.",
+            "is_default": true,
+            "has_upcoming_booking": true
+          }
+        ],
+        "has_upcoming_booking": true,
+        "created_at": "2025-07-11T22:20:00Z"
+      }
+    ],
+    "124": [
+      {
+        "id": "307",
+        "full_name": "Xiuying Zhang",
+        "relationship": "myself",
+        "phone": "+12125550178",
+        "preferred_language": "zh-Hans",
+        "notes": "喜欢下午打麻将，周末去哥伦布公园散步。",
+        "addresses": [
+          {
+            "id": "407",
+            "recipient_id": "307",
+            "label": "家",
+            "line1": "62 Henry Street",
+            "line2": "Apt 5A",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10002",
+            "access_notes": "按 5A 门铃；电梯在右手边。",
+            "is_default": true,
+            "has_upcoming_booking": true
+          }
+        ],
+        "has_upcoming_booking": true,
+        "created_at": "2025-09-12T14:20:00Z"
+      }
+    ],
+    "125": [
+      {
+        "id": "308",
+        "full_name": "Frank O'Brien",
+        "relationship": "other",
+        "phone": "+12125550185",
+        "preferred_language": "en",
+        "notes": "Michael's uncle. A retired firefighter who loves talking about the Yankees.",
+        "addresses": [
+          {
+            "id": "408",
+            "recipient_id": "308",
+            "label": "Frank's apartment",
+            "line1": "420 West 46th Street",
+            "line2": "Apt 4D",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10036",
+            "access_notes": "Ring 4D; the front door sticks, give it a firm push.",
+            "is_default": true,
+            "has_upcoming_booking": true
+          }
+        ],
+        "has_upcoming_booking": true,
+        "created_at": "2025-05-20T12:20:00Z"
+      }
+    ],
+    "126": [],
+    "127": [],
+    "128": [
+      {
+        "id": "309",
+        "full_name": "Harish Desai",
+        "relationship": "parent",
+        "phone": "+12125550187",
+        "preferred_language": "gu",
+        "notes": "Enjoys cricket on the radio and walks in Inwood Hill Park.",
+        "addresses": [
+          {
+            "id": "409",
+            "recipient_id": "309",
+            "label": "Papa's apartment",
+            "line1": "75 Park Terrace East",
+            "line2": "Apt 3G",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10034",
+            "access_notes": null,
+            "is_default": true,
+            "has_upcoming_booking": false
+          }
+        ],
+        "has_upcoming_booking": false,
+        "created_at": "2026-10-02T15:20:00Z"
+      }
+    ],
+    "129": [
+      {
+        "id": "302",
+        "full_name": "Lan Lau",
+        "relationship": "grandparent",
+        "phone": null,
+        "preferred_language": "yue",
+        "notes": "Likes walks to Columbus Park and dim sum on Saturdays.",
+        "addresses": [
+          {
+            "id": "402",
+            "recipient_id": "302",
+            "label": "Grandma's place",
+            "line1": "41 Mott Street",
+            "line2": "Apt 3F",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10013",
+            "access_notes": "Buzz 3F and wait — the intercom is slow.",
+            "is_default": true,
+            "has_upcoming_booking": true
+          }
+        ],
+        "has_upcoming_booking": true,
+        "created_at": "2025-08-30T15:00:00Z"
+      }
+    ],
+    "130": [
+      {
+        "id": "310",
+        "full_name": "Evelyn Johnson",
+        "relationship": "parent",
+        "phone": "+12125550190",
+        "preferred_language": "en",
+        "notes": "Retired schoolteacher. Loves the High Line, gallery walks and jazz on WBGO.",
+        "addresses": [
+          {
+            "id": "410",
+            "recipient_id": "310",
+            "label": "Home",
+            "line1": "425 West 23rd Street",
+            "line2": "Apt 7D",
+            "city": "New York",
+            "state": "NY",
+            "zip_code": "10011",
+            "access_notes": "Ring 7D; the elevator is past the mailboxes.",
+            "is_default": true,
+            "has_upcoming_booking": false
+          }
+        ],
+        "has_upcoming_booking": false,
+        "created_at": "2025-08-20T14:20:00Z"
+      }
+    ]
+  },
+  "payment_methods": {
+    "121": [
+      {
+        "id": "851",
+        "brand": "visa",
+        "last4": "4242",
+        "exp_month": 8,
+        "exp_year": 2028,
+        "is_default": true
+      },
+      {
+        "id": "852",
+        "brand": "mastercard",
+        "last4": "4444",
+        "exp_month": 12,
+        "exp_year": 2026,
+        "is_default": false
+      }
+    ],
+    "122": [
+      {
+        "id": "853",
+        "brand": "amex",
+        "last4": "0005",
+        "exp_month": 3,
+        "exp_year": 2027,
+        "is_default": true
+      }
+    ],
+    "123": [
+      {
+        "id": "854",
+        "brand": "visa",
+        "last4": "1881",
+        "exp_month": 6,
+        "exp_year": 2029,
+        "is_default": true
+      }
+    ],
+    "124": [
+      {
+        "id": "855",
+        "brand": "visa",
+        "last4": "5556",
+        "exp_month": 11,
+        "exp_year": 2028,
+        "is_default": true
+      }
+    ],
+    "125": [
+      {
+        "id": "856",
+        "brand": "discover",
+        "last4": "1117",
+        "exp_month": 9,
+        "exp_year": 2027,
+        "is_default": true
+      }
+    ],
+    "126": [],
+    "127": [],
+    "128": [
+      {
+        "id": "857",
+        "brand": "mastercard",
+        "last4": "5100",
+        "exp_month": 4,
+        "exp_year": 2028,
+        "is_default": true
+      }
+    ],
+    "129": [],
+    "130": []
+  },
+  "agency_families": {
+    "11": [
+      {
+        "family": {
+          "id": "121",
+          "full_name": "Grace Chen",
+          "email": "grace.chen@example.com",
+          "phone": "+12125550171",
+          "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+        },
+        "first_booking_at": "2026-10-12T14:00:00Z",
+        "last_booking_at": "2026-11-17T13:12:00Z",
+        "booking_count": 7,
+        "upcoming_booking_count": 3,
+        "recipients": [
+          {
+            "id": "301",
+            "full_name": "Wei Chen",
+            "relationship": "parent"
+          },
+          {
+            "id": "303",
+            "full_name": "Grace Chen",
+            "relationship": "myself"
+          }
+        ]
+      },
+      {
+        "family": {
+          "id": "122",
+          "full_name": "Robert Feinberg",
+          "email": "robert.feinberg@example.com",
+          "phone": "+12125550174",
+          "avatar_url": null
+        },
+        "first_booking_at": "2026-10-28T14:00:00Z",
+        "last_booking_at": "2026-11-17T00:40:00Z",
+        "booking_count": 6,
+        "upcoming_booking_count": 2,
+        "recipients": [
+          {
+            "id": "304",
+            "full_name": "Ruth Feinberg",
+            "relationship": "spouse"
+          }
+        ]
+      },
+      {
+        "family": {
+          "id": "123",
+          "full_name": "Linda Morales",
+          "email": "linda.morales@example.com",
+          "phone": "+12125550176",
+          "avatar_url": null
+        },
+        "first_booking_at": "2026-10-30T22:00:00Z",
+        "last_booking_at": "2026-11-17T12:05:00Z",
+        "booking_count": 7,
+        "upcoming_booking_count": 3,
+        "recipients": [
+          {
+            "id": "306",
+            "full_name": "Joyce Whitaker",
+            "relationship": "friend"
+          },
+          {
+            "id": "305",
+            "full_name": "Carmen Morales",
+            "relationship": "parent"
+          }
+        ]
+      },
+      {
+        "family": {
+          "id": "125",
+          "full_name": "Michael O'Brien",
+          "email": "michael.obrien@example.com",
+          "phone": "+12125550179",
+          "avatar_url": null
+        },
+        "first_booking_at": "2026-11-06T15:00:00Z",
+        "last_booking_at": "2026-11-16T17:00:00Z",
+        "booking_count": 5,
+        "upcoming_booking_count": 2,
+        "recipients": [
+          {
+            "id": "308",
+            "full_name": "Frank O'Brien",
+            "relationship": "other"
+          }
+        ]
+      }
+    ],
+    "12": [
+      {
+        "family": {
+          "id": "124",
+          "full_name": "Xiuying Zhang",
+          "email": "xiuying.zhang@example.com",
+          "phone": "+12125550178",
+          "avatar_url": null
+        },
+        "first_booking_at": "2026-11-07T15:00:00Z",
+        "last_booking_at": "2026-11-17T11:50:00Z",
+        "booking_count": 6,
+        "upcoming_booking_count": 3,
+        "recipients": [
+          {
+            "id": "307",
+            "full_name": "Xiuying Zhang",
+            "relationship": "myself"
+          }
+        ]
+      },
+      {
+        "family": {
+          "id": "129",
+          "full_name": "Kevin Lau",
+          "email": "kevin.lau@example.com",
+          "phone": "+12125550188",
+          "avatar_url": null
+        },
+        "first_booking_at": "2026-11-05T15:00:00Z",
+        "last_booking_at": "2026-11-16T16:00:00Z",
+        "booking_count": 4,
+        "upcoming_booking_count": 2,
+        "recipients": [
+          {
+            "id": "302",
+            "full_name": "Lan Lau",
+            "relationship": "grandparent"
+          }
+        ]
+      }
+    ],
+    "13": [],
+    "14": [],
+    "15": [
+      {
+        "family": {
+          "id": "130",
+          "full_name": "Marcus Johnson",
+          "email": "marcus.johnson@example.com",
+          "phone": "+12125550189",
+          "avatar_url": null
+        },
+        "first_booking_at": "2026-10-03T14:00:00Z",
+        "last_booking_at": "2026-11-05T15:00:00Z",
+        "booking_count": 2,
+        "upcoming_booking_count": 0,
+        "recipients": [
+          {
+            "id": "310",
+            "full_name": "Evelyn Johnson",
+            "relationship": "parent"
+          }
+        ]
+      }
+    ],
+    "16": []
+  },
+  "family_invitations": {
+    "11": [
+      {
+        "id": "761",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "full_name": "Helen Park",
+        "email": "helen.park@example.com",
+        "status": "pending",
+        "invited_at": "2026-11-16T15:00:00Z",
+        "expires_at": "2026-11-30T15:00:00Z",
+        "responded_at": null
+      },
+      {
+        "id": "762",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "full_name": "David Rosen",
+        "email": "david.rosen@example.com",
+        "status": "pending",
+        "invited_at": "2026-11-13T15:00:00Z",
+        "expires_at": "2026-11-27T15:00:00Z",
+        "responded_at": null
+      },
+      {
+        "id": "763",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "full_name": "Sophie Laurent",
+        "email": "sophie.laurent@example.com",
+        "status": "accepted",
+        "invited_at": "2026-11-15T15:00:00Z",
+        "expires_at": "2026-11-29T15:00:00Z",
+        "responded_at": "2026-11-16T23:30:00Z"
+      },
+      {
+        "id": "764",
+        "agency": {
+          "id": "11",
+          "name": "Hudson Care Companions",
+          "logo_url": "https://media.mock.invalid/logos/11.png"
+        },
+        "full_name": "Paul Kessler",
+        "email": "paul.kessler@example.com",
+        "status": "expired",
+        "invited_at": "2026-10-28T14:00:00Z",
+        "expires_at": "2026-11-11T14:00:00Z",
+        "responded_at": null
+      }
+    ],
+    "12": [
+      {
+        "id": "765",
+        "agency": {
+          "id": "12",
+          "name": "Lotus Bridge Companions",
+          "logo_url": "https://media.mock.invalid/logos/12.png"
+        },
+        "full_name": "Mei Wong",
+        "email": "mei.wong@example.com",
+        "status": "pending",
+        "invited_at": "2026-11-15T15:00:00Z",
+        "expires_at": "2026-11-29T15:00:00Z",
+        "responded_at": null
+      }
+    ],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": []
+  }
+}

@@ -1,0 +1,4516 @@
+{
+  "bookings": [
+    {
+      "id": "1001",
+      "reference": "EN-1001",
+      "status": "pending",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "201",
+        "name": "Afternoon companionship visit",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "301",
+        "full_name": "Wei Chen",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "401",
+        "recipient_id": "301",
+        "label": "Dad's apartment",
+        "line1": "215 West 84th Street",
+        "line2": "Apt 6B",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Doorman building — give your name at the front desk.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-20T19:00:00Z",
+      "ends_at": "2026-11-20T21:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": "Dad speaks Mandarin and some English. Please bring a deck of cards.",
+      "visit": null,
+      "conversation_id": "9001",
+      "allowed_actions": [],
+      "created_at": "2026-11-17T13:12:00Z",
+      "updated_at": "2026-11-17T13:12:00Z",
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "price": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7001",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": null,
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1002",
+      "reference": "EN-1002",
+      "status": "pending",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "205",
+        "name": "Central Park walk & museum outing",
+        "category": "outings_social"
+      },
+      "companion_preference": "specific_companion",
+      "companion": {
+        "id": "144",
+        "display_name": "Thomas B.",
+        "avatar_url": "https://media.mock.invalid/avatars/144.jpg"
+      },
+      "recipient": {
+        "id": "304",
+        "full_name": "Ruth Feinberg",
+        "relationship": "spouse"
+      },
+      "address": {
+        "id": "404",
+        "recipient_id": "304",
+        "label": "Home",
+        "line1": "160 Riverside Drive",
+        "line2": "Apt 9A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Use the 88th Street entrance; the elevator is on the left.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-22T15:00:00Z",
+      "ends_at": "2026-11-22T18:00:00Z",
+      "duration_minutes": 180,
+      "special_instructions": "Ruth walks slowly — please plan stops at benches along the way.",
+      "visit": null,
+      "conversation_id": "9002",
+      "allowed_actions": [],
+      "created_at": "2026-11-17T00:40:00Z",
+      "updated_at": "2026-11-17T00:40:00Z",
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 13500,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7002",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": null,
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1003",
+      "reference": "EN-1003",
+      "status": "pending",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "204",
+        "name": "Grocery run & errands",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "306",
+        "full_name": "Joyce Whitaker",
+        "relationship": "friend"
+      },
+      "address": {
+        "id": "406",
+        "recipient_id": "306",
+        "label": "Joyce's apartment",
+        "line1": "55 West 95th Street",
+        "line2": "Apt 2R",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10025",
+        "access_notes": "Walk-up, second floor. Duke may greet you at the door.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-19T16:00:00Z",
+      "ends_at": "2026-11-19T17:00:00Z",
+      "duration_minutes": 60,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9003",
+      "allowed_actions": [],
+      "created_at": "2026-11-17T12:05:00Z",
+      "updated_at": "2026-11-17T12:05:00Z",
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 3800,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7003",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": null,
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1004",
+      "reference": "EN-1004",
+      "status": "confirmed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "203",
+        "name": "Light housekeeping & meal prep help",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "305",
+        "full_name": "Carmen Morales",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "405",
+        "recipient_id": "305",
+        "label": "Mom's apartment",
+        "line1": "1725 York Avenue",
+        "line2": "Apt 14D",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10128",
+        "access_notes": "Ring the super (1A) if the buzzer does not answer.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-21T14:00:00Z",
+      "ends_at": "2026-11-21T17:00:00Z",
+      "duration_minutes": 180,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9004",
+      "allowed_actions": [],
+      "created_at": "2026-11-15T15:30:00Z",
+      "updated_at": "2026-11-15T18:00:00Z",
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 11400,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7004",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-15T18:00:00Z",
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1005",
+      "reference": "EN-1005",
+      "status": "confirmed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "206",
+        "name": "Appointment escort (non-medical)",
+        "category": "outings_social"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "308",
+        "full_name": "Frank O'Brien",
+        "relationship": "other"
+      },
+      "address": {
+        "id": "408",
+        "recipient_id": "308",
+        "label": "Frank's apartment",
+        "line1": "420 West 46th Street",
+        "line2": "Apt 4D",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10036",
+        "access_notes": "Ring 4D; the front door sticks, give it a firm push.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-23T18:30:00Z",
+      "ends_at": "2026-11-23T20:30:00Z",
+      "duration_minutes": 120,
+      "special_instructions": "Frank's appointment is at 2:15 PM on West 57th Street. Please wait with him and ride back together.",
+      "visit": null,
+      "conversation_id": "9005",
+      "allowed_actions": [],
+      "created_at": "2026-11-16T17:00:00Z",
+      "updated_at": "2026-11-16T19:30:00Z",
+      "family": {
+        "id": "125",
+        "full_name": "Michael O'Brien",
+        "email": "michael.obrien@example.com",
+        "phone": "+12125550179",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 9000,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7005",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-16T19:30:00Z",
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1006",
+      "reference": "EN-1006",
+      "status": "assigned",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "202",
+        "name": "Reading, puzzles & reminiscence",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "recipient": {
+        "id": "301",
+        "full_name": "Wei Chen",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "401",
+        "recipient_id": "301",
+        "label": "Dad's apartment",
+        "line1": "215 West 84th Street",
+        "line2": "Apt 6B",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Doorman building — give your name at the front desk.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-18T20:00:00Z",
+      "ends_at": "2026-11-18T21:30:00Z",
+      "duration_minutes": 90,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9006",
+      "allowed_actions": [],
+      "created_at": "2026-11-13T14:20:00Z",
+      "updated_at": "2026-11-14T14:50:00Z",
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "price": {
+        "amount_cents": 6000,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7006",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-13T16:50:00Z",
+      "assigned_at": "2026-11-14T14:50:00Z",
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1007",
+      "reference": "EN-1007",
+      "status": "assigned",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "201",
+        "name": "Afternoon companionship visit",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "145",
+        "display_name": "Aisha R.",
+        "avatar_url": "https://media.mock.invalid/avatars/145.jpg"
+      },
+      "recipient": {
+        "id": "304",
+        "full_name": "Ruth Feinberg",
+        "relationship": "spouse"
+      },
+      "address": {
+        "id": "404",
+        "recipient_id": "304",
+        "label": "Home",
+        "line1": "160 Riverside Drive",
+        "line2": "Apt 9A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Use the 88th Street entrance; the elevator is on the left.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-19T19:00:00Z",
+      "ends_at": "2026-11-19T21:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9007",
+      "allowed_actions": [],
+      "created_at": "2026-11-11T21:45:00Z",
+      "updated_at": "2026-11-12T23:15:00Z",
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7007",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-12T00:15:00Z",
+      "assigned_at": "2026-11-12T22:15:00Z",
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1008",
+      "reference": "EN-1008",
+      "status": "assigned",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "205",
+        "name": "Central Park walk & museum outing",
+        "category": "outings_social"
+      },
+      "companion_preference": "specific_companion",
+      "companion": {
+        "id": "146",
+        "display_name": "Kevin P.",
+        "avatar_url": "https://media.mock.invalid/avatars/146.jpg"
+      },
+      "recipient": {
+        "id": "303",
+        "full_name": "Grace Chen",
+        "relationship": "myself"
+      },
+      "address": {
+        "id": "403",
+        "recipient_id": "303",
+        "label": "Home",
+        "line1": "350 East 72nd Street",
+        "line2": "Apt 11C",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10021",
+        "access_notes": null,
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-25T16:00:00Z",
+      "ends_at": "2026-11-25T19:00:00Z",
+      "duration_minutes": 180,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9008",
+      "allowed_actions": [],
+      "created_at": "2026-11-15T02:10:00Z",
+      "updated_at": "2026-11-16T02:40:00Z",
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "price": {
+        "amount_cents": 13500,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7008",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-15T04:40:00Z",
+      "assigned_at": "2026-11-16T02:40:00Z",
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1009",
+      "reference": "EN-1009",
+      "status": "in_progress",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "201",
+        "name": "Afternoon companionship visit",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "143",
+        "display_name": "Rosa D.",
+        "avatar_url": "https://media.mock.invalid/avatars/143.jpg"
+      },
+      "recipient": {
+        "id": "305",
+        "full_name": "Carmen Morales",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "405",
+        "recipient_id": "305",
+        "label": "Mom's apartment",
+        "line1": "1725 York Avenue",
+        "line2": "Apt 14D",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10128",
+        "access_notes": "Ring the super (1A) if the buzzer does not answer.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-17T13:30:00Z",
+      "ends_at": "2026-11-17T15:30:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-17T13:32:00Z",
+        "finished_at": null,
+        "notes": null,
+        "photos": []
+      },
+      "conversation_id": "9009",
+      "allowed_actions": [],
+      "created_at": "2026-11-12T16:00:00Z",
+      "updated_at": "2026-11-17T13:32:00Z",
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7009",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-12T18:30:00Z",
+      "assigned_at": "2026-11-13T16:30:00Z",
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1010",
+      "reference": "EN-1010",
+      "status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "201",
+        "name": "Afternoon companionship visit",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "recipient": {
+        "id": "301",
+        "full_name": "Wei Chen",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "401",
+        "recipient_id": "301",
+        "label": "Dad's apartment",
+        "line1": "215 West 84th Street",
+        "line2": "Apt 6B",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Doorman building — give your name at the front desk.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-15T19:00:00Z",
+      "ends_at": "2026-11-15T21:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-15T19:02:00Z",
+        "finished_at": "2026-11-15T20:57:00Z",
+        "notes": "We played three games of xiangqi and looked at photos from his trip to Guilin. He had tea and a snack and was in high spirits.",
+        "photos": [
+          {
+            "id": "9501",
+            "mime": "image/jpeg",
+            "size_bytes": 431462,
+            "width": 1600,
+            "height": 1200,
+            "url": "https://media.mock.invalid/visit-photos/9501.jpg",
+            "url_expires_at": "2026-11-17T15:00:00Z"
+          }
+        ]
+      },
+      "conversation_id": "9010",
+      "allowed_actions": [],
+      "created_at": "2026-11-08T15:00:00Z",
+      "updated_at": "2026-11-15T20:57:00Z",
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "price": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "payment_status": "release_pending",
+      "release_status": "pending",
+      "payment_id": "7010",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-08T17:30:00Z",
+      "assigned_at": "2026-11-09T15:30:00Z",
+      "completed_at": "2026-11-15T20:57:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1011",
+      "reference": "EN-1011",
+      "status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "205",
+        "name": "Central Park walk & museum outing",
+        "category": "outings_social"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "144",
+        "display_name": "Thomas B.",
+        "avatar_url": "https://media.mock.invalid/avatars/144.jpg"
+      },
+      "recipient": {
+        "id": "304",
+        "full_name": "Ruth Feinberg",
+        "relationship": "spouse"
+      },
+      "address": {
+        "id": "404",
+        "recipient_id": "304",
+        "label": "Home",
+        "line1": "160 Riverside Drive",
+        "line2": "Apt 9A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Use the 88th Street entrance; the elevator is on the left.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-08T15:00:00Z",
+      "ends_at": "2026-11-08T18:00:00Z",
+      "duration_minutes": 180,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-08T15:02:00Z",
+        "finished_at": "2026-11-08T17:57:00Z",
+        "notes": "Walked from 86th Street to the Boat Basin with two bench breaks. Ruth enjoyed the sunshine.",
+        "photos": [
+          {
+            "id": "9502",
+            "mime": "image/jpeg",
+            "size_bytes": 441193,
+            "width": 1600,
+            "height": 1200,
+            "url": "https://media.mock.invalid/visit-photos/9502.jpg",
+            "url_expires_at": "2026-11-17T15:00:00Z"
+          }
+        ]
+      },
+      "conversation_id": "9011",
+      "allowed_actions": [],
+      "created_at": "2026-11-02T14:00:00Z",
+      "updated_at": "2026-11-08T17:57:00Z",
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 13500,
+        "currency": "USD"
+      },
+      "payment_status": "released",
+      "release_status": "released",
+      "payment_id": "7011",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-02T16:30:00Z",
+      "assigned_at": "2026-11-03T14:30:00Z",
+      "completed_at": "2026-11-08T17:57:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1012",
+      "reference": "EN-1012",
+      "status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "203",
+        "name": "Light housekeeping & meal prep help",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "143",
+        "display_name": "Rosa D.",
+        "avatar_url": "https://media.mock.invalid/avatars/143.jpg"
+      },
+      "recipient": {
+        "id": "305",
+        "full_name": "Carmen Morales",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "405",
+        "recipient_id": "305",
+        "label": "Mom's apartment",
+        "line1": "1725 York Avenue",
+        "line2": "Apt 14D",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10128",
+        "access_notes": "Ring the super (1A) if the buzzer does not answer.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-05T14:00:00Z",
+      "ends_at": "2026-11-05T17:00:00Z",
+      "duration_minutes": 180,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-05T14:02:00Z",
+        "finished_at": "2026-11-05T16:57:00Z",
+        "notes": "Cooked arroz con pollo together and folded the laundry. Carmen asked for the same recipe next time.",
+        "photos": []
+      },
+      "conversation_id": "9012",
+      "allowed_actions": [],
+      "created_at": "2026-10-30T22:00:00Z",
+      "updated_at": "2026-11-05T16:57:00Z",
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 11400,
+        "currency": "USD"
+      },
+      "payment_status": "released",
+      "release_status": "released",
+      "payment_id": "7012",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-10-31T00:30:00Z",
+      "assigned_at": "2026-10-31T22:30:00Z",
+      "completed_at": "2026-11-05T16:57:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1013",
+      "reference": "EN-1013",
+      "status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "206",
+        "name": "Appointment escort (non-medical)",
+        "category": "outings_social"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "146",
+        "display_name": "Kevin P.",
+        "avatar_url": "https://media.mock.invalid/avatars/146.jpg"
+      },
+      "recipient": {
+        "id": "308",
+        "full_name": "Frank O'Brien",
+        "relationship": "other"
+      },
+      "address": {
+        "id": "408",
+        "recipient_id": "308",
+        "label": "Frank's apartment",
+        "line1": "420 West 46th Street",
+        "line2": "Apt 4D",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10036",
+        "access_notes": "Ring 4D; the front door sticks, give it a firm push.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-11T18:00:00Z",
+      "ends_at": "2026-11-11T20:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-11T18:02:00Z",
+        "finished_at": "2026-11-11T19:57:00Z",
+        "notes": null,
+        "photos": []
+      },
+      "conversation_id": "9013",
+      "allowed_actions": [],
+      "created_at": "2026-11-06T15:00:00Z",
+      "updated_at": "2026-11-11T19:57:00Z",
+      "family": {
+        "id": "125",
+        "full_name": "Michael O'Brien",
+        "email": "michael.obrien@example.com",
+        "phone": "+12125550179",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 9000,
+        "currency": "USD"
+      },
+      "payment_status": "disputed",
+      "release_status": "pending",
+      "payment_id": "7013",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-06T17:30:00Z",
+      "assigned_at": "2026-11-07T15:30:00Z",
+      "completed_at": "2026-11-11T19:57:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1014",
+      "reference": "EN-1014",
+      "status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "202",
+        "name": "Reading, puzzles & reminiscence",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "recipient": {
+        "id": "301",
+        "full_name": "Wei Chen",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "401",
+        "recipient_id": "301",
+        "label": "Dad's apartment",
+        "line1": "215 West 84th Street",
+        "line2": "Apt 6B",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Doorman building — give your name at the front desk.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-10-28T19:00:00Z",
+      "ends_at": "2026-10-28T20:30:00Z",
+      "duration_minutes": 90,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-10-28T19:02:00Z",
+        "finished_at": "2026-10-28T20:27:00Z",
+        "notes": null,
+        "photos": []
+      },
+      "conversation_id": "9014",
+      "allowed_actions": [],
+      "created_at": "2026-10-23T14:00:00Z",
+      "updated_at": "2026-10-28T20:27:00Z",
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "price": {
+        "amount_cents": 6000,
+        "currency": "USD"
+      },
+      "payment_status": "disputed",
+      "release_status": "reversed",
+      "payment_id": "7014",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-10-23T16:30:00Z",
+      "assigned_at": "2026-10-24T14:30:00Z",
+      "completed_at": "2026-10-28T20:27:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1015",
+      "reference": "EN-1015",
+      "status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "204",
+        "name": "Grocery run & errands",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "146",
+        "display_name": "Kevin P.",
+        "avatar_url": "https://media.mock.invalid/avatars/146.jpg"
+      },
+      "recipient": {
+        "id": "304",
+        "full_name": "Ruth Feinberg",
+        "relationship": "spouse"
+      },
+      "address": {
+        "id": "404",
+        "recipient_id": "304",
+        "label": "Home",
+        "line1": "160 Riverside Drive",
+        "line2": "Apt 9A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Use the 88th Street entrance; the elevator is on the left.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-13T16:00:00Z",
+      "ends_at": "2026-11-13T17:00:00Z",
+      "duration_minutes": 60,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-13T16:02:00Z",
+        "finished_at": "2026-11-13T16:57:00Z",
+        "notes": null,
+        "photos": []
+      },
+      "conversation_id": "9015",
+      "allowed_actions": [],
+      "created_at": "2026-11-09T22:00:00Z",
+      "updated_at": "2026-11-13T16:57:00Z",
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 3800,
+        "currency": "USD"
+      },
+      "payment_status": "release_pending",
+      "release_status": "failed",
+      "payment_id": "7015",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-10T00:30:00Z",
+      "assigned_at": "2026-11-10T22:30:00Z",
+      "completed_at": "2026-11-13T16:57:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": [
+        {
+          "id": "904",
+          "booking_id": "1015",
+          "booking_reference": "EN-1015",
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "reported_by": {
+            "user_id": "122",
+            "role": "family",
+            "display_name": "Robert Feinberg"
+          },
+          "category": "late_or_no_show",
+          "description": "The companion arrived 25 minutes late without a message.",
+          "status": "resolved",
+          "resolution_note": "Subway delay on the 1 train. The agency apologized and shared the companion’s ETA process.",
+          "created_at": "2026-11-13T18:00:00Z",
+          "resolved_at": "2026-11-14T15:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "1016",
+      "reference": "EN-1016",
+      "status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "202",
+        "name": "Reading, puzzles & reminiscence",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "147",
+        "display_name": "Naomi F.",
+        "avatar_url": "https://media.mock.invalid/avatars/147.jpg"
+      },
+      "recipient": {
+        "id": "306",
+        "full_name": "Joyce Whitaker",
+        "relationship": "friend"
+      },
+      "address": {
+        "id": "406",
+        "recipient_id": "306",
+        "label": "Joyce's apartment",
+        "line1": "55 West 95th Street",
+        "line2": "Apt 2R",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10025",
+        "access_notes": "Walk-up, second floor. Duke may greet you at the door.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-14T20:00:00Z",
+      "ends_at": "2026-11-14T21:00:00Z",
+      "duration_minutes": 60,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-14T20:02:00Z",
+        "finished_at": "2026-11-14T20:40:00Z",
+        "notes": null,
+        "photos": []
+      },
+      "conversation_id": "9016",
+      "allowed_actions": [],
+      "created_at": "2026-11-10T14:30:00Z",
+      "updated_at": "2026-11-14T20:40:00Z",
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 4000,
+        "currency": "USD"
+      },
+      "payment_status": "release_pending",
+      "release_status": "pending",
+      "payment_id": "7016",
+      "open_issue_count": 1,
+      "expires_at": null,
+      "confirmed_at": "2026-11-10T17:00:00Z",
+      "assigned_at": "2026-11-11T15:00:00Z",
+      "completed_at": "2026-11-14T20:40:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": [
+        {
+          "id": "901",
+          "booking_id": "1016",
+          "booking_reference": "EN-1016",
+          "agency": {
+            "id": "11",
+            "name": "Hudson Care Companions",
+            "logo_url": "https://media.mock.invalid/logos/11.png"
+          },
+          "reported_by": {
+            "user_id": "123",
+            "role": "family",
+            "display_name": "Linda Morales"
+          },
+          "category": "service_quality",
+          "description": "The visit ended about 20 minutes early and Joyce was left without the puzzle she asked for.",
+          "status": "open",
+          "resolution_note": null,
+          "created_at": "2026-11-15T23:10:00Z",
+          "resolved_at": null
+        }
+      ]
+    },
+    {
+      "id": "1017",
+      "reference": "EN-1017",
+      "status": "declined",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "205",
+        "name": "Central Park walk & museum outing",
+        "category": "outings_social"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "308",
+        "full_name": "Frank O'Brien",
+        "relationship": "other"
+      },
+      "address": {
+        "id": "408",
+        "recipient_id": "308",
+        "label": "Frank's apartment",
+        "line1": "420 West 46th Street",
+        "line2": "Apt 4D",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10036",
+        "access_notes": "Ring 4D; the front door sticks, give it a firm push.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-27T15:00:00Z",
+      "ends_at": "2026-11-27T19:00:00Z",
+      "duration_minutes": 240,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9017",
+      "allowed_actions": [],
+      "created_at": "2026-11-16T14:00:00Z",
+      "updated_at": "2026-11-16T18:15:00Z",
+      "family": {
+        "id": "125",
+        "full_name": "Michael O'Brien",
+        "email": "michael.obrien@example.com",
+        "phone": "+12125550179",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 18000,
+        "currency": "USD"
+      },
+      "payment_status": "refunded",
+      "release_status": "not_eligible",
+      "payment_id": "7017",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": null,
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": "No companion is available for a four-hour outing on that date. Please try a shorter visit or another day.",
+      "issues": []
+    },
+    {
+      "id": "1018",
+      "reference": "EN-1018",
+      "status": "cancelled",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "201",
+        "name": "Afternoon companionship visit",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "recipient": {
+        "id": "301",
+        "full_name": "Wei Chen",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "401",
+        "recipient_id": "301",
+        "label": "Dad's apartment",
+        "line1": "215 West 84th Street",
+        "line2": "Apt 6B",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Doorman building — give your name at the front desk.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-12T19:00:00Z",
+      "ends_at": "2026-11-12T21:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9018",
+      "allowed_actions": [],
+      "created_at": "2026-11-03T15:00:00Z",
+      "updated_at": "2026-11-10T23:30:00Z",
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "price": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "payment_status": "refunded",
+      "release_status": "not_eligible",
+      "payment_id": "7018",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-03T17:30:00Z",
+      "assigned_at": "2026-11-04T15:30:00Z",
+      "completed_at": null,
+      "cancelled_at": "2026-11-10T23:30:00Z",
+      "status_reason": "Dad has a family dinner that day — we will book another afternoon.",
+      "issues": []
+    },
+    {
+      "id": "1019",
+      "reference": "EN-1019",
+      "status": "cancelled",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "203",
+        "name": "Light housekeeping & meal prep help",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "143",
+        "display_name": "Rosa D.",
+        "avatar_url": "https://media.mock.invalid/avatars/143.jpg"
+      },
+      "recipient": {
+        "id": "304",
+        "full_name": "Ruth Feinberg",
+        "relationship": "spouse"
+      },
+      "address": {
+        "id": "404",
+        "recipient_id": "304",
+        "label": "Home",
+        "line1": "160 Riverside Drive",
+        "line2": "Apt 9A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Use the 88th Street entrance; the elevator is on the left.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-24T14:00:00Z",
+      "ends_at": "2026-11-24T17:00:00Z",
+      "duration_minutes": 180,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9019",
+      "allowed_actions": [],
+      "created_at": "2026-11-11T17:00:00Z",
+      "updated_at": "2026-11-16T20:20:00Z",
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 11400,
+        "currency": "USD"
+      },
+      "payment_status": "refunded",
+      "release_status": "not_eligible",
+      "payment_id": "7019",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-11T19:30:00Z",
+      "assigned_at": "2026-11-12T17:30:00Z",
+      "completed_at": null,
+      "cancelled_at": "2026-11-16T20:20:00Z",
+      "status_reason": "Our companion is no longer available on that date. A full refund has been issued.",
+      "issues": []
+    },
+    {
+      "id": "1020",
+      "reference": "EN-1020",
+      "status": "cancelled",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "204",
+        "name": "Grocery run & errands",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "305",
+        "full_name": "Carmen Morales",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "405",
+        "recipient_id": "305",
+        "label": "Mom's apartment",
+        "line1": "1725 York Avenue",
+        "line2": "Apt 14D",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10128",
+        "access_notes": "Ring the super (1A) if the buzzer does not answer.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-16T15:00:00Z",
+      "ends_at": "2026-11-16T16:00:00Z",
+      "duration_minutes": 60,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9020",
+      "allowed_actions": [],
+      "created_at": "2026-11-11T13:00:00Z",
+      "updated_at": "2026-11-16T12:15:00Z",
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 3800,
+        "currency": "USD"
+      },
+      "payment_status": "partially_refunded",
+      "release_status": "not_eligible",
+      "payment_id": "7020",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-11T15:30:00Z",
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": "2026-11-16T12:15:00Z",
+      "status_reason": "Mom wasn't feeling up to a visit this morning.",
+      "issues": []
+    },
+    {
+      "id": "1021",
+      "reference": "EN-1021",
+      "status": "expired",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "201",
+        "name": "Afternoon companionship visit",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "308",
+        "full_name": "Frank O'Brien",
+        "relationship": "other"
+      },
+      "address": {
+        "id": "408",
+        "recipient_id": "308",
+        "label": "Frank's apartment",
+        "line1": "420 West 46th Street",
+        "line2": "Apt 4D",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10036",
+        "access_notes": "Ring 4D; the front door sticks, give it a firm push.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-14T19:00:00Z",
+      "ends_at": "2026-11-14T21:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9021",
+      "allowed_actions": [],
+      "created_at": "2026-11-10T13:00:00Z",
+      "updated_at": "2026-11-13T13:00:00Z",
+      "family": {
+        "id": "125",
+        "full_name": "Michael O'Brien",
+        "email": "michael.obrien@example.com",
+        "phone": "+12125550179",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "payment_status": "refunded",
+      "release_status": "not_eligible",
+      "payment_id": "7021",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": null,
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1022",
+      "reference": "EN-1022",
+      "status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "201",
+        "name": "Afternoon companionship visit",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "recipient": {
+        "id": "301",
+        "full_name": "Wei Chen",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "401",
+        "recipient_id": "301",
+        "label": "Dad's apartment",
+        "line1": "215 West 84th Street",
+        "line2": "Apt 6B",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Doorman building — give your name at the front desk.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-10-18T18:00:00Z",
+      "ends_at": "2026-10-18T20:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-10-18T18:02:00Z",
+        "finished_at": "2026-10-18T19:57:00Z",
+        "notes": null,
+        "photos": []
+      },
+      "conversation_id": "9022",
+      "allowed_actions": [],
+      "created_at": "2026-10-12T14:00:00Z",
+      "updated_at": "2026-10-18T19:57:00Z",
+      "family": {
+        "id": "121",
+        "full_name": "Grace Chen",
+        "email": "grace.chen@example.com",
+        "phone": "+12125550171",
+        "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
+      },
+      "price": {
+        "amount_cents": 8400,
+        "currency": "USD"
+      },
+      "payment_status": "released",
+      "release_status": "released",
+      "payment_id": "7022",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-10-12T16:30:00Z",
+      "assigned_at": "2026-10-13T14:30:00Z",
+      "completed_at": "2026-10-18T19:57:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1023",
+      "reference": "EN-1023",
+      "status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "202",
+        "name": "Reading, puzzles & reminiscence",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "145",
+        "display_name": "Aisha R.",
+        "avatar_url": "https://media.mock.invalid/avatars/145.jpg"
+      },
+      "recipient": {
+        "id": "304",
+        "full_name": "Ruth Feinberg",
+        "relationship": "spouse"
+      },
+      "address": {
+        "id": "404",
+        "recipient_id": "304",
+        "label": "Home",
+        "line1": "160 Riverside Drive",
+        "line2": "Apt 9A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10024",
+        "access_notes": "Use the 88th Street entrance; the elevator is on the left.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-02T20:00:00Z",
+      "ends_at": "2026-11-02T21:30:00Z",
+      "duration_minutes": 90,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-02T20:02:00Z",
+        "finished_at": "2026-11-02T21:27:00Z",
+        "notes": null,
+        "photos": []
+      },
+      "conversation_id": "9023",
+      "allowed_actions": [],
+      "created_at": "2026-10-28T14:00:00Z",
+      "updated_at": "2026-11-02T21:27:00Z",
+      "family": {
+        "id": "122",
+        "full_name": "Robert Feinberg",
+        "email": "robert.feinberg@example.com",
+        "phone": "+12125550174",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 6000,
+        "currency": "USD"
+      },
+      "payment_status": "released",
+      "release_status": "released",
+      "payment_id": "7023",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-10-28T16:30:00Z",
+      "assigned_at": "2026-10-29T14:30:00Z",
+      "completed_at": "2026-11-02T21:27:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1024",
+      "reference": "EN-1024",
+      "status": "assigned",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "204",
+        "name": "Grocery run & errands",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "142",
+        "display_name": "Daniel O.",
+        "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+      },
+      "recipient": {
+        "id": "308",
+        "full_name": "Frank O'Brien",
+        "relationship": "other"
+      },
+      "address": {
+        "id": "408",
+        "recipient_id": "308",
+        "label": "Frank's apartment",
+        "line1": "420 West 46th Street",
+        "line2": "Apt 4D",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10036",
+        "access_notes": "Ring 4D; the front door sticks, give it a firm push.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-20T15:00:00Z",
+      "ends_at": "2026-11-20T16:00:00Z",
+      "duration_minutes": 60,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9024",
+      "allowed_actions": [],
+      "created_at": "2026-11-15T19:00:00Z",
+      "updated_at": "2026-11-16T19:30:00Z",
+      "family": {
+        "id": "125",
+        "full_name": "Michael O'Brien",
+        "email": "michael.obrien@example.com",
+        "phone": "+12125550179",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 3800,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7024",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-15T21:30:00Z",
+      "assigned_at": "2026-11-16T19:30:00Z",
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1025",
+      "reference": "EN-1025",
+      "status": "completed",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "service": {
+        "id": "203",
+        "name": "Light housekeeping & meal prep help",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "142",
+        "display_name": "Daniel O.",
+        "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+      },
+      "recipient": {
+        "id": "306",
+        "full_name": "Joyce Whitaker",
+        "relationship": "friend"
+      },
+      "address": {
+        "id": "406",
+        "recipient_id": "306",
+        "label": "Joyce's apartment",
+        "line1": "55 West 95th Street",
+        "line2": "Apt 2R",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10025",
+        "access_notes": "Walk-up, second floor. Duke may greet you at the door.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-07T15:00:00Z",
+      "ends_at": "2026-11-07T17:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-07T15:02:00Z",
+        "finished_at": "2026-11-07T16:57:00Z",
+        "notes": null,
+        "photos": []
+      },
+      "conversation_id": "9025",
+      "allowed_actions": [],
+      "created_at": "2026-11-01T15:00:00Z",
+      "updated_at": "2026-11-07T16:57:00Z",
+      "family": {
+        "id": "123",
+        "full_name": "Linda Morales",
+        "email": "linda.morales@example.com",
+        "phone": "+12125550176",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 7600,
+        "currency": "USD"
+      },
+      "payment_status": "disputed",
+      "release_status": "released",
+      "payment_id": "7025",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-01T17:30:00Z",
+      "assigned_at": "2026-11-02T15:30:00Z",
+      "completed_at": "2026-11-07T16:57:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1031",
+      "reference": "EN-1031",
+      "status": "pending",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "service": {
+        "id": "211",
+        "name": "Mandarin & Cantonese conversation visit",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "307",
+        "full_name": "Xiuying Zhang",
+        "relationship": "myself"
+      },
+      "address": {
+        "id": "407",
+        "recipient_id": "307",
+        "label": "家",
+        "line1": "62 Henry Street",
+        "line2": "Apt 5A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10002",
+        "access_notes": "按 5A 门铃；电梯在右手边。",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-19T15:00:00Z",
+      "ends_at": "2026-11-19T17:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": "请讲普通话。Please speak Mandarin — I understand a little English.",
+      "visit": null,
+      "conversation_id": "9026",
+      "allowed_actions": [],
+      "created_at": "2026-11-17T11:50:00Z",
+      "updated_at": "2026-11-17T11:50:00Z",
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 7200,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7026",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": null,
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1032",
+      "reference": "EN-1032",
+      "status": "confirmed",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "service": {
+        "id": "213",
+        "name": "Mahjong & community center outing",
+        "category": "outings_social"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "302",
+        "full_name": "Lan Lau",
+        "relationship": "grandparent"
+      },
+      "address": {
+        "id": "402",
+        "recipient_id": "302",
+        "label": "Grandma's place",
+        "line1": "41 Mott Street",
+        "line2": "Apt 3F",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10013",
+        "access_notes": "Buzz 3F and wait — the intercom is slow.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-22T18:00:00Z",
+      "ends_at": "2026-11-22T21:00:00Z",
+      "duration_minutes": 180,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9027",
+      "allowed_actions": [],
+      "created_at": "2026-11-16T16:00:00Z",
+      "updated_at": "2026-11-16T18:30:00Z",
+      "family": {
+        "id": "129",
+        "full_name": "Kevin Lau",
+        "email": "kevin.lau@example.com",
+        "phone": "+12125550188",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 12000,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7027",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-16T18:30:00Z",
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1033",
+      "reference": "EN-1033",
+      "status": "assigned",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "service": {
+        "id": "211",
+        "name": "Mandarin & Cantonese conversation visit",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "recipient": {
+        "id": "302",
+        "full_name": "Lan Lau",
+        "relationship": "grandparent"
+      },
+      "address": {
+        "id": "402",
+        "recipient_id": "302",
+        "label": "Grandma's place",
+        "line1": "41 Mott Street",
+        "line2": "Apt 3F",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10013",
+        "access_notes": "Buzz 3F and wait — the intercom is slow.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-18T15:00:00Z",
+      "ends_at": "2026-11-18T17:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": "Grandma prefers Cantonese.",
+      "visit": null,
+      "conversation_id": "9028",
+      "allowed_actions": [],
+      "created_at": "2026-11-14T20:00:00Z",
+      "updated_at": "2026-11-15T20:30:00Z",
+      "family": {
+        "id": "129",
+        "full_name": "Kevin Lau",
+        "email": "kevin.lau@example.com",
+        "phone": "+12125550188",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 7200,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7028",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-14T22:30:00Z",
+      "assigned_at": "2026-11-15T20:30:00Z",
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1034",
+      "reference": "EN-1034",
+      "status": "in_progress",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "service": {
+        "id": "212",
+        "name": "Chinatown market errands",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "150",
+        "display_name": "Wen Z.",
+        "avatar_url": "https://media.mock.invalid/avatars/150.jpg"
+      },
+      "recipient": {
+        "id": "307",
+        "full_name": "Xiuying Zhang",
+        "relationship": "myself"
+      },
+      "address": {
+        "id": "407",
+        "recipient_id": "307",
+        "label": "家",
+        "line1": "62 Henry Street",
+        "line2": "Apt 5A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10002",
+        "access_notes": "按 5A 门铃；电梯在右手边。",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-17T13:00:00Z",
+      "ends_at": "2026-11-17T15:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-17T13:02:00Z",
+        "finished_at": null,
+        "notes": null,
+        "photos": []
+      },
+      "conversation_id": "9029",
+      "allowed_actions": [],
+      "created_at": "2026-11-13T15:00:00Z",
+      "updated_at": "2026-11-17T13:02:00Z",
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 7000,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7029",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-13T17:30:00Z",
+      "assigned_at": "2026-11-14T15:30:00Z",
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1035",
+      "reference": "EN-1035",
+      "status": "completed",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "service": {
+        "id": "213",
+        "name": "Mahjong & community center outing",
+        "category": "outings_social"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "151",
+        "display_name": "Hui Fang W.",
+        "avatar_url": "https://media.mock.invalid/avatars/151.jpg"
+      },
+      "recipient": {
+        "id": "307",
+        "full_name": "Xiuying Zhang",
+        "relationship": "myself"
+      },
+      "address": {
+        "id": "407",
+        "recipient_id": "307",
+        "label": "家",
+        "line1": "62 Henry Street",
+        "line2": "Apt 5A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10002",
+        "access_notes": "按 5A 门铃；电梯在右手边。",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-12T18:00:00Z",
+      "ends_at": "2026-11-12T21:00:00Z",
+      "duration_minutes": 180,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-12T18:02:00Z",
+        "finished_at": "2026-11-12T20:57:00Z",
+        "notes": "陪张阿姨去华人社区中心打麻将，午饭后一起散步回家。",
+        "photos": []
+      },
+      "conversation_id": "9030",
+      "allowed_actions": [],
+      "created_at": "2026-11-07T15:00:00Z",
+      "updated_at": "2026-11-12T20:57:00Z",
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 12000,
+        "currency": "USD"
+      },
+      "payment_status": "release_pending",
+      "release_status": "pending",
+      "payment_id": "7030",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-07T17:30:00Z",
+      "assigned_at": "2026-11-08T15:30:00Z",
+      "completed_at": "2026-11-12T20:57:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1036",
+      "reference": "EN-1036",
+      "status": "completed",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "service": {
+        "id": "212",
+        "name": "Chinatown market errands",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "recipient": {
+        "id": "302",
+        "full_name": "Lan Lau",
+        "relationship": "grandparent"
+      },
+      "address": {
+        "id": "402",
+        "recipient_id": "302",
+        "label": "Grandma's place",
+        "line1": "41 Mott Street",
+        "line2": "Apt 3F",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10013",
+        "access_notes": "Buzz 3F and wait — the intercom is slow.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-09T15:00:00Z",
+      "ends_at": "2026-11-09T17:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-11-09T15:02:00Z",
+        "finished_at": "2026-11-09T16:57:00Z",
+        "notes": "Bought bok choy, tofu and oranges on Mott Street. Grandma chose a new teapot.",
+        "photos": []
+      },
+      "conversation_id": "9031",
+      "allowed_actions": [],
+      "created_at": "2026-11-05T15:00:00Z",
+      "updated_at": "2026-11-09T16:57:00Z",
+      "family": {
+        "id": "129",
+        "full_name": "Kevin Lau",
+        "email": "kevin.lau@example.com",
+        "phone": "+12125550188",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 7000,
+        "currency": "USD"
+      },
+      "payment_status": "release_pending",
+      "release_status": "pending",
+      "payment_id": "7031",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-05T17:30:00Z",
+      "assigned_at": "2026-11-06T15:30:00Z",
+      "completed_at": "2026-11-09T16:57:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": [
+        {
+          "id": "902",
+          "booking_id": "1036",
+          "booking_reference": "EN-1036",
+          "agency": {
+            "id": "12",
+            "name": "Lotus Bridge Companions",
+            "logo_url": "https://media.mock.invalid/logos/12.png"
+          },
+          "reported_by": {
+            "user_id": "141",
+            "role": "companion",
+            "display_name": "Mei L."
+          },
+          "category": "access_problem",
+          "description": "The building buzzer was not working. Kevin called his grandmother and she came down to let me in after ten minutes.",
+          "status": "resolved",
+          "resolution_note": "The family added \"call Grandma when you arrive\" to the access notes.",
+          "created_at": "2026-11-09T15:20:00Z",
+          "resolved_at": "2026-11-10T17:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "1037",
+      "reference": "EN-1037",
+      "status": "declined",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "service": {
+        "id": "214",
+        "name": "Home organizing help",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "307",
+        "full_name": "Xiuying Zhang",
+        "relationship": "myself"
+      },
+      "address": {
+        "id": "407",
+        "recipient_id": "307",
+        "label": "家",
+        "line1": "62 Henry Street",
+        "line2": "Apt 5A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10002",
+        "access_notes": "按 5A 门铃；电梯在右手边。",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-23T19:00:00Z",
+      "ends_at": "2026-11-23T21:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9032",
+      "allowed_actions": [],
+      "created_at": "2026-11-15T14:00:00Z",
+      "updated_at": "2026-11-15T21:40:00Z",
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 7000,
+        "currency": "USD"
+      },
+      "payment_status": "refunded",
+      "release_status": "not_eligible",
+      "payment_id": "7032",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": null,
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": "We don't have a companion for home organizing on that day. Please try another date.",
+      "issues": []
+    },
+    {
+      "id": "1038",
+      "reference": "EN-1038",
+      "status": "expired",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "service": {
+        "id": "211",
+        "name": "Mandarin & Cantonese conversation visit",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "302",
+        "full_name": "Lan Lau",
+        "relationship": "grandparent"
+      },
+      "address": {
+        "id": "402",
+        "recipient_id": "302",
+        "label": "Grandma's place",
+        "line1": "41 Mott Street",
+        "line2": "Apt 3F",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10013",
+        "access_notes": "Buzz 3F and wait — the intercom is slow.",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-15T15:00:00Z",
+      "ends_at": "2026-11-15T16:00:00Z",
+      "duration_minutes": 60,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9033",
+      "allowed_actions": [],
+      "created_at": "2026-11-11T14:00:00Z",
+      "updated_at": "2026-11-14T14:00:00Z",
+      "family": {
+        "id": "129",
+        "full_name": "Kevin Lau",
+        "email": "kevin.lau@example.com",
+        "phone": "+12125550188",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 3600,
+        "currency": "USD"
+      },
+      "payment_status": "refunded",
+      "release_status": "not_eligible",
+      "payment_id": "7033",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": null,
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1039",
+      "reference": "EN-1039",
+      "status": "cancelled",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "service": {
+        "id": "212",
+        "name": "Chinatown market errands",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": null,
+      "recipient": {
+        "id": "307",
+        "full_name": "Xiuying Zhang",
+        "relationship": "myself"
+      },
+      "address": {
+        "id": "407",
+        "recipient_id": "307",
+        "label": "家",
+        "line1": "62 Henry Street",
+        "line2": "Apt 5A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10002",
+        "access_notes": "按 5A 门铃；电梯在右手边。",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-26T15:00:00Z",
+      "ends_at": "2026-11-26T16:00:00Z",
+      "duration_minutes": 60,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9034",
+      "allowed_actions": [],
+      "created_at": "2026-11-14T15:00:00Z",
+      "updated_at": "2026-11-17T01:00:00Z",
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 3500,
+        "currency": "USD"
+      },
+      "payment_status": "refunded",
+      "release_status": "not_eligible",
+      "payment_id": "7034",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-14T17:30:00Z",
+      "assigned_at": null,
+      "completed_at": null,
+      "cancelled_at": "2026-11-17T01:00:00Z",
+      "status_reason": "那天要去女儿家。",
+      "issues": []
+    },
+    {
+      "id": "1040",
+      "reference": "EN-1040",
+      "status": "assigned",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "service": {
+        "id": "214",
+        "name": "Home organizing help",
+        "category": "everyday_help"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "142",
+        "display_name": "Daniel O.",
+        "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+      },
+      "recipient": {
+        "id": "307",
+        "full_name": "Xiuying Zhang",
+        "relationship": "myself"
+      },
+      "address": {
+        "id": "407",
+        "recipient_id": "307",
+        "label": "家",
+        "line1": "62 Henry Street",
+        "line2": "Apt 5A",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10002",
+        "access_notes": "按 5A 门铃；电梯在右手边。",
+        "is_default": true,
+        "has_upcoming_booking": true
+      },
+      "starts_at": "2026-11-21T19:00:00Z",
+      "ends_at": "2026-11-21T21:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9035",
+      "allowed_actions": [],
+      "created_at": "2026-11-15T16:30:00Z",
+      "updated_at": "2026-11-16T17:00:00Z",
+      "family": {
+        "id": "124",
+        "full_name": "Xiuying Zhang",
+        "email": "xiuying.zhang@example.com",
+        "phone": "+12125550178",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 7000,
+        "currency": "USD"
+      },
+      "payment_status": "paid_held",
+      "release_status": "not_eligible",
+      "payment_id": "7035",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-15T19:00:00Z",
+      "assigned_at": "2026-11-16T17:00:00Z",
+      "completed_at": null,
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": []
+    },
+    {
+      "id": "1045",
+      "reference": "EN-1045",
+      "status": "completed",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "service": {
+        "id": "221",
+        "name": "High Line walk companion",
+        "category": "outings_social"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "153",
+        "display_name": "Patrick M.",
+        "avatar_url": "https://media.mock.invalid/avatars/153.jpg"
+      },
+      "recipient": {
+        "id": "310",
+        "full_name": "Evelyn Johnson",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "410",
+        "recipient_id": "310",
+        "label": "Home",
+        "line1": "425 West 23rd Street",
+        "line2": "Apt 7D",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10011",
+        "access_notes": "Ring 7D; the elevator is past the mailboxes.",
+        "is_default": true,
+        "has_upcoming_booking": false
+      },
+      "starts_at": "2026-10-08T15:00:00Z",
+      "ends_at": "2026-10-08T17:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": {
+        "started_at": "2026-10-08T15:02:00Z",
+        "finished_at": "2026-10-08T16:57:00Z",
+        "notes": null,
+        "photos": []
+      },
+      "conversation_id": "9036",
+      "allowed_actions": [],
+      "created_at": "2026-10-03T14:00:00Z",
+      "updated_at": "2026-10-08T16:57:00Z",
+      "family": {
+        "id": "130",
+        "full_name": "Marcus Johnson",
+        "email": "marcus.johnson@example.com",
+        "phone": "+12125550189",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 8800,
+        "currency": "USD"
+      },
+      "payment_status": "released",
+      "release_status": "released",
+      "payment_id": "7036",
+      "open_issue_count": 1,
+      "expires_at": null,
+      "confirmed_at": "2026-10-03T16:30:00Z",
+      "assigned_at": "2026-10-04T14:30:00Z",
+      "completed_at": "2026-10-08T16:57:00Z",
+      "cancelled_at": null,
+      "status_reason": null,
+      "issues": [
+        {
+          "id": "903",
+          "booking_id": "1045",
+          "booking_reference": "EN-1045",
+          "agency": {
+            "id": "15",
+            "name": "Chelsea Evergreen Companions",
+            "logo_url": null
+          },
+          "reported_by": {
+            "user_id": "130",
+            "role": "family",
+            "display_name": "Marcus Johnson"
+          },
+          "category": "safety",
+          "description": "After the walk the companion left the apartment door unlocked. My mother noticed it two hours later.",
+          "status": "under_review",
+          "resolution_note": null,
+          "created_at": "2026-11-07T22:30:00Z",
+          "resolved_at": null
+        }
+      ]
+    },
+    {
+      "id": "1046",
+      "reference": "EN-1046",
+      "status": "cancelled",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "service": {
+        "id": "222",
+        "name": "Home companionship visit",
+        "category": "at_home_activities"
+      },
+      "companion_preference": "agency_choice",
+      "companion": {
+        "id": "154",
+        "display_name": "Grace A.",
+        "avatar_url": "https://media.mock.invalid/avatars/154.jpg"
+      },
+      "recipient": {
+        "id": "310",
+        "full_name": "Evelyn Johnson",
+        "relationship": "parent"
+      },
+      "address": {
+        "id": "410",
+        "recipient_id": "310",
+        "label": "Home",
+        "line1": "425 West 23rd Street",
+        "line2": "Apt 7D",
+        "city": "New York",
+        "state": "NY",
+        "zip_code": "10011",
+        "access_notes": "Ring 7D; the elevator is past the mailboxes.",
+        "is_default": true,
+        "has_upcoming_booking": false
+      },
+      "starts_at": "2026-11-21T18:00:00Z",
+      "ends_at": "2026-11-21T20:00:00Z",
+      "duration_minutes": 120,
+      "special_instructions": null,
+      "visit": null,
+      "conversation_id": "9037",
+      "allowed_actions": [],
+      "created_at": "2026-11-05T15:00:00Z",
+      "updated_at": "2026-11-09T15:00:00Z",
+      "family": {
+        "id": "130",
+        "full_name": "Marcus Johnson",
+        "email": "marcus.johnson@example.com",
+        "phone": "+12125550189",
+        "avatar_url": null
+      },
+      "price": {
+        "amount_cents": 8200,
+        "currency": "USD"
+      },
+      "payment_status": "refunded",
+      "release_status": "not_eligible",
+      "payment_id": "7037",
+      "open_issue_count": 0,
+      "expires_at": null,
+      "confirmed_at": "2026-11-05T17:30:00Z",
+      "assigned_at": "2026-11-06T15:30:00Z",
+      "completed_at": null,
+      "cancelled_at": "2026-11-09T15:00:00Z",
+      "status_reason": "Chelsea Evergreen Companions is suspended. EverNear cancelled this visit and issued a full refund.",
+      "issues": []
+    }
+  ],
+  "status_history": {
+    "1001": [
+      {
+        "id": "40001",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-17T13:12:00Z"
+      }
+    ],
+    "1002": [
+      {
+        "id": "40002",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-17T00:40:00Z"
+      }
+    ],
+    "1003": [
+      {
+        "id": "40003",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-17T12:05:00Z"
+      }
+    ],
+    "1004": [
+      {
+        "id": "40004",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-15T15:30:00Z"
+      },
+      {
+        "id": "40005",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-15T18:00:00Z"
+      }
+    ],
+    "1005": [
+      {
+        "id": "40006",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-16T17:00:00Z"
+      },
+      {
+        "id": "40007",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-16T19:30:00Z"
+      }
+    ],
+    "1006": [
+      {
+        "id": "40008",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-13T14:20:00Z"
+      },
+      {
+        "id": "40009",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-13T16:50:00Z"
+      },
+      {
+        "id": "40010",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Mei L. assigned.",
+        "at": "2026-11-14T14:50:00Z"
+      }
+    ],
+    "1007": [
+      {
+        "id": "40011",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-11T21:45:00Z"
+      },
+      {
+        "id": "40012",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-12T00:15:00Z"
+      },
+      {
+        "id": "40013",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Aisha R. assigned.",
+        "at": "2026-11-12T22:15:00Z"
+      },
+      {
+        "id": "40014",
+        "from": "assigned",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Rescheduled from Wed, Nov 18, 2:00 PM ET at the family's request.",
+        "at": "2026-11-12T23:15:00Z"
+      }
+    ],
+    "1008": [
+      {
+        "id": "40015",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-15T02:10:00Z"
+      },
+      {
+        "id": "40016",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-15T04:40:00Z"
+      },
+      {
+        "id": "40017",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Kevin P. assigned.",
+        "at": "2026-11-16T02:40:00Z"
+      }
+    ],
+    "1009": [
+      {
+        "id": "40018",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-12T16:00:00Z"
+      },
+      {
+        "id": "40019",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-12T18:30:00Z"
+      },
+      {
+        "id": "40020",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Rosa D. assigned.",
+        "at": "2026-11-13T16:30:00Z"
+      },
+      {
+        "id": "40021",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "143",
+          "role": "companion",
+          "display_name": "Rosa D."
+        },
+        "reason": null,
+        "at": "2026-11-17T13:32:00Z"
+      }
+    ],
+    "1010": [
+      {
+        "id": "40022",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-08T15:00:00Z"
+      },
+      {
+        "id": "40023",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-08T17:30:00Z"
+      },
+      {
+        "id": "40024",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Mei L. assigned.",
+        "at": "2026-11-09T15:30:00Z"
+      },
+      {
+        "id": "40025",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "reason": null,
+        "at": "2026-11-15T19:02:00Z"
+      },
+      {
+        "id": "40026",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "reason": null,
+        "at": "2026-11-15T20:57:00Z"
+      }
+    ],
+    "1011": [
+      {
+        "id": "40027",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-02T14:00:00Z"
+      },
+      {
+        "id": "40028",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-02T16:30:00Z"
+      },
+      {
+        "id": "40029",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Thomas B. assigned.",
+        "at": "2026-11-03T14:30:00Z"
+      },
+      {
+        "id": "40030",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "144",
+          "role": "companion",
+          "display_name": "Thomas B."
+        },
+        "reason": null,
+        "at": "2026-11-08T15:02:00Z"
+      },
+      {
+        "id": "40031",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "144",
+          "role": "companion",
+          "display_name": "Thomas B."
+        },
+        "reason": null,
+        "at": "2026-11-08T17:57:00Z"
+      }
+    ],
+    "1012": [
+      {
+        "id": "40032",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-10-30T22:00:00Z"
+      },
+      {
+        "id": "40033",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-10-31T00:30:00Z"
+      },
+      {
+        "id": "40034",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Rosa D. assigned.",
+        "at": "2026-10-31T22:30:00Z"
+      },
+      {
+        "id": "40035",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "143",
+          "role": "companion",
+          "display_name": "Rosa D."
+        },
+        "reason": null,
+        "at": "2026-11-05T14:02:00Z"
+      },
+      {
+        "id": "40036",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "143",
+          "role": "companion",
+          "display_name": "Rosa D."
+        },
+        "reason": null,
+        "at": "2026-11-05T16:57:00Z"
+      }
+    ],
+    "1013": [
+      {
+        "id": "40037",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-06T15:00:00Z"
+      },
+      {
+        "id": "40038",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-06T17:30:00Z"
+      },
+      {
+        "id": "40039",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Kevin P. assigned.",
+        "at": "2026-11-07T15:30:00Z"
+      },
+      {
+        "id": "40040",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "146",
+          "role": "companion",
+          "display_name": "Kevin P."
+        },
+        "reason": null,
+        "at": "2026-11-11T18:02:00Z"
+      },
+      {
+        "id": "40041",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "146",
+          "role": "companion",
+          "display_name": "Kevin P."
+        },
+        "reason": null,
+        "at": "2026-11-11T19:57:00Z"
+      }
+    ],
+    "1014": [
+      {
+        "id": "40042",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-10-23T14:00:00Z"
+      },
+      {
+        "id": "40043",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-10-23T16:30:00Z"
+      },
+      {
+        "id": "40044",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Mei L. assigned.",
+        "at": "2026-10-24T14:30:00Z"
+      },
+      {
+        "id": "40045",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "reason": null,
+        "at": "2026-10-28T19:02:00Z"
+      },
+      {
+        "id": "40046",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "reason": null,
+        "at": "2026-10-28T20:27:00Z"
+      }
+    ],
+    "1015": [
+      {
+        "id": "40047",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-09T22:00:00Z"
+      },
+      {
+        "id": "40048",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-10T00:30:00Z"
+      },
+      {
+        "id": "40049",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Kevin P. assigned.",
+        "at": "2026-11-10T22:30:00Z"
+      },
+      {
+        "id": "40050",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "146",
+          "role": "companion",
+          "display_name": "Kevin P."
+        },
+        "reason": null,
+        "at": "2026-11-13T16:02:00Z"
+      },
+      {
+        "id": "40051",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "146",
+          "role": "companion",
+          "display_name": "Kevin P."
+        },
+        "reason": null,
+        "at": "2026-11-13T16:57:00Z"
+      }
+    ],
+    "1016": [
+      {
+        "id": "40052",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-10T14:30:00Z"
+      },
+      {
+        "id": "40053",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-10T17:00:00Z"
+      },
+      {
+        "id": "40054",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Naomi F. assigned.",
+        "at": "2026-11-11T15:00:00Z"
+      },
+      {
+        "id": "40055",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "147",
+          "role": "companion",
+          "display_name": "Naomi F."
+        },
+        "reason": null,
+        "at": "2026-11-14T20:02:00Z"
+      },
+      {
+        "id": "40056",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "147",
+          "role": "companion",
+          "display_name": "Naomi F."
+        },
+        "reason": null,
+        "at": "2026-11-14T20:40:00Z"
+      }
+    ],
+    "1017": [
+      {
+        "id": "40057",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-16T14:00:00Z"
+      },
+      {
+        "id": "40058",
+        "from": "pending",
+        "to": "declined",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "No companion is available for a four-hour outing on that date. Please try a shorter visit or another day.",
+        "at": "2026-11-16T18:15:00Z"
+      }
+    ],
+    "1018": [
+      {
+        "id": "40059",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-03T15:00:00Z"
+      },
+      {
+        "id": "40060",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-03T17:30:00Z"
+      },
+      {
+        "id": "40061",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Mei L. assigned.",
+        "at": "2026-11-04T15:30:00Z"
+      },
+      {
+        "id": "40062",
+        "from": "assigned",
+        "to": "cancelled",
+        "actor": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "reason": "Dad has a family dinner that day — we will book another afternoon.",
+        "at": "2026-11-10T23:30:00Z"
+      }
+    ],
+    "1019": [
+      {
+        "id": "40063",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-11T17:00:00Z"
+      },
+      {
+        "id": "40064",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-11T19:30:00Z"
+      },
+      {
+        "id": "40065",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Rosa D. assigned.",
+        "at": "2026-11-12T17:30:00Z"
+      },
+      {
+        "id": "40066",
+        "from": "assigned",
+        "to": "cancelled",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Our companion is no longer available on that date. A full refund has been issued.",
+        "at": "2026-11-16T20:20:00Z"
+      }
+    ],
+    "1020": [
+      {
+        "id": "40067",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-11T13:00:00Z"
+      },
+      {
+        "id": "40068",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-11T15:30:00Z"
+      },
+      {
+        "id": "40069",
+        "from": "confirmed",
+        "to": "cancelled",
+        "actor": {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales"
+        },
+        "reason": "Mom wasn't feeling up to a visit this morning.",
+        "at": "2026-11-16T12:15:00Z"
+      }
+    ],
+    "1021": [
+      {
+        "id": "40070",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-10T13:00:00Z"
+      },
+      {
+        "id": "40071",
+        "from": "pending",
+        "to": "expired",
+        "actor": {
+          "user_id": null,
+          "role": null,
+          "display_name": "EverNear"
+        },
+        "reason": "The agency did not respond before the request expired.",
+        "at": "2026-11-13T13:00:00Z"
+      }
+    ],
+    "1022": [
+      {
+        "id": "40072",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "121",
+          "role": "family",
+          "display_name": "Grace Chen"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-10-12T14:00:00Z"
+      },
+      {
+        "id": "40073",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-10-12T16:30:00Z"
+      },
+      {
+        "id": "40074",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Mei L. assigned.",
+        "at": "2026-10-13T14:30:00Z"
+      },
+      {
+        "id": "40075",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "reason": null,
+        "at": "2026-10-18T18:02:00Z"
+      },
+      {
+        "id": "40076",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "reason": null,
+        "at": "2026-10-18T19:57:00Z"
+      }
+    ],
+    "1023": [
+      {
+        "id": "40077",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "122",
+          "role": "family",
+          "display_name": "Robert Feinberg"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-10-28T14:00:00Z"
+      },
+      {
+        "id": "40078",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-10-28T16:30:00Z"
+      },
+      {
+        "id": "40079",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Aisha R. assigned.",
+        "at": "2026-10-29T14:30:00Z"
+      },
+      {
+        "id": "40080",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "145",
+          "role": "companion",
+          "display_name": "Aisha R."
+        },
+        "reason": null,
+        "at": "2026-11-02T20:02:00Z"
+      },
+      {
+        "id": "40081",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "145",
+          "role": "companion",
+          "display_name": "Aisha R."
+        },
+        "reason": null,
+        "at": "2026-11-02T21:27:00Z"
+      }
+    ],
+    "1024": [
+      {
+        "id": "40082",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "125",
+          "role": "family",
+          "display_name": "Michael O'Brien"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-15T19:00:00Z"
+      },
+      {
+        "id": "40083",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-15T21:30:00Z"
+      },
+      {
+        "id": "40084",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Daniel O. assigned.",
+        "at": "2026-11-16T19:30:00Z"
+      }
+    ],
+    "1025": [
+      {
+        "id": "40085",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "123",
+          "role": "family",
+          "display_name": "Linda Morales"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-01T15:00:00Z"
+      },
+      {
+        "id": "40086",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": null,
+        "at": "2026-11-01T17:30:00Z"
+      },
+      {
+        "id": "40087",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "101",
+          "role": "agency_admin",
+          "display_name": "Olivia Hartman"
+        },
+        "reason": "Daniel O. assigned.",
+        "at": "2026-11-02T15:30:00Z"
+      },
+      {
+        "id": "40088",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "142",
+          "role": "companion",
+          "display_name": "Daniel O."
+        },
+        "reason": null,
+        "at": "2026-11-07T15:02:00Z"
+      },
+      {
+        "id": "40089",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "142",
+          "role": "companion",
+          "display_name": "Daniel O."
+        },
+        "reason": null,
+        "at": "2026-11-07T16:57:00Z"
+      }
+    ],
+    "1031": [
+      {
+        "id": "40090",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-17T11:50:00Z"
+      }
+    ],
+    "1032": [
+      {
+        "id": "40091",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "129",
+          "role": "family",
+          "display_name": "Kevin Lau"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-16T16:00:00Z"
+      },
+      {
+        "id": "40092",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": null,
+        "at": "2026-11-16T18:30:00Z"
+      }
+    ],
+    "1033": [
+      {
+        "id": "40093",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "129",
+          "role": "family",
+          "display_name": "Kevin Lau"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-14T20:00:00Z"
+      },
+      {
+        "id": "40094",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": null,
+        "at": "2026-11-14T22:30:00Z"
+      },
+      {
+        "id": "40095",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": "Mei L. assigned.",
+        "at": "2026-11-15T20:30:00Z"
+      }
+    ],
+    "1034": [
+      {
+        "id": "40096",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-13T15:00:00Z"
+      },
+      {
+        "id": "40097",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": null,
+        "at": "2026-11-13T17:30:00Z"
+      },
+      {
+        "id": "40098",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": "Wen Z. assigned.",
+        "at": "2026-11-14T15:30:00Z"
+      },
+      {
+        "id": "40099",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "150",
+          "role": "companion",
+          "display_name": "Wen Z."
+        },
+        "reason": null,
+        "at": "2026-11-17T13:02:00Z"
+      }
+    ],
+    "1035": [
+      {
+        "id": "40100",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-07T15:00:00Z"
+      },
+      {
+        "id": "40101",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": null,
+        "at": "2026-11-07T17:30:00Z"
+      },
+      {
+        "id": "40102",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": "Hui Fang W. assigned.",
+        "at": "2026-11-08T15:30:00Z"
+      },
+      {
+        "id": "40103",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "151",
+          "role": "companion",
+          "display_name": "Hui Fang W."
+        },
+        "reason": null,
+        "at": "2026-11-12T18:02:00Z"
+      },
+      {
+        "id": "40104",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "151",
+          "role": "companion",
+          "display_name": "Hui Fang W."
+        },
+        "reason": null,
+        "at": "2026-11-12T20:57:00Z"
+      }
+    ],
+    "1036": [
+      {
+        "id": "40105",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "129",
+          "role": "family",
+          "display_name": "Kevin Lau"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-05T15:00:00Z"
+      },
+      {
+        "id": "40106",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": null,
+        "at": "2026-11-05T17:30:00Z"
+      },
+      {
+        "id": "40107",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": "Mei L. assigned.",
+        "at": "2026-11-06T15:30:00Z"
+      },
+      {
+        "id": "40108",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "reason": null,
+        "at": "2026-11-09T15:02:00Z"
+      },
+      {
+        "id": "40109",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "141",
+          "role": "companion",
+          "display_name": "Mei L."
+        },
+        "reason": null,
+        "at": "2026-11-09T16:57:00Z"
+      }
+    ],
+    "1037": [
+      {
+        "id": "40110",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-15T14:00:00Z"
+      },
+      {
+        "id": "40111",
+        "from": "pending",
+        "to": "declined",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": "We don't have a companion for home organizing on that day. Please try another date.",
+        "at": "2026-11-15T21:40:00Z"
+      }
+    ],
+    "1038": [
+      {
+        "id": "40112",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "129",
+          "role": "family",
+          "display_name": "Kevin Lau"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-11T14:00:00Z"
+      },
+      {
+        "id": "40113",
+        "from": "pending",
+        "to": "expired",
+        "actor": {
+          "user_id": null,
+          "role": null,
+          "display_name": "EverNear"
+        },
+        "reason": "The agency did not respond before the request expired.",
+        "at": "2026-11-14T14:00:00Z"
+      }
+    ],
+    "1039": [
+      {
+        "id": "40114",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-14T15:00:00Z"
+      },
+      {
+        "id": "40115",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": null,
+        "at": "2026-11-14T17:30:00Z"
+      },
+      {
+        "id": "40116",
+        "from": "confirmed",
+        "to": "cancelled",
+        "actor": {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang"
+        },
+        "reason": "那天要去女儿家。",
+        "at": "2026-11-17T01:00:00Z"
+      }
+    ],
+    "1040": [
+      {
+        "id": "40117",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "124",
+          "role": "family",
+          "display_name": "Xiuying Zhang"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-15T16:30:00Z"
+      },
+      {
+        "id": "40118",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": null,
+        "at": "2026-11-15T19:00:00Z"
+      },
+      {
+        "id": "40119",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "102",
+          "role": "agency_admin",
+          "display_name": "Kenneth Yip"
+        },
+        "reason": "Daniel O. assigned.",
+        "at": "2026-11-16T17:00:00Z"
+      }
+    ],
+    "1045": [
+      {
+        "id": "40120",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "130",
+          "role": "family",
+          "display_name": "Marcus Johnson"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-10-03T14:00:00Z"
+      },
+      {
+        "id": "40121",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "105",
+          "role": "agency_admin",
+          "display_name": "Elena Russo"
+        },
+        "reason": null,
+        "at": "2026-10-03T16:30:00Z"
+      },
+      {
+        "id": "40122",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "105",
+          "role": "agency_admin",
+          "display_name": "Elena Russo"
+        },
+        "reason": "Patrick M. assigned.",
+        "at": "2026-10-04T14:30:00Z"
+      },
+      {
+        "id": "40123",
+        "from": "assigned",
+        "to": "in_progress",
+        "actor": {
+          "user_id": "153",
+          "role": "companion",
+          "display_name": "Patrick M."
+        },
+        "reason": null,
+        "at": "2026-10-08T15:02:00Z"
+      },
+      {
+        "id": "40124",
+        "from": "in_progress",
+        "to": "completed",
+        "actor": {
+          "user_id": "153",
+          "role": "companion",
+          "display_name": "Patrick M."
+        },
+        "reason": null,
+        "at": "2026-10-08T16:57:00Z"
+      }
+    ],
+    "1046": [
+      {
+        "id": "40125",
+        "from": null,
+        "to": "pending",
+        "actor": {
+          "user_id": "130",
+          "role": "family",
+          "display_name": "Marcus Johnson"
+        },
+        "reason": "Payment received by the agency.",
+        "at": "2026-11-05T15:00:00Z"
+      },
+      {
+        "id": "40126",
+        "from": "pending",
+        "to": "confirmed",
+        "actor": {
+          "user_id": "105",
+          "role": "agency_admin",
+          "display_name": "Elena Russo"
+        },
+        "reason": null,
+        "at": "2026-11-05T17:30:00Z"
+      },
+      {
+        "id": "40127",
+        "from": "confirmed",
+        "to": "assigned",
+        "actor": {
+          "user_id": "105",
+          "role": "agency_admin",
+          "display_name": "Elena Russo"
+        },
+        "reason": "Grace A. assigned.",
+        "at": "2026-11-06T15:30:00Z"
+      },
+      {
+        "id": "40128",
+        "from": "assigned",
+        "to": "cancelled",
+        "actor": {
+          "user_id": "100",
+          "role": "super_admin",
+          "display_name": "Avery Collins"
+        },
+        "reason": "Chelsea Evergreen Companions is suspended. EverNear cancelled this visit and issued a full refund.",
+        "at": "2026-11-09T15:00:00Z"
+      }
+    ]
+  },
+  "booking_issues": [
+    {
+      "id": "901",
+      "booking_id": "1016",
+      "booking_reference": "EN-1016",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "reported_by": {
+        "user_id": "123",
+        "role": "family",
+        "display_name": "Linda Morales"
+      },
+      "category": "service_quality",
+      "description": "The visit ended about 20 minutes early and Joyce was left without the puzzle she asked for.",
+      "status": "open",
+      "resolution_note": null,
+      "created_at": "2026-11-15T23:10:00Z",
+      "resolved_at": null
+    },
+    {
+      "id": "902",
+      "booking_id": "1036",
+      "booking_reference": "EN-1036",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "reported_by": {
+        "user_id": "141",
+        "role": "companion",
+        "display_name": "Mei L."
+      },
+      "category": "access_problem",
+      "description": "The building buzzer was not working. Kevin called his grandmother and she came down to let me in after ten minutes.",
+      "status": "resolved",
+      "resolution_note": "The family added \"call Grandma when you arrive\" to the access notes.",
+      "created_at": "2026-11-09T15:20:00Z",
+      "resolved_at": "2026-11-10T17:00:00Z"
+    },
+    {
+      "id": "903",
+      "booking_id": "1045",
+      "booking_reference": "EN-1045",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "reported_by": {
+        "user_id": "130",
+        "role": "family",
+        "display_name": "Marcus Johnson"
+      },
+      "category": "safety",
+      "description": "After the walk the companion left the apartment door unlocked. My mother noticed it two hours later.",
+      "status": "under_review",
+      "resolution_note": null,
+      "created_at": "2026-11-07T22:30:00Z",
+      "resolved_at": null
+    },
+    {
+      "id": "904",
+      "booking_id": "1015",
+      "booking_reference": "EN-1015",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "reported_by": {
+        "user_id": "122",
+        "role": "family",
+        "display_name": "Robert Feinberg"
+      },
+      "category": "late_or_no_show",
+      "description": "The companion arrived 25 minutes late without a message.",
+      "status": "resolved",
+      "resolution_note": "Subway delay on the 1 train. The agency apologized and shared the companion’s ETA process.",
+      "created_at": "2026-11-13T18:00:00Z",
+      "resolved_at": "2026-11-14T15:00:00Z"
+    }
+  ],
+  "checkouts": {
+    "121": [
+      {
+        "id": "8001",
+        "status": "paid_held",
+        "amount": {
+          "amount_cents": 8400,
+          "currency": "USD"
+        },
+        "client_secret": null,
+        "requires_action": false,
+        "booking_id": "1001",
+        "booking_reference": "EN-1001",
+        "failure": null,
+        "created_at": "2026-11-17T13:09:00Z",
+        "expires_at": "2026-11-17T13:39:00Z"
+      },
+      {
+        "id": "8002",
+        "status": "failed",
+        "amount": {
+          "amount_cents": 8400,
+          "currency": "USD"
+        },
+        "client_secret": null,
+        "requires_action": false,
+        "booking_id": null,
+        "booking_reference": null,
+        "failure": {
+          "code": "card_declined",
+          "message": "Your card was declined. No booking was created and you were not charged."
+        },
+        "created_at": "2026-11-17T13:03:00Z",
+        "expires_at": "2026-11-17T13:33:00Z"
+      },
+      {
+        "id": "8003",
+        "status": "requires_payment",
+        "amount": {
+          "amount_cents": 8400,
+          "currency": "USD"
+        },
+        "client_secret": "pi_mock_8003_secret_demo",
+        "requires_action": false,
+        "booking_id": null,
+        "booking_reference": null,
+        "failure": null,
+        "created_at": "2026-11-17T13:50:00Z",
+        "expires_at": "2026-11-17T14:20:00Z"
+      }
+    ],
+    "122": [
+      {
+        "id": "8004",
+        "status": "processing",
+        "amount": {
+          "amount_cents": 4000,
+          "currency": "USD"
+        },
+        "client_secret": "pi_mock_8004_secret_demo",
+        "requires_action": true,
+        "booking_id": null,
+        "booking_reference": null,
+        "failure": null,
+        "created_at": "2026-11-17T13:55:00Z",
+        "expires_at": "2026-11-17T14:25:00Z"
+      }
+    ],
+    "123": [
+      {
+        "id": "8005",
+        "status": "failed",
+        "amount": {
+          "amount_cents": 3800,
+          "currency": "USD"
+        },
+        "client_secret": null,
+        "requires_action": false,
+        "booking_id": null,
+        "booking_reference": null,
+        "failure": {
+          "code": "authentication_failed",
+          "message": "The card verification (3-D Secure) was not completed. No booking was created."
+        },
+        "created_at": "2026-11-17T02:10:00Z",
+        "expires_at": "2026-11-17T02:40:00Z"
+      }
+    ]
+  }
+}

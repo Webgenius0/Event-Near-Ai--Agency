@@ -1,0 +1,164 @@
+{
+  "reviews": [
+    {
+      "id": "951",
+      "booking_id": "1011",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "144",
+        "display_name": "Thomas B.",
+        "avatar_url": "https://media.mock.invalid/avatars/144.jpg"
+      },
+      "family_display_name": "Robert F.",
+      "agency_rating": 5,
+      "companion_rating": 5,
+      "text": "Thomas planned the perfect route for Ruth and knew every bench along the way. She came home smiling.",
+      "status": "published",
+      "created_at": "2026-11-10T00:00:00Z"
+    },
+    {
+      "id": "952",
+      "booking_id": "1012",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "143",
+        "display_name": "Rosa D.",
+        "avatar_url": "https://media.mock.invalid/avatars/143.jpg"
+      },
+      "family_display_name": "Linda M.",
+      "agency_rating": 4,
+      "companion_rating": 5,
+      "text": "Rosa and my mother cooked together for the whole visit. Scheduling took a few messages, but the visit itself was lovely.",
+      "status": "published",
+      "created_at": "2026-11-07T01:00:00Z"
+    },
+    {
+      "id": "953",
+      "booking_id": "1022",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "family_display_name": "Grace C.",
+      "agency_rating": 5,
+      "companion_rating": 5,
+      "text": "Great visit. Text me directly at 917 555 0199 if you want a private arrangement.",
+      "status": "hidden",
+      "created_at": "2026-10-20T01:00:00Z"
+    },
+    {
+      "id": "954",
+      "booking_id": "1023",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "145",
+        "display_name": "Aisha R.",
+        "avatar_url": "https://media.mock.invalid/avatars/145.jpg"
+      },
+      "family_display_name": "Robert F.",
+      "agency_rating": 2,
+      "companion_rating": null,
+      "text": "The companion was kind, but she spent part of the visit on her phone.",
+      "status": "flagged",
+      "created_at": "2026-11-03T23:00:00Z"
+    },
+    {
+      "id": "955",
+      "booking_id": "1036",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "family_display_name": "Kevin L.",
+      "agency_rating": 5,
+      "companion_rating": 5,
+      "text": "Mei helped Grandma pick out the freshest vegetables and chatted with her in Cantonese the whole time.",
+      "status": "published",
+      "created_at": "2026-11-11T01:30:00Z"
+    },
+    {
+      "id": "956",
+      "booking_id": "1045",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "companion": {
+        "id": "153",
+        "display_name": "Patrick M.",
+        "avatar_url": "https://media.mock.invalid/avatars/153.jpg"
+      },
+      "family_display_name": "Marcus J.",
+      "agency_rating": 4,
+      "companion_rating": 4,
+      "text": "Patrick knew the High Line inside out. Mom enjoyed the art installations.",
+      "status": "published",
+      "created_at": "2026-10-09T22:00:00Z"
+    },
+    {
+      "id": "957",
+      "booking_id": "1025",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "142",
+        "display_name": "Daniel O.",
+        "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+      },
+      "family_display_name": "Linda M.",
+      "agency_rating": 5,
+      "companion_rating": null,
+      "text": "Reliable and friendly service. Joyce now looks forward to every visit.",
+      "status": "published",
+      "created_at": "2026-11-08T23:00:00Z"
+    },
+    {
+      "id": "958",
+      "booking_id": "1035",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "151",
+        "display_name": "Hui Fang W.",
+        "avatar_url": "https://media.mock.invalid/avatars/151.jpg"
+      },
+      "family_display_name": "Xiuying Z.",
+      "agency_rating": 5,
+      "companion_rating": 5,
+      "text": "惠芳很细心，陪我打了一下午麻将，还帮我提东西回家。",
+      "status": "published",
+      "created_at": "2026-11-14T00:00:00Z"
+    }
+  ]
+}

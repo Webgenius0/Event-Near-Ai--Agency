@@ -1,0 +1,224 @@
+{
+  "manhattan_zip_codes": [
+    {
+      "zip_code": "10001",
+      "neighborhood": "Chelsea · Midtown South",
+      "neighborhood_zh": "切尔西 · 中城南"
+    },
+    {
+      "zip_code": "10002",
+      "neighborhood": "Lower East Side · Chinatown",
+      "neighborhood_zh": "下东区 · 华埠"
+    },
+    {
+      "zip_code": "10003",
+      "neighborhood": "East Village · Gramercy",
+      "neighborhood_zh": "东村 · 格拉梅西"
+    },
+    {
+      "zip_code": "10004",
+      "neighborhood": "Financial District",
+      "neighborhood_zh": "金融区"
+    },
+    {
+      "zip_code": "10005",
+      "neighborhood": "Financial District",
+      "neighborhood_zh": "金融区"
+    },
+    {
+      "zip_code": "10006",
+      "neighborhood": "Financial District",
+      "neighborhood_zh": "金融区"
+    },
+    {
+      "zip_code": "10007",
+      "neighborhood": "Tribeca · Civic Center",
+      "neighborhood_zh": "翠贝卡 · 市政中心"
+    },
+    {
+      "zip_code": "10009",
+      "neighborhood": "East Village",
+      "neighborhood_zh": "东村"
+    },
+    {
+      "zip_code": "10010",
+      "neighborhood": "Gramercy · Flatiron",
+      "neighborhood_zh": "格拉梅西 · 熨斗区"
+    },
+    {
+      "zip_code": "10011",
+      "neighborhood": "Chelsea",
+      "neighborhood_zh": "切尔西"
+    },
+    {
+      "zip_code": "10012",
+      "neighborhood": "SoHo · Greenwich Village",
+      "neighborhood_zh": "苏豪 · 格林威治村"
+    },
+    {
+      "zip_code": "10013",
+      "neighborhood": "Tribeca · SoHo · Chinatown",
+      "neighborhood_zh": "翠贝卡 · 苏豪 · 华埠"
+    },
+    {
+      "zip_code": "10014",
+      "neighborhood": "West Village",
+      "neighborhood_zh": "西村"
+    },
+    {
+      "zip_code": "10016",
+      "neighborhood": "Murray Hill",
+      "neighborhood_zh": "默里山"
+    },
+    {
+      "zip_code": "10017",
+      "neighborhood": "Midtown East",
+      "neighborhood_zh": "中城东"
+    },
+    {
+      "zip_code": "10018",
+      "neighborhood": "Garment District",
+      "neighborhood_zh": "服装区"
+    },
+    {
+      "zip_code": "10019",
+      "neighborhood": "Midtown West · Hell's Kitchen",
+      "neighborhood_zh": "中城西 · 地狱厨房"
+    },
+    {
+      "zip_code": "10021",
+      "neighborhood": "Upper East Side",
+      "neighborhood_zh": "上东区"
+    },
+    {
+      "zip_code": "10022",
+      "neighborhood": "Midtown East",
+      "neighborhood_zh": "中城东"
+    },
+    {
+      "zip_code": "10023",
+      "neighborhood": "Upper West Side",
+      "neighborhood_zh": "上西区"
+    },
+    {
+      "zip_code": "10024",
+      "neighborhood": "Upper West Side",
+      "neighborhood_zh": "上西区"
+    },
+    {
+      "zip_code": "10025",
+      "neighborhood": "Upper West Side · Manhattan Valley",
+      "neighborhood_zh": "上西区 · 曼哈顿谷"
+    },
+    {
+      "zip_code": "10026",
+      "neighborhood": "Central Harlem",
+      "neighborhood_zh": "中哈莱姆"
+    },
+    {
+      "zip_code": "10027",
+      "neighborhood": "Harlem · Morningside Heights",
+      "neighborhood_zh": "哈莱姆 · 晨边高地"
+    },
+    {
+      "zip_code": "10028",
+      "neighborhood": "Upper East Side · Yorkville",
+      "neighborhood_zh": "上东区 · 约克维尔"
+    },
+    {
+      "zip_code": "10029",
+      "neighborhood": "East Harlem",
+      "neighborhood_zh": "东哈莱姆"
+    },
+    {
+      "zip_code": "10030",
+      "neighborhood": "Central Harlem",
+      "neighborhood_zh": "中哈莱姆"
+    },
+    {
+      "zip_code": "10031",
+      "neighborhood": "Hamilton Heights",
+      "neighborhood_zh": "汉密尔顿高地"
+    },
+    {
+      "zip_code": "10032",
+      "neighborhood": "Washington Heights",
+      "neighborhood_zh": "华盛顿高地"
+    },
+    {
+      "zip_code": "10033",
+      "neighborhood": "Washington Heights",
+      "neighborhood_zh": "华盛顿高地"
+    },
+    {
+      "zip_code": "10034",
+      "neighborhood": "Inwood",
+      "neighborhood_zh": "因伍德"
+    },
+    {
+      "zip_code": "10035",
+      "neighborhood": "East Harlem",
+      "neighborhood_zh": "东哈莱姆"
+    },
+    {
+      "zip_code": "10036",
+      "neighborhood": "Midtown · Times Square",
+      "neighborhood_zh": "中城 · 时代广场"
+    },
+    {
+      "zip_code": "10037",
+      "neighborhood": "Central Harlem",
+      "neighborhood_zh": "中哈莱姆"
+    },
+    {
+      "zip_code": "10038",
+      "neighborhood": "Financial District · Seaport",
+      "neighborhood_zh": "金融区 · 南街海港"
+    },
+    {
+      "zip_code": "10039",
+      "neighborhood": "Central Harlem",
+      "neighborhood_zh": "中哈莱姆"
+    },
+    {
+      "zip_code": "10040",
+      "neighborhood": "Washington Heights · Inwood",
+      "neighborhood_zh": "华盛顿高地 · 因伍德"
+    },
+    {
+      "zip_code": "10044",
+      "neighborhood": "Roosevelt Island",
+      "neighborhood_zh": "罗斯福岛"
+    },
+    {
+      "zip_code": "10065",
+      "neighborhood": "Upper East Side · Lenox Hill",
+      "neighborhood_zh": "上东区 · 雷诺克斯山"
+    },
+    {
+      "zip_code": "10069",
+      "neighborhood": "Upper West Side · Lincoln Square",
+      "neighborhood_zh": "上西区 · 林肯广场"
+    },
+    {
+      "zip_code": "10075",
+      "neighborhood": "Upper East Side",
+      "neighborhood_zh": "上东区"
+    },
+    {
+      "zip_code": "10128",
+      "neighborhood": "Upper East Side · Carnegie Hill",
+      "neighborhood_zh": "上东区 · 卡内基山"
+    },
+    {
+      "zip_code": "10280",
+      "neighborhood": "Battery Park City",
+      "neighborhood_zh": "炮台公园城"
+    },
+    {
+      "zip_code": "10282",
+      "neighborhood": "Battery Park City",
+      "neighborhood_zh": "炮台公园城"
+    }
+  ]
+}

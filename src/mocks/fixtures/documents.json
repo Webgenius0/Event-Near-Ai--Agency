@@ -1,0 +1,1117 @@
+{
+  "documents": [
+    {
+      "id": "601",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "mei-lin-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202237,
+        "url": "https://media.mock.invalid/documents/601.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-09-30",
+      "submitted_at": "2025-03-27T14:00:00Z",
+      "reviewed_at": "2025-03-29T19:00:00Z",
+      "created_at": "2025-03-24T14:00:00Z"
+    },
+    {
+      "id": "602",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "mei-lin-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202274,
+        "url": "https://media.mock.invalid/documents/602.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2030-02-14",
+      "submitted_at": "2025-03-27T14:05:00Z",
+      "reviewed_at": "2025-03-29T19:05:00Z",
+      "created_at": "2025-03-24T14:05:00Z"
+    },
+    {
+      "id": "603",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "type": "cpr_first_aid",
+      "type_label": "CPR & First Aid certificate",
+      "required": false,
+      "status": "approved",
+      "file": {
+        "name": "mei-lin-cpr-first-aid.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202311,
+        "url": "https://media.mock.invalid/documents/603.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-03-15",
+      "submitted_at": "2026-03-22T13:00:00Z",
+      "reviewed_at": "2026-03-23T15:00:00Z",
+      "created_at": "2026-03-19T13:00:00Z"
+    },
+    {
+      "id": "604",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "under_review",
+      "file": {
+        "name": "mei-lin-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202348,
+        "url": "https://media.mock.invalid/documents/604.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": null,
+      "submitted_at": "2026-11-16T00:30:00Z",
+      "reviewed_at": null,
+      "created_at": "2026-11-13T00:30:00Z"
+    },
+    {
+      "id": "605",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "mei-lin-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202385,
+        "url": "https://media.mock.invalid/documents/605.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2030-02-14",
+      "submitted_at": "2025-08-29T14:00:00Z",
+      "reviewed_at": "2025-08-30T20:00:00Z",
+      "created_at": "2025-08-26T14:00:00Z"
+    },
+    {
+      "id": "606",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "141",
+        "display_name": "Mei L.",
+        "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+      },
+      "type": "reference_letter",
+      "type_label": "Reference letter",
+      "required": true,
+      "status": "rejected",
+      "file": {
+        "name": "mei-lin-reference-letter.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202422,
+        "url": "https://media.mock.invalid/documents/606.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": "The letter isn't signed. Please upload a signed copy that includes the referee's phone number.",
+      "expires_at": null,
+      "submitted_at": "2026-11-12T01:00:00Z",
+      "reviewed_at": "2026-11-12T16:15:00Z",
+      "created_at": "2026-11-09T01:00:00Z"
+    },
+    {
+      "id": "607",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "142",
+        "display_name": "Daniel O.",
+        "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "expired",
+      "file": {
+        "name": "daniel-okafor-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202459,
+        "url": "https://media.mock.invalid/documents/607.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2026-11-01",
+      "submitted_at": "2024-11-17T15:00:00Z",
+      "reviewed_at": "2024-11-19T20:00:00Z",
+      "created_at": "2024-11-14T15:00:00Z"
+    },
+    {
+      "id": "608",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "142",
+        "display_name": "Daniel O.",
+        "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "daniel-okafor-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202496,
+        "url": "https://media.mock.invalid/documents/608.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2029-06-30",
+      "submitted_at": "2025-03-22T14:00:00Z",
+      "reviewed_at": "2025-03-23T19:00:00Z",
+      "created_at": "2025-03-19T14:00:00Z"
+    },
+    {
+      "id": "609",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "142",
+        "display_name": "Daniel O.",
+        "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+      },
+      "type": "cpr_first_aid",
+      "type_label": "CPR & First Aid certificate",
+      "required": false,
+      "status": "missing",
+      "file": null,
+      "rejection_reason": null,
+      "expires_at": null,
+      "submitted_at": null,
+      "reviewed_at": null,
+      "created_at": "2025-03-22T15:00:00Z"
+    },
+    {
+      "id": "610",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "142",
+        "display_name": "Daniel O.",
+        "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "daniel-okafor-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202570,
+        "url": "https://media.mock.invalid/documents/610.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2026-12-07",
+      "submitted_at": "2025-09-03T14:00:00Z",
+      "reviewed_at": "2025-09-04T18:00:00Z",
+      "created_at": "2025-08-31T14:00:00Z"
+    },
+    {
+      "id": "611",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "142",
+        "display_name": "Daniel O.",
+        "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "daniel-okafor-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202607,
+        "url": "https://media.mock.invalid/documents/611.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2029-06-30",
+      "submitted_at": "2025-09-03T14:05:00Z",
+      "reviewed_at": "2025-09-04T18:05:00Z",
+      "created_at": "2025-08-31T14:05:00Z"
+    },
+    {
+      "id": "612",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "142",
+        "display_name": "Daniel O.",
+        "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+      },
+      "type": "reference_letter",
+      "type_label": "Reference letter",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "daniel-okafor-reference-letter.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202644,
+        "url": "https://media.mock.invalid/documents/612.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": null,
+      "submitted_at": "2025-09-03T14:10:00Z",
+      "reviewed_at": "2025-09-04T18:10:00Z",
+      "created_at": "2025-08-31T14:10:00Z"
+    },
+    {
+      "id": "613",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "143",
+        "display_name": "Rosa D.",
+        "avatar_url": "https://media.mock.invalid/avatars/143.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "rosa-delgado-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202681,
+        "url": "https://media.mock.invalid/documents/613.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-04-01",
+      "submitted_at": "2025-04-01T14:00:00Z",
+      "reviewed_at": "2025-04-02T19:00:00Z",
+      "created_at": "2025-03-29T14:00:00Z"
+    },
+    {
+      "id": "614",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "143",
+        "display_name": "Rosa D.",
+        "avatar_url": "https://media.mock.invalid/avatars/143.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "rosa-delgado-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202718,
+        "url": "https://media.mock.invalid/documents/614.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2028-08-08",
+      "submitted_at": "2025-04-01T14:05:00Z",
+      "reviewed_at": "2025-04-02T19:05:00Z",
+      "created_at": "2025-03-29T14:05:00Z"
+    },
+    {
+      "id": "615",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "144",
+        "display_name": "Thomas B.",
+        "avatar_url": "https://media.mock.invalid/avatars/144.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "thomas-brennan-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202755,
+        "url": "https://media.mock.invalid/documents/615.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-04-09",
+      "submitted_at": "2025-04-11T14:00:00Z",
+      "reviewed_at": "2025-04-12T19:00:00Z",
+      "created_at": "2025-04-08T14:00:00Z"
+    },
+    {
+      "id": "616",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "144",
+        "display_name": "Thomas B.",
+        "avatar_url": "https://media.mock.invalid/avatars/144.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "thomas-brennan-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202792,
+        "url": "https://media.mock.invalid/documents/616.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2031-01-20",
+      "submitted_at": "2025-04-11T14:05:00Z",
+      "reviewed_at": "2025-04-12T19:05:00Z",
+      "created_at": "2025-04-08T14:05:00Z"
+    },
+    {
+      "id": "617",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "145",
+        "display_name": "Aisha R.",
+        "avatar_url": "https://media.mock.invalid/avatars/145.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "aisha-rahman-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202829,
+        "url": "https://media.mock.invalid/documents/617.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-05-05",
+      "submitted_at": "2025-05-06T14:00:00Z",
+      "reviewed_at": "2025-05-07T19:00:00Z",
+      "created_at": "2025-05-03T14:00:00Z"
+    },
+    {
+      "id": "618",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "145",
+        "display_name": "Aisha R.",
+        "avatar_url": "https://media.mock.invalid/avatars/145.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "aisha-rahman-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202866,
+        "url": "https://media.mock.invalid/documents/618.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2028-03-03",
+      "submitted_at": "2025-05-06T14:05:00Z",
+      "reviewed_at": "2025-05-07T19:05:00Z",
+      "created_at": "2025-05-03T14:05:00Z"
+    },
+    {
+      "id": "619",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "146",
+        "display_name": "Kevin P.",
+        "avatar_url": "https://media.mock.invalid/avatars/146.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "kevin-park-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202903,
+        "url": "https://media.mock.invalid/documents/619.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-06-14",
+      "submitted_at": "2025-06-15T14:00:00Z",
+      "reviewed_at": "2025-06-16T19:00:00Z",
+      "created_at": "2025-06-12T14:00:00Z"
+    },
+    {
+      "id": "620",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "146",
+        "display_name": "Kevin P.",
+        "avatar_url": "https://media.mock.invalid/avatars/146.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "kevin-park-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202940,
+        "url": "https://media.mock.invalid/documents/620.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2029-10-10",
+      "submitted_at": "2025-06-15T14:05:00Z",
+      "reviewed_at": "2025-06-16T19:05:00Z",
+      "created_at": "2025-06-12T14:05:00Z"
+    },
+    {
+      "id": "621",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "146",
+        "display_name": "Kevin P.",
+        "avatar_url": "https://media.mock.invalid/avatars/146.jpg"
+      },
+      "type": "cpr_first_aid",
+      "type_label": "CPR & First Aid certificate",
+      "required": false,
+      "status": "under_review",
+      "file": {
+        "name": "kevin-park-cpr-first-aid.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 202977,
+        "url": "https://media.mock.invalid/documents/621.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2028-11-01",
+      "submitted_at": "2026-11-17T02:00:00Z",
+      "reviewed_at": null,
+      "created_at": "2026-11-14T02:00:00Z"
+    },
+    {
+      "id": "622",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "147",
+        "display_name": "Naomi F.",
+        "avatar_url": "https://media.mock.invalid/avatars/147.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "naomi-feldman-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203014,
+        "url": "https://media.mock.invalid/documents/622.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-06-19",
+      "submitted_at": "2025-06-20T14:00:00Z",
+      "reviewed_at": "2025-06-21T19:00:00Z",
+      "created_at": "2025-06-17T14:00:00Z"
+    },
+    {
+      "id": "623",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "147",
+        "display_name": "Naomi F.",
+        "avatar_url": "https://media.mock.invalid/avatars/147.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "naomi-feldman-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203051,
+        "url": "https://media.mock.invalid/documents/623.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2028-12-12",
+      "submitted_at": "2025-06-20T14:05:00Z",
+      "reviewed_at": "2025-06-21T19:05:00Z",
+      "created_at": "2025-06-17T14:05:00Z"
+    },
+    {
+      "id": "624",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "148",
+        "display_name": "Luis O.",
+        "avatar_url": "https://media.mock.invalid/avatars/148.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "luis-ortega-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203088,
+        "url": "https://media.mock.invalid/documents/624.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-06-30",
+      "submitted_at": "2025-06-30T14:00:00Z",
+      "reviewed_at": "2025-07-01T19:00:00Z",
+      "created_at": "2025-06-27T14:00:00Z"
+    },
+    {
+      "id": "625",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "148",
+        "display_name": "Luis O.",
+        "avatar_url": "https://media.mock.invalid/avatars/148.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "expired",
+      "file": {
+        "name": "luis-ortega-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203125,
+        "url": "https://media.mock.invalid/documents/625.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2026-10-15",
+      "submitted_at": "2025-06-30T14:05:00Z",
+      "reviewed_at": "2025-07-01T19:05:00Z",
+      "created_at": "2025-06-27T14:05:00Z"
+    },
+    {
+      "id": "626",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "149",
+        "display_name": "Priya S.",
+        "avatar_url": null
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "missing",
+      "file": null,
+      "rejection_reason": null,
+      "expires_at": null,
+      "submitted_at": null,
+      "reviewed_at": null,
+      "created_at": "2026-11-10T16:05:00Z"
+    },
+    {
+      "id": "627",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "149",
+        "display_name": "Priya S.",
+        "avatar_url": null
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "under_review",
+      "file": {
+        "name": "priya-shah-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203199,
+        "url": "https://media.mock.invalid/documents/627.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2032-05-01",
+      "submitted_at": "2026-11-11T23:00:00Z",
+      "reviewed_at": null,
+      "created_at": "2026-11-08T23:00:00Z"
+    },
+    {
+      "id": "628",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "companion": {
+        "id": "149",
+        "display_name": "Priya S.",
+        "avatar_url": null
+      },
+      "type": "references",
+      "type_label": "Two professional references",
+      "required": true,
+      "status": "missing",
+      "file": null,
+      "rejection_reason": null,
+      "expires_at": null,
+      "submitted_at": null,
+      "reviewed_at": null,
+      "created_at": "2026-11-10T16:05:00Z"
+    },
+    {
+      "id": "629",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "150",
+        "display_name": "Wen Z.",
+        "avatar_url": "https://media.mock.invalid/avatars/150.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "wen-zhao-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203273,
+        "url": "https://media.mock.invalid/documents/629.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-08-24",
+      "submitted_at": "2025-08-24T14:00:00Z",
+      "reviewed_at": "2025-08-25T19:00:00Z",
+      "created_at": "2025-08-21T14:00:00Z"
+    },
+    {
+      "id": "630",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "150",
+        "display_name": "Wen Z.",
+        "avatar_url": "https://media.mock.invalid/avatars/150.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "wen-zhao-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203310,
+        "url": "https://media.mock.invalid/documents/630.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2029-01-11",
+      "submitted_at": "2025-08-24T14:05:00Z",
+      "reviewed_at": "2025-08-25T19:05:00Z",
+      "created_at": "2025-08-21T14:05:00Z"
+    },
+    {
+      "id": "631",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "150",
+        "display_name": "Wen Z.",
+        "avatar_url": "https://media.mock.invalid/avatars/150.jpg"
+      },
+      "type": "reference_letter",
+      "type_label": "Reference letter",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "wen-zhao-reference-letter.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203347,
+        "url": "https://media.mock.invalid/documents/631.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": null,
+      "submitted_at": "2025-08-24T14:10:00Z",
+      "reviewed_at": "2025-08-25T19:10:00Z",
+      "created_at": "2025-08-21T14:10:00Z"
+    },
+    {
+      "id": "632",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "151",
+        "display_name": "Hui Fang W.",
+        "avatar_url": "https://media.mock.invalid/avatars/151.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "hui-fang-wu-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203384,
+        "url": "https://media.mock.invalid/documents/632.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-09-01",
+      "submitted_at": "2025-09-01T14:00:00Z",
+      "reviewed_at": "2025-09-02T19:00:00Z",
+      "created_at": "2025-08-29T14:00:00Z"
+    },
+    {
+      "id": "633",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "151",
+        "display_name": "Hui Fang W.",
+        "avatar_url": "https://media.mock.invalid/avatars/151.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "hui-fang-wu-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203421,
+        "url": "https://media.mock.invalid/documents/633.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2028-07-07",
+      "submitted_at": "2025-09-01T14:05:00Z",
+      "reviewed_at": "2025-09-02T19:05:00Z",
+      "created_at": "2025-08-29T14:05:00Z"
+    },
+    {
+      "id": "634",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "151",
+        "display_name": "Hui Fang W.",
+        "avatar_url": "https://media.mock.invalid/avatars/151.jpg"
+      },
+      "type": "reference_letter",
+      "type_label": "Reference letter",
+      "required": true,
+      "status": "rejected",
+      "file": {
+        "name": "hui-fang-wu-reference-letter.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203458,
+        "url": "https://media.mock.invalid/documents/634.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": "The file is a photo of a screen and the text is unreadable. Please upload a scan or a clear photo of the letter.",
+      "expires_at": null,
+      "submitted_at": "2026-10-28T14:00:00Z",
+      "reviewed_at": "2026-10-29T19:00:00Z",
+      "created_at": "2026-10-25T14:00:00Z"
+    },
+    {
+      "id": "635",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "companion": {
+        "id": "152",
+        "display_name": "Jian L.",
+        "avatar_url": "https://media.mock.invalid/avatars/152.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "jian-li-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203495,
+        "url": "https://media.mock.invalid/documents/635.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-09-09",
+      "submitted_at": "2025-09-08T14:00:00Z",
+      "reviewed_at": "2025-09-09T19:00:00Z",
+      "created_at": "2025-09-05T14:00:00Z"
+    },
+    {
+      "id": "636",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "companion": {
+        "id": "153",
+        "display_name": "Patrick M.",
+        "avatar_url": "https://media.mock.invalid/avatars/153.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "patrick-moore-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203532,
+        "url": "https://media.mock.invalid/documents/636.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-05-14",
+      "submitted_at": "2025-05-16T14:00:00Z",
+      "reviewed_at": "2025-05-17T19:00:00Z",
+      "created_at": "2025-05-13T14:00:00Z"
+    },
+    {
+      "id": "637",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "companion": {
+        "id": "153",
+        "display_name": "Patrick M.",
+        "avatar_url": "https://media.mock.invalid/avatars/153.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "patrick-moore-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203569,
+        "url": "https://media.mock.invalid/documents/637.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2029-09-09",
+      "submitted_at": "2025-05-16T14:05:00Z",
+      "reviewed_at": "2025-05-17T19:05:00Z",
+      "created_at": "2025-05-13T14:05:00Z"
+    },
+    {
+      "id": "638",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "companion": {
+        "id": "154",
+        "display_name": "Grace A.",
+        "avatar_url": "https://media.mock.invalid/avatars/154.jpg"
+      },
+      "type": "background_check",
+      "type_label": "Background check",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "grace-adeyemi-background-check.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203606,
+        "url": "https://media.mock.invalid/documents/638.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2027-05-19",
+      "submitted_at": "2025-05-21T14:00:00Z",
+      "reviewed_at": "2025-05-22T19:00:00Z",
+      "created_at": "2025-05-18T14:00:00Z"
+    },
+    {
+      "id": "639",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "companion": {
+        "id": "154",
+        "display_name": "Grace A.",
+        "avatar_url": "https://media.mock.invalid/avatars/154.jpg"
+      },
+      "type": "photo_id",
+      "type_label": "Government photo ID",
+      "required": true,
+      "status": "approved",
+      "file": {
+        "name": "grace-adeyemi-photo-id.pdf",
+        "mime": "application/pdf",
+        "size_bytes": 203643,
+        "url": "https://media.mock.invalid/documents/639.pdf",
+        "url_expires_at": "2026-11-17T15:00:00Z"
+      },
+      "rejection_reason": null,
+      "expires_at": "2030-04-04",
+      "submitted_at": "2025-05-21T14:05:00Z",
+      "reviewed_at": "2025-05-22T19:05:00Z",
+      "created_at": "2025-05-18T14:05:00Z"
+    }
+  ]
+}

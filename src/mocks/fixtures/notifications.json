@@ -1,0 +1,1198 @@
+{
+  "notifications": {
+    "100": [
+      {
+        "id": "20035",
+        "type": "dispute_opened",
+        "title": "Dispute opened · EN-1013",
+        "body": "Hudson Care Companions — $90.00, reason \"product not received\". Evidence due Mon, Nov 23, 11:59 PM ET.",
+        "data": {
+          "booking_id": "1013",
+          "payment_id": "7013",
+          "agency_id": "11"
+        },
+        "read_at": null,
+        "created_at": "2026-11-16T17:00:00Z"
+      }
+    ],
+    "101": [
+      {
+        "id": "20019",
+        "type": "payment_received",
+        "title": "Payment held for EN-1001",
+        "body": "EverNear is holding $84.00 for booking EN-1001 until the visit is completed.",
+        "data": {
+          "booking_id": "1001",
+          "payment_id": "7001"
+        },
+        "read_at": null,
+        "created_at": "2026-11-17T13:13:00Z"
+      },
+      {
+        "id": "20017",
+        "type": "booking_requested",
+        "title": "New booking request",
+        "body": "Grace Chen requested Afternoon companionship visit for Wei Chen on Fri, Nov 20, 2:00 PM ET.",
+        "data": {
+          "booking_id": "1001"
+        },
+        "read_at": null,
+        "created_at": "2026-11-17T13:12:00Z"
+      },
+      {
+        "id": "20018",
+        "type": "booking_requested",
+        "title": "New booking request",
+        "body": "Linda Morales requested Grocery run & errands for Joyce Whitaker on Thu, Nov 19, 11:00 AM ET.",
+        "data": {
+          "booking_id": "1003"
+        },
+        "read_at": null,
+        "created_at": "2026-11-17T12:05:00Z"
+      },
+      {
+        "id": "20021",
+        "type": "dispute_opened",
+        "title": "Payment disputed",
+        "body": "The cardholder disputed the payment for EN-1013. EverNear is preparing a response; the release is on hold.",
+        "data": {
+          "booking_id": "1013",
+          "payment_id": "7013"
+        },
+        "read_at": null,
+        "created_at": "2026-11-16T17:00:00Z"
+      },
+      {
+        "id": "20022",
+        "type": "booking_cancelled",
+        "title": "Booking cancelled by family",
+        "body": "Linda Morales cancelled EN-1020 (Mon, Nov 16, 10:00 AM ET).",
+        "data": {
+          "booking_id": "1020"
+        },
+        "read_at": "2026-11-16T13:00:00Z",
+        "created_at": "2026-11-16T12:15:00Z"
+      },
+      {
+        "id": "20023",
+        "type": "message_received",
+        "title": "New message from Linda Morales",
+        "body": "The visit ended about 20 minutes early. Could you look into it?",
+        "data": {
+          "booking_id": "1016",
+          "conversation_id": "9016"
+        },
+        "read_at": "2026-11-15T23:57:00Z",
+        "created_at": "2026-11-15T23:12:00Z"
+      },
+      {
+        "id": "20020",
+        "type": "payment_released",
+        "title": "Payment released",
+        "body": "$135.00 for EN-1011 was released to your Stripe account.",
+        "data": {
+          "booking_id": "1011",
+          "payment_id": "7011"
+        },
+        "read_at": "2026-11-10T18:42:00Z",
+        "created_at": "2026-11-10T17:57:00Z"
+      }
+    ],
+    "102": [
+      {
+        "id": "20024",
+        "type": "booking_requested",
+        "title": "新的预约请求",
+        "body": "Xiuying Zhang 预约了 11月19日周四 10:00（美东时间） 的普通话和粤语聊天探访。",
+        "data": {
+          "booking_id": "1031"
+        },
+        "read_at": null,
+        "created_at": "2026-11-17T11:50:00Z"
+      },
+      {
+        "id": "20025",
+        "type": "stripe_action_required",
+        "title": "请完成 Stripe 设置",
+        "body": "Stripe 需要更多信息才能开通付款。已完成探访的款项正在等待发放。",
+        "data": {
+          "agency_id": "12"
+        },
+        "read_at": null,
+        "created_at": "2026-11-14T19:20:00Z"
+      }
+    ],
+    "103": [
+      {
+        "id": "20026",
+        "type": "stripe_action_required",
+        "title": "Set up payouts",
+        "body": "Connect a Stripe account to receive payments for completed visits.",
+        "data": {
+          "agency_id": "13"
+        },
+        "read_at": null,
+        "created_at": "2026-11-12T14:00:00Z"
+      }
+    ],
+    "121": [
+      {
+        "id": "20001",
+        "type": "payment_received",
+        "title": "Payment received",
+        "body": "We received $84.00 for booking EN-1001. It was paid to Hudson Care Companions, which handles any refund.",
+        "data": {
+          "booking_id": "1001",
+          "payment_id": "7001"
+        },
+        "read_at": null,
+        "created_at": "2026-11-17T13:12:00Z"
+      },
+      {
+        "id": "20002",
+        "type": "payment_failed",
+        "title": "Payment didn't go through",
+        "body": "Your card ending 0002 was declined. No booking was created and you were not charged.",
+        "data": {
+          "agency_id": "11"
+        },
+        "read_at": "2026-11-17T13:49:00Z",
+        "created_at": "2026-11-17T13:04:00Z"
+      },
+      {
+        "id": "20008",
+        "type": "message_received",
+        "title": "New message from Mei L.",
+        "body": "Got it, thank you! See you tomorrow.",
+        "data": {
+          "booking_id": "1006",
+          "conversation_id": "9006"
+        },
+        "read_at": null,
+        "created_at": "2026-11-17T12:55:00Z"
+      },
+      {
+        "id": "20007",
+        "type": "visit_completed",
+        "title": "Visit completed",
+        "body": "Mei L. finished the visit with Wei Chen. How did it go? Leave a review.",
+        "data": {
+          "booking_id": "1010"
+        },
+        "read_at": null,
+        "created_at": "2026-11-15T20:57:00Z"
+      },
+      {
+        "id": "20004",
+        "type": "companion_assigned",
+        "title": "Companion assigned",
+        "body": "Mei L. will visit Wei Chen on Wed, Nov 18, 3:00 PM ET.",
+        "data": {
+          "booking_id": "1006"
+        },
+        "read_at": "2026-11-14T15:35:00Z",
+        "created_at": "2026-11-14T14:50:00Z"
+      },
+      {
+        "id": "20006",
+        "type": "refund_issued",
+        "title": "Refund issued",
+        "body": "$84.00 was refunded to your Visa ending 4242. It can take 5–10 business days to appear.",
+        "data": {
+          "booking_id": "1018",
+          "payment_id": "7018"
+        },
+        "read_at": "2026-11-11T00:20:00Z",
+        "created_at": "2026-11-10T23:35:00Z"
+      },
+      {
+        "id": "20005",
+        "type": "booking_cancelled",
+        "title": "Booking cancelled",
+        "body": "You cancelled booking EN-1018 for Thu, Nov 12, 2:00 PM ET.",
+        "data": {
+          "booking_id": "1018"
+        },
+        "read_at": "2026-11-11T00:15:00Z",
+        "created_at": "2026-11-10T23:30:00Z"
+      }
+    ],
+    "122": [
+      {
+        "id": "20009",
+        "type": "booking_rescheduled",
+        "title": "Visit rescheduled",
+        "body": "Hudson Care Companions moved your visit with Ruth Feinberg to Thu, Nov 19, 2:00 PM ET.",
+        "data": {
+          "booking_id": "1007"
+        },
+        "read_at": null,
+        "created_at": "2026-11-12T23:15:00Z"
+      },
+      {
+        "id": "20010",
+        "type": "visit_completed",
+        "title": "Visit completed",
+        "body": "Thomas B. finished the visit with Ruth Feinberg. How did it go? Leave a review.",
+        "data": {
+          "booking_id": "1011"
+        },
+        "read_at": "2026-11-08T18:42:00Z",
+        "created_at": "2026-11-08T17:57:00Z"
+      }
+    ],
+    "123": [
+      {
+        "id": "20011",
+        "type": "visit_started",
+        "title": "Visit started",
+        "body": "Rosa D. started the visit with Carmen Morales.",
+        "data": {
+          "booking_id": "1009"
+        },
+        "read_at": null,
+        "created_at": "2026-11-17T13:32:00Z"
+      }
+    ],
+    "124": [
+      {
+        "id": "20015",
+        "type": "visit_started",
+        "title": "探访已开始",
+        "body": "Wen Z. 已开始与您的探访。",
+        "data": {
+          "booking_id": "1034"
+        },
+        "read_at": null,
+        "created_at": "2026-11-17T13:02:00Z"
+      },
+      {
+        "id": "20016",
+        "type": "message_received",
+        "title": "来自 Wen Z. 的新消息",
+        "body": "张阿姨，我已经到楼下了。",
+        "data": {
+          "booking_id": "1034",
+          "conversation_id": "9029"
+        },
+        "read_at": "2026-11-17T13:43:00Z",
+        "created_at": "2026-11-17T12:58:00Z"
+      }
+    ],
+    "125": [
+      {
+        "id": "20012",
+        "type": "booking_declined",
+        "title": "Booking declined",
+        "body": "Hudson Care Companions could not accept your request for Frank O'Brien. A full refund is on its way.",
+        "data": {
+          "booking_id": "1017"
+        },
+        "read_at": null,
+        "created_at": "2026-11-16T18:15:00Z"
+      },
+      {
+        "id": "20014",
+        "type": "refund_issued",
+        "title": "Refund issued",
+        "body": "$84.00 was refunded to your Discover ending 1117.",
+        "data": {
+          "booking_id": "1021",
+          "payment_id": "7021"
+        },
+        "read_at": "2026-11-13T13:49:00Z",
+        "created_at": "2026-11-13T13:04:00Z"
+      },
+      {
+        "id": "20013",
+        "type": "booking_expired",
+        "title": "Request expired",
+        "body": "Hudson Care Companions did not respond in time to your request EN-1021. A full refund has been issued.",
+        "data": {
+          "booking_id": "1021"
+        },
+        "read_at": "2026-11-13T13:45:00Z",
+        "created_at": "2026-11-13T13:00:00Z"
+      }
+    ],
+    "129": [
+      {
+        "id": "20003",
+        "type": "booking_confirmed",
+        "title": "Booking confirmed",
+        "body": "Lotus Bridge Companions confirmed the visit with Lan Lau on Sun, Nov 22, 1:00 PM ET.",
+        "data": {
+          "booking_id": "1032"
+        },
+        "read_at": null,
+        "created_at": "2026-11-16T18:30:00Z"
+      }
+    ],
+    "141": [
+      {
+        "id": "20031",
+        "type": "message_received",
+        "title": "New message from Grace Chen",
+        "body": "This is the side entrance on 84th Street — the main door is under renovation.",
+        "data": {
+          "booking_id": "1006",
+          "conversation_id": "9006"
+        },
+        "read_at": "2026-11-17T02:00:00Z",
+        "created_at": "2026-11-17T01:15:00Z"
+      },
+      {
+        "id": "20027",
+        "type": "companion_assigned",
+        "title": "New visit assigned · Lotus Bridge",
+        "body": "Visit with Lan Lau on Wed, Nov 18, 10:00 AM ET at 41 Mott Street.",
+        "data": {
+          "booking_id": "1033",
+          "agency_id": "12"
+        },
+        "read_at": null,
+        "created_at": "2026-11-15T20:30:00Z"
+      },
+      {
+        "id": "20028",
+        "type": "companion_assigned",
+        "title": "New visit assigned · Hudson Care",
+        "body": "Visit with Wei Chen on Wed, Nov 18, 3:00 PM ET at 215 West 84th Street.",
+        "data": {
+          "booking_id": "1006",
+          "agency_id": "11"
+        },
+        "read_at": "2026-11-14T15:35:00Z",
+        "created_at": "2026-11-14T14:50:00Z"
+      },
+      {
+        "id": "20029",
+        "type": "document_rejected",
+        "title": "Document needs attention · Lotus Bridge",
+        "body": "Your reference letter was rejected: the letter isn’t signed. Please upload a signed copy.",
+        "data": {
+          "document_id": "606",
+          "agency_id": "12"
+        },
+        "read_at": null,
+        "created_at": "2026-11-12T16:15:00Z"
+      },
+      {
+        "id": "20030",
+        "type": "document_approved",
+        "title": "Document approved · Hudson Care",
+        "body": "Your CPR & First Aid certificate was approved.",
+        "data": {
+          "document_id": "603",
+          "agency_id": "11"
+        },
+        "read_at": "2026-03-23T15:45:00Z",
+        "created_at": "2026-03-23T15:00:00Z"
+      }
+    ],
+    "142": [
+      {
+        "id": "20032",
+        "type": "document_expiring",
+        "title": "Document expiring soon · Lotus Bridge",
+        "body": "Your background check expires on Dec 7, 2026. Upload a renewed copy to keep receiving visits.",
+        "data": {
+          "document_id": "610",
+          "agency_id": "12"
+        },
+        "read_at": null,
+        "created_at": "2026-11-16T14:00:00Z"
+      }
+    ],
+    "143": [
+      {
+        "id": "20034",
+        "type": "booking_cancelled",
+        "title": "Visit cancelled",
+        "body": "Hudson Care Companions cancelled the visit with Ruth Feinberg on Tue, Nov 24, 9:00 AM ET.",
+        "data": {
+          "booking_id": "1019",
+          "agency_id": "11"
+        },
+        "read_at": null,
+        "created_at": "2026-11-16T20:20:00Z"
+      },
+      {
+        "id": "20033",
+        "type": "invitation_received",
+        "title": "Lotus Bridge Companions invited you",
+        "body": "Accept to add Lotus Bridge Companions to your agencies. Your account and profile stay the same.",
+        "data": {
+          "invitation_id": "705",
+          "agency_id": "12"
+        },
+        "read_at": null,
+        "created_at": "2026-11-15T15:30:00Z"
+      }
+    ]
+  },
+  "notification_preferences": {
+    "100": {
+      "push_enabled": false,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "dispute_opened",
+          "in_app": true,
+          "push": false,
+          "email": true
+        }
+      ]
+    },
+    "101": {
+      "push_enabled": false,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "booking_requested",
+          "in_app": true,
+          "push": false,
+          "email": false
+        },
+        {
+          "type": "payment_received",
+          "in_app": true,
+          "push": false,
+          "email": true
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": false,
+          "email": false
+        },
+        {
+          "type": "payment_released",
+          "in_app": true,
+          "push": false,
+          "email": true
+        },
+        {
+          "type": "dispute_opened",
+          "in_app": true,
+          "push": false,
+          "email": true
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": false,
+          "email": false
+        },
+        {
+          "type": "stripe_action_required",
+          "in_app": true,
+          "push": false,
+          "email": true
+        }
+      ]
+    },
+    "102": {
+      "push_enabled": false,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "booking_requested",
+          "in_app": true,
+          "push": false,
+          "email": false
+        },
+        {
+          "type": "payment_received",
+          "in_app": true,
+          "push": false,
+          "email": true
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": false,
+          "email": false
+        },
+        {
+          "type": "payment_released",
+          "in_app": true,
+          "push": false,
+          "email": true
+        },
+        {
+          "type": "dispute_opened",
+          "in_app": true,
+          "push": false,
+          "email": true
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": false,
+          "email": false
+        },
+        {
+          "type": "stripe_action_required",
+          "in_app": true,
+          "push": false,
+          "email": true
+        }
+      ]
+    },
+    "103": {
+      "push_enabled": false,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "booking_requested",
+          "in_app": true,
+          "push": false,
+          "email": false
+        },
+        {
+          "type": "payment_received",
+          "in_app": true,
+          "push": false,
+          "email": true
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": false,
+          "email": false
+        },
+        {
+          "type": "payment_released",
+          "in_app": true,
+          "push": false,
+          "email": true
+        },
+        {
+          "type": "dispute_opened",
+          "in_app": true,
+          "push": false,
+          "email": true
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": false,
+          "email": false
+        },
+        {
+          "type": "stripe_action_required",
+          "in_app": true,
+          "push": false,
+          "email": true
+        }
+      ]
+    },
+    "121": {
+      "push_enabled": true,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "payment_received",
+          "in_app": true,
+          "push": true,
+          "email": true
+        },
+        {
+          "type": "payment_failed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_confirmed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_declined",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_expired",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "companion_assigned",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_rescheduled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "visit_started",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "visit_completed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "refund_issued",
+          "in_app": true,
+          "push": true,
+          "email": true
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": true,
+          "email": false
+        }
+      ]
+    },
+    "124": {
+      "push_enabled": true,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "payment_received",
+          "in_app": true,
+          "push": true,
+          "email": true
+        },
+        {
+          "type": "payment_failed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_confirmed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_declined",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_expired",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "companion_assigned",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_rescheduled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "visit_started",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "visit_completed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "refund_issued",
+          "in_app": true,
+          "push": true,
+          "email": true
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": true,
+          "email": false
+        }
+      ]
+    },
+    "126": {
+      "push_enabled": true,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "payment_received",
+          "in_app": true,
+          "push": true,
+          "email": true
+        },
+        {
+          "type": "payment_failed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_confirmed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_declined",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_expired",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "companion_assigned",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_rescheduled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "visit_started",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "visit_completed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "refund_issued",
+          "in_app": true,
+          "push": true,
+          "email": true
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": true,
+          "email": false
+        }
+      ]
+    },
+    "127": {
+      "push_enabled": true,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "payment_received",
+          "in_app": true,
+          "push": true,
+          "email": true
+        },
+        {
+          "type": "payment_failed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_confirmed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_declined",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_expired",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "companion_assigned",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_rescheduled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "visit_started",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "visit_completed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "refund_issued",
+          "in_app": true,
+          "push": true,
+          "email": true
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": true,
+          "email": false
+        }
+      ]
+    },
+    "128": {
+      "push_enabled": true,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "payment_received",
+          "in_app": true,
+          "push": true,
+          "email": true
+        },
+        {
+          "type": "payment_failed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_confirmed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_declined",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_expired",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "companion_assigned",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_rescheduled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "visit_started",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "visit_completed",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "refund_issued",
+          "in_app": true,
+          "push": true,
+          "email": true
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": true,
+          "email": false
+        }
+      ]
+    },
+    "141": {
+      "push_enabled": true,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "companion_assigned",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_rescheduled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_approved",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_rejected",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_expiring",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "invitation_received",
+          "in_app": true,
+          "push": true,
+          "email": true
+        }
+      ]
+    },
+    "143": {
+      "push_enabled": true,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "companion_assigned",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_rescheduled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_approved",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_rejected",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_expiring",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "invitation_received",
+          "in_app": true,
+          "push": true,
+          "email": true
+        }
+      ]
+    },
+    "148": {
+      "push_enabled": true,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "companion_assigned",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_rescheduled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_approved",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_rejected",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_expiring",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "invitation_received",
+          "in_app": true,
+          "push": true,
+          "email": true
+        }
+      ]
+    },
+    "149": {
+      "push_enabled": true,
+      "email_enabled": true,
+      "types": [
+        {
+          "type": "companion_assigned",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_rescheduled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "booking_cancelled",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "message_received",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_approved",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_rejected",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "document_expiring",
+          "in_app": true,
+          "push": true,
+          "email": false
+        },
+        {
+          "type": "invitation_received",
+          "in_app": true,
+          "push": true,
+          "email": true
+        }
+      ]
+    }
+  }
+}

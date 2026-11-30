@@ -1,0 +1,126 @@
+{
+  "support_tickets": [
+    {
+      "id": "991",
+      "type": "booking",
+      "status": "in_progress",
+      "subject": "Visit ended 20 minutes early",
+      "message": "Our visit on Saturday ended early and Joyce did not get the puzzle she asked for. Could someone follow up?",
+      "booking_id": "1016",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "created_by": {
+        "user_id": "123",
+        "role": "family",
+        "display_name": "Linda Morales"
+      },
+      "resolution_note": null,
+      "created_at": "2026-11-15T23:20:00Z",
+      "updated_at": "2026-11-16T00:10:00Z"
+    },
+    {
+      "id": "992",
+      "type": "payment",
+      "status": "resolved",
+      "subject": "Refund for the cancelled visit",
+      "message": "When will the refund for EN-1018 reach my card?",
+      "booking_id": "1018",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "created_by": {
+        "user_id": "121",
+        "role": "family",
+        "display_name": "Grace Chen"
+      },
+      "resolution_note": "The refund succeeded on Nov 10. Banks usually show it within 5–10 business days.",
+      "created_at": "2026-11-11T15:00:00Z",
+      "updated_at": "2026-11-12T17:00:00Z"
+    },
+    {
+      "id": "993",
+      "type": "safety",
+      "status": "open",
+      "subject": "Apartment door left unlocked",
+      "message": "After the walk on Oct 8 my mother's door was left unlocked. Please make sure this doesn't happen again.",
+      "booking_id": "1045",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "created_by": {
+        "user_id": "130",
+        "role": "family",
+        "display_name": "Marcus Johnson"
+      },
+      "resolution_note": null,
+      "created_at": "2026-11-07T22:40:00Z",
+      "updated_at": "2026-11-07T22:40:00Z"
+    },
+    {
+      "id": "994",
+      "type": "account",
+      "status": "closed",
+      "subject": "Can't upload my background check",
+      "message": "The upload kept failing for my PDF from the state website.",
+      "booking_id": null,
+      "agency": null,
+      "created_by": {
+        "user_id": "141",
+        "role": "companion",
+        "display_name": "Mei Lin"
+      },
+      "resolution_note": "The file was 24 MB. Mei uploaded a compressed copy and it was approved.",
+      "created_at": "2026-10-18T13:00:00Z",
+      "updated_at": "2026-10-19T15:00:00Z"
+    },
+    {
+      "id": "995",
+      "type": "general",
+      "status": "resolved",
+      "subject": "How do releases to our Stripe account work?",
+      "message": "When do we receive the payment after a visit is completed?",
+      "booking_id": null,
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "created_by": {
+        "user_id": "101",
+        "role": "agency_admin",
+        "display_name": "Olivia Hartman"
+      },
+      "resolution_note": "Payments are released after the companion finishes the visit and no issue or dispute is open. See Payments → Releases.",
+      "created_at": "2026-10-08T19:00:00Z",
+      "updated_at": "2026-10-09T21:00:00Z"
+    },
+    {
+      "id": "996",
+      "type": "payment",
+      "status": "open",
+      "subject": "Stripe 验证仍在处理中",
+      "message": "我们三天前提交了资料，Stripe 仍显示\"待验证\"。已完成探访的款项什么时候能发放？",
+      "booking_id": null,
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "created_by": {
+        "user_id": "102",
+        "role": "agency_admin",
+        "display_name": "Kenneth Yip"
+      },
+      "resolution_note": null,
+      "created_at": "2026-11-16T15:00:00Z",
+      "updated_at": "2026-11-16T15:00:00Z"
+    }
+  ]
+}

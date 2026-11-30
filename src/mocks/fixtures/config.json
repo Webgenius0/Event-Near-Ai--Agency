@@ -1,0 +1,149 @@
+{
+  "app_config": {
+    "api_version": "0.4.0",
+    "timezone": "America/New_York",
+    "currency": "USD",
+    "supported_languages": [
+      "en",
+      "zh-Hans"
+    ],
+    "emergency_number": "911",
+    "support": {
+      "email": "support@evernear.example",
+      "phone": "+12125550100"
+    },
+    "chat_image": {
+      "max_mb": 10,
+      "max_px": 4096,
+      "max_count": 10,
+      "allowed_mime": [
+        "image/jpeg",
+        "image/png",
+        "image/heic",
+        "image/webp"
+      ]
+    },
+    "document_upload": {
+      "max_mb": null,
+      "allowed_mime": [
+        "application/pdf",
+        "image/jpeg",
+        "image/png"
+      ]
+    },
+    "special_instructions_max_length": 500,
+    "booking_draft_ttl_hours": null,
+    "features": {
+      "saved_cards": true,
+      "offline_visit_actions": false,
+      "agency_mark_completed": false,
+      "refund_requests": false,
+      "subscriptions": false,
+      "commission": false,
+      "dark_mode": false
+    },
+    "demo_mode": true
+  },
+  "platform_settings": {
+    "chat_image_max_mb": 10,
+    "chat_image_max_px": 4096,
+    "chat_image_max_count": 10,
+    "currency": "USD",
+    "timezone": "America/New_York",
+    "service_area_zip_codes": [
+      "10001",
+      "10002",
+      "10003",
+      "10004",
+      "10005",
+      "10006",
+      "10007",
+      "10009",
+      "10010",
+      "10011",
+      "10012",
+      "10013",
+      "10014",
+      "10016",
+      "10017",
+      "10018",
+      "10019",
+      "10021",
+      "10022",
+      "10023",
+      "10024",
+      "10025",
+      "10026",
+      "10027",
+      "10028",
+      "10029",
+      "10030",
+      "10031",
+      "10032",
+      "10033",
+      "10034",
+      "10035",
+      "10036",
+      "10037",
+      "10038",
+      "10039",
+      "10040",
+      "10044",
+      "10065",
+      "10069",
+      "10075",
+      "10128",
+      "10280",
+      "10282"
+    ],
+    "release_window_hours": null,
+    "request_expiry_hours": null,
+    "booking_draft_ttl_hours": null,
+    "document_upload_max_mb": null,
+    "support_email": "support@evernear.example",
+    "support_phone": "+12125550100",
+    "features": {
+      "saved_cards": true,
+      "offline_visit_actions": false,
+      "agency_mark_completed": false,
+      "refund_requests": false,
+      "subscriptions": false,
+      "commission": false,
+      "dark_mode": false
+    }
+  },
+  "legal_documents": [
+    {
+      "type": "terms",
+      "language": "en",
+      "title": "Terms & Conditions",
+      "body_markdown": "# Terms & Conditions\n\nEverNear is preparing the final Terms & Conditions with its legal team. They will be published here before launch, and you will be asked to accept them again if anything changes.",
+      "version": "draft-2026-11",
+      "effective_at": null
+    },
+    {
+      "type": "terms",
+      "language": "zh-Hans",
+      "title": "服务条款",
+      "body_markdown": "# 服务条款\n\nEverNear 正在与法律团队制定正式的服务条款，将在上线前发布于此。如有任何变更，我们会请您重新确认。",
+      "version": "draft-2026-11",
+      "effective_at": null
+    },
+    {
+      "type": "privacy",
+      "language": "en",
+      "title": "Privacy Policy",
+      "body_markdown": "# Privacy Policy\n\nEverNear is preparing the final Privacy Policy with its legal team. It will explain what we collect, why, and how you can access or delete your data, and will be published here before launch.",
+      "version": "draft-2026-11",
+      "effective_at": null
+    },
+    {
+      "type": "privacy",
+      "language": "zh-Hans",
+      "title": "隐私政策",
+      "body_markdown": "# 隐私政策\n\nEverNear 正在与法律团队制定正式的隐私政策，说明我们收集哪些信息、用途，以及您如何查看或删除您的数据。政策将在上线前发布于此。",
+      "version": "draft-2026-11",
+      "effective_at": null
+    }
+  ]
+}

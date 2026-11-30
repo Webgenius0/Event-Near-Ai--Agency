@@ -1,0 +1,108 @@
+{
+  "accounts": [
+    {
+      "user_id": "121",
+      "email": "grace.chen@example.com",
+      "password": "EverNear-demo-2026",
+      "role": "family",
+      "scenario": "Family — invited by Hudson Care Companions (ADR-018: one agency), returning user with bookings (F-01), messages with images, saved cards.",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "124",
+      "email": "xiuying.zhang@example.com",
+      "password": "EverNear-demo-2026",
+      "role": "family",
+      "scenario": "Family — 简体中文 UI, books for herself (relationship \"myself\"), visit in progress (F-03).",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "126",
+      "email": "sophie.laurent@example.com",
+      "password": "EverNear-demo-2026",
+      "role": "family",
+      "scenario": "Family — just accepted Hudson Care Companions' invitation: first-login welcome (ADR-018), no recipients yet (F-02 setup checklist).",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "127",
+      "email": "james.whitfield@example.com",
+      "password": "EverNear-demo-2026",
+      "role": "family",
+      "scenario": "Family — email not verified yet (A-14); booking endpoints return 403 EMAIL_NOT_VERIFIED.",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "128",
+      "email": "anita.desai@example.com",
+      "password": "EverNear-demo-2026",
+      "role": "family",
+      "scenario": "Family — visit address in Inwood (10034), outside every active agency service area (step 8 error).",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "141",
+      "email": "mei.lin@example.com",
+      "password": "EverNear-demo-2026",
+      "role": "companion",
+      "scenario": "Companion — active with Hudson and Lotus Bridge; different documents and bookings per agency.",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "143",
+      "email": "rosa.delgado@example.com",
+      "password": "EverNear-demo-2026",
+      "role": "companion",
+      "scenario": "Companion — Hudson only, pending invitation from Lotus Bridge (C-59).",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "148",
+      "email": "luis.ortega@example.com",
+      "password": "EverNear-demo-2026",
+      "role": "companion",
+      "scenario": "Companion — suspended by Hudson, no other agency (C-12 suspended state).",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "149",
+      "email": "priya.shah@example.com",
+      "password": "EverNear-demo-2026",
+      "role": "companion",
+      "scenario": "Companion — just activated, profile 29% complete and documents missing (C-11).",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "101",
+      "email": "olivia.hartman@hudsoncare.example",
+      "password": "EverNear-demo-2026",
+      "role": "agency_admin",
+      "scenario": "Agency Admin — Hudson Care Companions: Stripe enabled, full data, 1,200-booking table set.",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "102",
+      "email": "kenneth.yip@lotusbridge.example",
+      "password": "EverNear-demo-2026",
+      "role": "agency_admin",
+      "scenario": "Agency Admin — Lotus Bridge Companions: Stripe pending verification, releases waiting. UI in 简体中文.",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "103",
+      "email": "denise.carter@harlemhearth.example",
+      "password": "EverNear-demo-2026",
+      "role": "agency_admin",
+      "scenario": "Agency Admin — Harlem Hearth Companions: new agency, no companions or services (G-07), Stripe not started (G-68).",
+      "two_factor_code": null
+    },
+    {
+      "user_id": "100",
+      "email": "avery.collins@evernear.example",
+      "password": "EverNear-demo-2026",
+      "role": "super_admin",
+      "scenario": "Super Admin — platform-wide data; 2-step verification code 246810 (S-04).",
+      "two_factor_code": "246810"
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "services": [
+    {
+      "id": "201",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "category": "at_home_activities",
+      "name": "Afternoon companionship visit",
+      "description": "Conversation, card games, music or a favorite TV show together at home. Your companion follows the routine you describe in the booking.",
+      "hourly_rate": {
+        "amount_cents": 4200,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        60,
+        120,
+        180
+      ],
+      "status": "active",
+      "availability": null,
+      "eligible_companion_count": 4,
+      "eligible_companions": [
+        {
+          "id": "141",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+        },
+        {
+          "id": "143",
+          "display_name": "Rosa D.",
+          "avatar_url": "https://media.mock.invalid/avatars/143.jpg"
+        },
+        {
+          "id": "145",
+          "display_name": "Aisha R.",
+          "avatar_url": "https://media.mock.invalid/avatars/145.jpg"
+        },
+        {
+          "id": "147",
+          "display_name": "Naomi F.",
+          "avatar_url": "https://media.mock.invalid/avatars/147.jpg"
+        }
+      ],
+      "created_at": "2025-03-11T16:30:00Z",
+      "updated_at": "2025-03-11T16:30:00Z"
+    },
+    {
+      "id": "202",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "category": "at_home_activities",
+      "name": "Reading, puzzles & reminiscence",
+      "description": "Reading aloud, crosswords and jigsaw puzzles, or looking through photo albums and sharing stories.",
+      "hourly_rate": {
+        "amount_cents": 4000,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        60,
+        90,
+        120
+      ],
+      "status": "active",
+      "availability": null,
+      "eligible_companion_count": 3,
+      "eligible_companions": [
+        {
+          "id": "141",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+        },
+        {
+          "id": "145",
+          "display_name": "Aisha R.",
+          "avatar_url": "https://media.mock.invalid/avatars/145.jpg"
+        },
+        {
+          "id": "147",
+          "display_name": "Naomi F.",
+          "avatar_url": "https://media.mock.invalid/avatars/147.jpg"
+        }
+      ],
+      "created_at": "2025-03-11T16:30:00Z",
+      "updated_at": "2025-03-11T16:30:00Z"
+    },
+    {
+      "id": "203",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "category": "everyday_help",
+      "name": "Light housekeeping & meal prep help",
+      "description": "Tidying up, laundry folding and preparing a simple meal together. No personal or medical care.",
+      "hourly_rate": {
+        "amount_cents": 3800,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        120,
+        180,
+        240
+      ],
+      "status": "active",
+      "availability": null,
+      "eligible_companion_count": 3,
+      "eligible_companions": [
+        {
+          "id": "142",
+          "display_name": "Daniel O.",
+          "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+        },
+        {
+          "id": "143",
+          "display_name": "Rosa D.",
+          "avatar_url": "https://media.mock.invalid/avatars/143.jpg"
+        },
+        {
+          "id": "145",
+          "display_name": "Aisha R.",
+          "avatar_url": "https://media.mock.invalid/avatars/145.jpg"
+        }
+      ],
+      "created_at": "2025-03-11T16:30:00Z",
+      "updated_at": "2025-03-11T16:30:00Z"
+    },
+    {
+      "id": "204",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "category": "everyday_help",
+      "name": "Grocery run & errands",
+      "description": "Shopping from your list, pharmacy pick-up of ready orders, post office and dry cleaning — alone or together.",
+      "hourly_rate": {
+        "amount_cents": 3800,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        60,
+        120
+      ],
+      "status": "active",
+      "availability": null,
+      "eligible_companion_count": 3,
+      "eligible_companions": [
+        {
+          "id": "142",
+          "display_name": "Daniel O.",
+          "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+        },
+        {
+          "id": "143",
+          "display_name": "Rosa D.",
+          "avatar_url": "https://media.mock.invalid/avatars/143.jpg"
+        },
+        {
+          "id": "146",
+          "display_name": "Kevin P.",
+          "avatar_url": "https://media.mock.invalid/avatars/146.jpg"
+        }
+      ],
+      "created_at": "2025-03-11T16:30:00Z",
+      "updated_at": "2025-03-11T16:30:00Z"
+    },
+    {
+      "id": "205",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "category": "outings_social",
+      "name": "Central Park walk & museum outing",
+      "description": "A paced walk in Central Park or Riverside Park, or a visit to a museum, with breaks wherever needed.",
+      "hourly_rate": {
+        "amount_cents": 4500,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        120,
+        180,
+        240
+      ],
+      "status": "active",
+      "availability": null,
+      "eligible_companion_count": 3,
+      "eligible_companions": [
+        {
+          "id": "141",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+        },
+        {
+          "id": "144",
+          "display_name": "Thomas B.",
+          "avatar_url": "https://media.mock.invalid/avatars/144.jpg"
+        },
+        {
+          "id": "146",
+          "display_name": "Kevin P.",
+          "avatar_url": "https://media.mock.invalid/avatars/146.jpg"
+        }
+      ],
+      "created_at": "2025-03-11T16:30:00Z",
+      "updated_at": "2025-03-11T16:30:00Z"
+    },
+    {
+      "id": "206",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "category": "outings_social",
+      "name": "Appointment escort (non-medical)",
+      "description": "Travel together by taxi, bus or subway to an appointment, wait nearby and ride home together.",
+      "hourly_rate": {
+        "amount_cents": 4500,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        90,
+        120,
+        180
+      ],
+      "status": "active",
+      "availability": null,
+      "eligible_companion_count": 3,
+      "eligible_companions": [
+        {
+          "id": "142",
+          "display_name": "Daniel O.",
+          "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+        },
+        {
+          "id": "144",
+          "display_name": "Thomas B.",
+          "avatar_url": "https://media.mock.invalid/avatars/144.jpg"
+        },
+        {
+          "id": "146",
+          "display_name": "Kevin P.",
+          "avatar_url": "https://media.mock.invalid/avatars/146.jpg"
+        }
+      ],
+      "created_at": "2025-03-11T16:30:00Z",
+      "updated_at": "2025-03-11T16:30:00Z"
+    },
+    {
+      "id": "207",
+      "agency": {
+        "id": "11",
+        "name": "Hudson Care Companions",
+        "logo_url": "https://media.mock.invalid/logos/11.png"
+      },
+      "category": "at_home_activities",
+      "name": "Video calls & smartphone help",
+      "description": "Set up video calls with family, learn messaging apps and organize photos on a phone or tablet.",
+      "hourly_rate": {
+        "amount_cents": 4000,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        60,
+        90
+      ],
+      "status": "inactive",
+      "availability": null,
+      "eligible_companion_count": 1,
+      "eligible_companions": [
+        {
+          "id": "146",
+          "display_name": "Kevin P.",
+          "avatar_url": "https://media.mock.invalid/avatars/146.jpg"
+        }
+      ],
+      "created_at": "2025-03-11T16:30:00Z",
+      "updated_at": "2026-10-28T14:00:00Z"
+    },
+    {
+      "id": "211",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "category": "at_home_activities",
+      "name": "Mandarin & Cantonese conversation visit",
+      "description": "Tea, conversation and games at home in Mandarin, Cantonese or English.",
+      "hourly_rate": {
+        "amount_cents": 3600,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        60,
+        120
+      ],
+      "status": "active",
+      "availability": null,
+      "eligible_companion_count": 3,
+      "eligible_companions": [
+        {
+          "id": "141",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+        },
+        {
+          "id": "150",
+          "display_name": "Wen Z.",
+          "avatar_url": "https://media.mock.invalid/avatars/150.jpg"
+        },
+        {
+          "id": "151",
+          "display_name": "Hui Fang W.",
+          "avatar_url": "https://media.mock.invalid/avatars/151.jpg"
+        }
+      ],
+      "created_at": "2025-08-20T18:10:00Z",
+      "updated_at": "2025-08-20T18:10:00Z"
+    },
+    {
+      "id": "212",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "category": "everyday_help",
+      "name": "Chinatown market errands",
+      "description": "Shopping on Mott, Grand and East Broadway for produce, groceries and household items.",
+      "hourly_rate": {
+        "amount_cents": 3500,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        60,
+        120,
+        180
+      ],
+      "status": "active",
+      "availability": null,
+      "eligible_companion_count": 3,
+      "eligible_companions": [
+        {
+          "id": "141",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+        },
+        {
+          "id": "142",
+          "display_name": "Daniel O.",
+          "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+        },
+        {
+          "id": "150",
+          "display_name": "Wen Z.",
+          "avatar_url": "https://media.mock.invalid/avatars/150.jpg"
+        }
+      ],
+      "created_at": "2025-08-20T18:10:00Z",
+      "updated_at": "2025-08-20T18:10:00Z"
+    },
+    {
+      "id": "213",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "category": "outings_social",
+      "name": "Mahjong & community center outing",
+      "description": "Escort to a senior center or community club for mahjong, tai chi or a lunch program.",
+      "hourly_rate": {
+        "amount_cents": 4000,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        120,
+        180
+      ],
+      "status": "active",
+      "availability": [
+        {
+          "weekday": 2,
+          "start_time": "11:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 4,
+          "start_time": "11:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 6,
+          "start_time": "11:00",
+          "end_time": "17:00"
+        },
+        {
+          "weekday": 7,
+          "start_time": "11:00",
+          "end_time": "17:00"
+        }
+      ],
+      "eligible_companion_count": 3,
+      "eligible_companions": [
+        {
+          "id": "141",
+          "display_name": "Mei L.",
+          "avatar_url": "https://media.mock.invalid/avatars/141.jpg"
+        },
+        {
+          "id": "150",
+          "display_name": "Wen Z.",
+          "avatar_url": "https://media.mock.invalid/avatars/150.jpg"
+        },
+        {
+          "id": "151",
+          "display_name": "Hui Fang W.",
+          "avatar_url": "https://media.mock.invalid/avatars/151.jpg"
+        }
+      ],
+      "created_at": "2025-08-20T18:10:00Z",
+      "updated_at": "2025-08-20T18:10:00Z"
+    },
+    {
+      "id": "214",
+      "agency": {
+        "id": "12",
+        "name": "Lotus Bridge Companions",
+        "logo_url": "https://media.mock.invalid/logos/12.png"
+      },
+      "category": "everyday_help",
+      "name": "Home organizing help",
+      "description": "Sorting mail, closets and kitchen cupboards together and labeling what goes where.",
+      "hourly_rate": {
+        "amount_cents": 3500,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        120,
+        180
+      ],
+      "status": "active",
+      "availability": null,
+      "eligible_companion_count": 2,
+      "eligible_companions": [
+        {
+          "id": "142",
+          "display_name": "Daniel O.",
+          "avatar_url": "https://media.mock.invalid/avatars/142.jpg"
+        },
+        {
+          "id": "150",
+          "display_name": "Wen Z.",
+          "avatar_url": "https://media.mock.invalid/avatars/150.jpg"
+        }
+      ],
+      "created_at": "2025-08-20T18:10:00Z",
+      "updated_at": "2025-08-20T18:10:00Z"
+    },
+    {
+      "id": "221",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "category": "outings_social",
+      "name": "High Line walk companion",
+      "description": "A relaxed walk on the High Line or along the Hudson River Greenway.",
+      "hourly_rate": {
+        "amount_cents": 4400,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        60,
+        120
+      ],
+      "status": "active",
+      "availability": null,
+      "eligible_companion_count": 2,
+      "eligible_companions": [
+        {
+          "id": "153",
+          "display_name": "Patrick M.",
+          "avatar_url": "https://media.mock.invalid/avatars/153.jpg"
+        },
+        {
+          "id": "154",
+          "display_name": "Grace A.",
+          "avatar_url": "https://media.mock.invalid/avatars/154.jpg"
+        }
+      ],
+      "created_at": "2025-05-09T15:00:00Z",
+      "updated_at": "2025-05-09T15:00:00Z"
+    },
+    {
+      "id": "222",
+      "agency": {
+        "id": "15",
+        "name": "Chelsea Evergreen Companions",
+        "logo_url": null
+      },
+      "category": "at_home_activities",
+      "name": "Home companionship visit",
+      "description": "Company at home: conversation, music, baking or a board game.",
+      "hourly_rate": {
+        "amount_cents": 4100,
+        "currency": "USD"
+      },
+      "durations_minutes": [
+        120,
+        180
+      ],
+      "status": "active",
+      "availability": null,
+      "eligible_companion_count": 2,
+      "eligible_companions": [
+        {
+          "id": "153",
+          "display_name": "Patrick M.",
+          "avatar_url": "https://media.mock.invalid/avatars/153.jpg"
+        },
+        {
+          "id": "154",
+          "display_name": "Grace A.",
+          "avatar_url": "https://media.mock.invalid/avatars/154.jpg"
+        }
+      ],
+      "created_at": "2025-05-09T15:00:00Z",
+      "updated_at": "2025-05-09T15:00:00Z"
+    }
+  ]
+}

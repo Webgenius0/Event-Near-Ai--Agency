@@ -17,6 +17,7 @@ import { useAppConfig, useMe } from '@/lib/api/hooks';
 import { session } from '@/lib/api/session';
 import { useUnreadConversationCount } from '@/features/agency/messages/hooks';
 import { NotificationBell } from '@/features/agency/notifications/notification-bell';
+import { ForcePasswordChange } from './force-password-change';
 
 interface AgencyNavEntry {
   href: string;
@@ -62,6 +63,7 @@ export function AgencyShell({ children }: { children: React.ReactNode }) {
   const config = useAppConfig();
   const [loggingOut, setLoggingOut] = React.useState(false);
   const isAgency = me.data?.role === 'agency_admin';
+  const mustChangePassword = me.data?.must_change_password === true;
 
   React.useEffect(() => {
     if (me.data && me.data.role !== 'agency_admin') router.replace(`${routes.accessRestricted}?from=${encodeURIComponent(pathname)}`);
@@ -83,7 +85,7 @@ export function AgencyShell({ children }: { children: React.ReactNode }) {
     label: nav(e.labelKey),
     icon: e.icon,
     active: e === active,
-    badge: e.unreadBadge && isAgency ? <UnreadBadge /> : undefined,
+    badge: e.unreadBadge && isAgency && !mustChangePassword ? <UnreadBadge /> : undefined,
   }));
 
   const agencyName = me.data?.agency?.name ?? null;
@@ -106,7 +108,7 @@ export function AgencyShell({ children }: { children: React.ReactNode }) {
         nav={items}
         breadcrumbFallback={breadcrumbFallback}
         onSearch={(q) => router.push(`${routes.agencyBookings}?q=${encodeURIComponent(q)}`)}
-        topbarActions={isAgency ? <NotificationBell href={routes.agencyNotifications} outlined panel /> : null}
+        topbarActions={isAgency && !mustChangePassword ? <NotificationBell href={routes.agencyNotifications} outlined panel /> : null}
         user={me.data ? { name: me.data.full_name, roleLabel: dash('roleAgencyAdmin'), settingsHref: routes.agencySettings } : null}
         onLogout={() => void logout()}
         loggingOut={loggingOut}
@@ -118,7 +120,17 @@ export function AgencyShell({ children }: { children: React.ReactNode }) {
           </div>
         }
       >
-        {me.isError ? <ErrorState error={me.error} onRetry={() => void me.refetch()} /> : isAgency ? children : <ShellSkeleton />}
+        {me.isError ? (
+          <ErrorState error={me.error} onRetry={() => void me.refetch()} />
+        ) : isAgency ? (
+          mustChangePassword ? (
+            <ForcePasswordChange onDone={() => router.replace(routes.agencySettings)} />
+          ) : (
+            children
+          )
+        ) : (
+          <ShellSkeleton />
+        )}
       </DashboardShell>
       <Toaster />
     </>

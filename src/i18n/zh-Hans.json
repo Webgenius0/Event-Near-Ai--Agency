@@ -1557,7 +1557,11 @@
       "notificationsSaved": "通知设置已保存。",
       "officeAddress": "办公地址",
       "officeAddressHint": "会在 EverNear 应用中向您的家庭显示，例如 2109 Broadway, Suite 4, New York, NY 10023。",
-      "officeAddressTooLong": "地址不能超过 200 个字符。"
+      "officeAddressTooLong": "地址不能超过 200 个字符。",
+      "setOwnPasswordTitle": "设置您的密码",
+      "setOwnPasswordBody": "您当前使用的是临时密码登录。请先设置新密码，然后再完善机构信息。",
+      "setOwnPasswordAction": "保存密码并继续",
+      "pendingReviewBanner": "您的机构正在等待审核。请完善并保存以下机构资料，以便超级管理员审核并批准您的账户。"
     },
     "notifications": {
       "title": "通知",

@@ -8,6 +8,7 @@
         "phone": "+12125550171",
         "avatar_url": "https://media.mock.invalid/avatars/121.jpg"
       },
+      "user_id": "121",
       "status": "active",
       "email_verified_at": "2025-03-25T15:10:00Z",
       "created_at": "2025-03-25T15:00:00Z",
@@ -29,6 +30,7 @@
         "phone": "+12125550174",
         "avatar_url": null
       },
+      "user_id": "122",
       "status": "active",
       "email_verified_at": "2025-04-14T13:05:00Z",
       "created_at": "2025-04-14T13:00:00Z",
@@ -50,6 +52,7 @@
         "phone": "+12125550176",
         "avatar_url": null
       },
+      "user_id": "123",
       "status": "active",
       "email_verified_at": "2025-05-03T22:05:00Z",
       "created_at": "2025-05-03T22:00:00Z",
@@ -71,6 +74,7 @@
         "phone": "+12125550178",
         "avatar_url": null
       },
+      "user_id": "124",
       "status": "active",
       "email_verified_at": "2025-09-12T14:05:00Z",
       "created_at": "2025-09-12T14:00:00Z",
@@ -92,6 +96,7 @@
         "phone": "+12125550179",
         "avatar_url": null
       },
+      "user_id": "125",
       "status": "active",
       "email_verified_at": "2025-05-20T12:05:00Z",
       "created_at": "2025-05-20T12:00:00Z",
@@ -113,6 +118,7 @@
         "phone": "+12125550181",
         "avatar_url": null
       },
+      "user_id": "126",
       "status": "active",
       "email_verified_at": "2026-11-16T20:05:00Z",
       "created_at": "2026-11-16T20:00:00Z",
@@ -134,6 +140,7 @@
         "phone": "+12125550184",
         "avatar_url": null
       },
+      "user_id": "127",
       "status": "active",
       "email_verified_at": null,
       "created_at": "2026-11-17T13:40:00Z",
@@ -155,6 +162,7 @@
         "phone": "+12125550186",
         "avatar_url": null
       },
+      "user_id": "128",
       "status": "active",
       "email_verified_at": "2026-10-02T15:05:00Z",
       "created_at": "2026-10-02T15:00:00Z",
@@ -176,6 +184,7 @@
         "phone": "+12125550188",
         "avatar_url": null
       },
+      "user_id": "129",
       "status": "active",
       "email_verified_at": "2025-08-30T14:05:00Z",
       "created_at": "2025-08-30T14:00:00Z",
@@ -197,6 +206,7 @@
         "phone": "+12125550189",
         "avatar_url": null
       },
+      "user_id": "130",
       "status": "active",
       "email_verified_at": "2025-08-20T14:05:00Z",
       "created_at": "2025-08-20T14:00:00Z",

@@ -6,6 +6,7 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import { PageHeader, UnderlineTabs, useBreadcrumb } from '@/components/dashboard';
 import { Button } from '@/components/ui/button';
 import { routes } from '@/config/routes';
+import { useAgencyProfile } from '@/features/agency/hooks';
 import { AccountTab } from './account-tab';
 import { LogoTab } from './logo-tab';
 import { ContactTab, HoursTab, InformationTab, ServiceAreasTab } from './profile-forms';
@@ -63,6 +64,7 @@ export function SettingsPage() {
   const fromUrl = params.get('tab');
   const [tab, setTab] = React.useState<SettingsTab>(isTab(fromUrl) ? fromUrl : 'profile');
   const [saving, setSaving] = React.useState(false);
+  const profile = useAgencyProfile();
 
   React.useEffect(() => {
     if (isTab(fromUrl)) setTab(fromUrl);
@@ -99,6 +101,11 @@ export function SettingsPage() {
           <ProfileHeaderCard onEdit={() => goTo('information')} />
         )}
         <UnderlineTabs label={t('sections')} value={tab} onChange={(id) => goTo(id as SettingsTab)} items={SETTINGS_TABS.map((id) => ({ id, label: t(TAB_LABEL[id]) }))} />
+        {profile.data?.status === 'pending_review' && (
+          <p role="status" className="rounded-lg border border-brand/30 bg-brand-subtle px-base py-sm text-body-s-13 text-primary">
+            {t('pendingReviewBanner')}
+          </p>
+        )}
         {tab === 'profile' && <ProfileTab />}
         {tab === 'information' && <InformationTab />}
         {tab === 'logo' && <LogoTab />}

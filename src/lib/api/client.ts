@@ -57,8 +57,68 @@ export function apiUrl(path: string, query?: RequestOptions['query']): string {
   return `${base}/${path.replace(/^\//, '')}${buildQueryString(query)}`;
 }
 
-async function send(path: string, options: RequestOptions, accept: string): Promise<Response> {
+const XSRF_COOKIE = 'XSRF-TOKEN';
+const SAFE_METHODS = new Set(['GET', 'HEAD', 'OPTIONS']);
+
+function readCookie(name: string): string | null {
+  if (typeof document === 'undefined') return null;
+  const prefix = `${name}=`;
+  const found = document.cookie.split('; ').find((part) => part.startsWith(prefix));
+  return found ? decodeURIComponent(found.slice(prefix.length)) : null;
+}
+
+/** Sanctum SPA (api mode): GET /sanctum/csrf-cookie sets the XSRF-TOKEN cookie for this session. */
+export async function fetchCsrfCookie(): Promise<void> {
+  if (env.dataSource !== 'api') return;
+  const origin = typeof location !== 'undefined' ? location.origin : '';
+  try {
+    await fetch(`${origin}/sanctum/csrf-cookie`, { credentials: 'include', headers: { Accept: 'application/json' } });
+  } catch (cause) {
+    throw ApiError.network(cause);
+  }
+}
+
+/**
+ * Writes carry X-XSRF-TOKEN from the XSRF-TOKEN cookie (api mode only). Without the cookie the API answers
+ * 401 and the user would be signed out, so it is fetched first when missing.
+ */
+async function xsrfHeader(method: string): Promise<string | null> {
+  if (env.dataSource !== 'api' || SAFE_METHODS.has(method)) return null;
+  if (!readCookie(XSRF_COOKIE)) await fetchCsrfCookie();
+  return readCookie(XSRF_COOKIE);
+}
+
+/**
+ * BUG-172: a read that answers 429 waits for `Retry-After` and is sent once more, so a busy minute does not put the
+ * page into its error state. Writes are never repeated here; a wait longer than this (or a second 429) surfaces.
+ */
+export const RATE_LIMIT_MAX_WAIT_SECONDS = 30;
+
+function waitForRetry(seconds: number, signal?: AbortSignal): Promise<void> {
+  return new Promise((resolve, reject) => {
+    if (signal?.aborted) return reject(new DOMException('Aborted', 'AbortError'));
+    const timer = setTimeout(() => {
+      signal?.removeEventListener('abort', onAbort);
+      resolve();
+    }, seconds * 1000);
+    function onAbort() {
+      clearTimeout(timer);
+      reject(new DOMException('Aborted', 'AbortError'));
+    }
+    signal?.addEventListener('abort', onAbort, { once: true });
+  });
+}
+
+function rateLimitWait(error: ApiError, method: string, attempt: number): number | null {
+  if (error.code !== 'RATE_LIMITED' || !SAFE_METHODS.has(method) || attempt > 0) return null;
+  const seconds = error.retryAfterSeconds ?? 1;
+  return seconds <= RATE_LIMIT_MAX_WAIT_SECONDS ? Math.max(seconds, 0) : null;
+}
+
+async function send(path: string, options: RequestOptions, accept: string, attempt = 0): Promise<Response> {
   const headers: Record<string, string> = { Accept: accept, 'Accept-Language': currentLanguage };
+  const xsrf = await xsrfHeader(options.method ?? 'GET');
+  if (xsrf) headers['X-XSRF-TOKEN'] = xsrf;
   // FormData (chat images) sets its own multipart boundary; everything else is JSON.
   const isForm = typeof FormData !== 'undefined' && options.body instanceof FormData;
   if (options.body !== undefined && !isForm) headers['Content-Type'] = 'application/json';
@@ -87,6 +147,11 @@ async function send(path: string, options: RequestOptions, accept: string): Prom
     }
     const error = ApiError.fromBody(response.status, body, response.headers.get('Retry-After'));
     if (error.code === 'UNAUTHENTICATED') onUnauthenticated?.();
+    const wait = rateLimitWait(error, options.method ?? 'GET', attempt);
+    if (wait !== null) {
+      await waitForRetry(wait, options.signal);
+      return send(path, options, accept, attempt + 1);
+    }
     throw error;
   }
   return response;

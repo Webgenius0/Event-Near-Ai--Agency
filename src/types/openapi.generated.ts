@@ -14,8 +14,11 @@ export interface paths {
         get?: never;
         put?: never;
         /**
-         * Family sign-up (email + password)
-         * @description Creates a family account and returns a session. `user.email_verified_at` is null until POST /auth/email/verify. Companions cannot self-register (REQ-F-001.2).
+         * Family sign-up (email + password) — deprecated (ADR-018)
+         * @deprecated
+         * @description **Deprecated in v0.5.0 (ADR-018).** Families join only by agency invitation (`POST /agency/family-invitations`) and
+         *     sign in with the emailed temporary password. The Phase 2 API returns 403 FORBIDDEN; kept until the mobile A-12/A-13 code is removed.
+         *     Old behaviour: creates a family account and returns a session. Companions cannot self-register (REQ-F-001.2).
          */
         post: operations["authRegisterFamily"];
         delete?: never;
@@ -166,8 +169,11 @@ export interface paths {
             cookie?: never;
         };
         /**
-         * Check a companion invitation link (valid / invalid / expired)
-         * @description An unknown token returns 404 (C-03 invalid state). An expired or revoked token returns 200 with that status so C-03 can explain it.
+         * Check a companion invitation link (valid / invalid / expired) — deprecated (ADR-017)
+         * @deprecated
+         * @description **Deprecated in v0.5.0 (ADR-017).** New companions get a temporary password and sign in on A-06; existing companions accept in C-58/C-59.
+         *     Kept until the mobile C-01–C-04 code is removed; the Phase 2 API answers 404 for every token.
+         *     Old behaviour: an unknown token returns 404 (C-03 invalid state); an expired or revoked token returns 200 with that status.
          */
         get: operations["authGetInvitation"];
         put?: never;
@@ -191,8 +197,11 @@ export interface paths {
         get?: never;
         put?: never;
         /**
-         * First invitation — set a password and activate the companion account
-         * @description Creates the companion user, accepts the invitation (agency_companions → active) and returns a session. If the email already has an account, returns 409 CONFLICT — the companion signs in and accepts from the app (C-59).
+         * First invitation — set a password and activate the companion account — deprecated (ADR-017)
+         * @deprecated
+         * @description **Deprecated in v0.5.0 (ADR-017).** Replaced by temporary password + forced change (`must_change_password`, `PUT /me/password`).
+         *     Kept until the mobile C-01–C-04 code is removed; the Phase 2 API answers 404 for every token.
+         *     Old behaviour: creates the companion user, accepts the invitation and returns a session; 409 CONFLICT if the email already has an account.
          */
         post: operations["authActivateInvitation"];
         delete?: never;
@@ -231,7 +240,13 @@ export interface paths {
             cookie?: never;
         };
         get?: never;
-        /** Change password */
+        /**
+         * Change password (also "Set your own password" after a temporary password)
+         * @description `current_password` is required, except while `user.must_change_password` is true (first sign-in with a temporary
+         *     password, ADR-017 / Q-032): then it may be omitted, and if sent it is ignored. On success `must_change_password`
+         *     becomes false and the other sessions of the user are revoked (the calling session stays valid).
+         *     The new password must differ from the temporary one (422 `errors.password`).
+         */
         put: operations["meChangePassword"];
         post?: never;
         delete?: never;
@@ -361,8 +376,11 @@ export interface paths {
             cookie?: never;
         };
         /**
-         * Find active agencies by visit location
-         * @description Only `active` agencies whose service area covers `filter[zip_code]` (maps provider TBD; ZIP match in Phase 1).
+         * Find active agencies by visit location — deprecated (ADR-018)
+         * @deprecated
+         * @description **Deprecated in v0.5.0 (ADR-018): no public agency browsing.** The family's agency comes from `GET /family/agencies`.
+         *     The Phase 2 API returns only the family's own agency (one item) so old clients keep working.
+         *     Old behaviour: `active` agencies whose service area covers `filter[zip_code]`.
          */
         get: operations["catalogListAgencies"];
         put?: never;
@@ -479,7 +497,12 @@ export interface paths {
             path?: never;
             cookie?: never;
         };
-        /** Service listing across active agencies that serve a location */
+        /**
+         * Service listing across active agencies that serve a location — deprecated (ADR-018)
+         * @deprecated
+         * @description **Deprecated in v0.5.0 (ADR-018).** Use `GET /catalog/agencies/{agency_id}/services` with the family's agency.
+         *     The Phase 2 API returns only the family's own agency's services.
+         */
         get: operations["catalogListServices"];
         put?: never;
         post?: never;
@@ -1609,7 +1632,12 @@ export interface paths {
         put?: never;
         /**
          * Invite a companion by email
-         * @description If the email already has a companion account, the invitation appears in that companion's app (C-59) instead of an activation link. 409 if a pending invitation or an active relationship already exists. The response never says whether the email belongs to another agency's companion.
+         * @description ADR-017 (v0.5.0). New email → creates the companion account with `must_change_password: true` and emails a one-time
+         *     temporary password (expires after `invitation_ttl_hours`); the companion signs in on A-06 and must set their own password.
+         *     Email of an existing companion → no new password; the invitation appears in that companion's app (C-58 / C-59).
+         *     `existing_account` tells which. Resend issues a new temporary password (new accounts only).
+         *     409 if a pending invitation or an active relationship already exists. The response never says whether the email belongs to another agency's companion.
+         *     An email that belongs to a non-companion account → 409 CONFLICT.
          */
         post: operations["agencyInviteCompanion"];
         delete?: never;
@@ -1665,13 +1693,17 @@ export interface paths {
         };
         /**
          * Families this agency has invited (ADR-018)
-         * @description Families join only by agency invitation. Phase 1 = mock data; live invitations and email delivery are Phase 2.
+         * @description Families join only by agency invitation (confirmed in v0.5.0, Q-032).
          */
         get: operations["agencyListFamilyInvitations"];
         put?: never;
         /**
          * Invite a family by name and email (ADR-018)
-         * @description Creates a pending invitation tied to the session agency. 409 if the email already has a pending invitation or belongs to a family of any agency (the response never says which agency). Phase 2 sends the activation email.
+         * @description ADR-018 + Q-032 (v0.5.0). Creates the family account (`must_change_password: true`), the family, a pending invitation
+         *     tied to the session agency and emails a one-time temporary password. The family signs in on A-06, sets their own
+         *     password (`PUT /me/password`) and the invitation becomes `accepted`. One agency per family: 409 CONFLICT if the email
+         *     already has a pending invitation or belongs to a family of any agency, or to a non-family account (the response never says which agency).
+         *     Resend issues a new temporary password; revoke disables the not-yet-activated account.
          */
         post: operations["agencyInviteFamily"];
         delete?: never;
@@ -2223,7 +2255,11 @@ export interface paths {
         /** Agencies (incl. Stripe account status) */
         get: operations["adminListAgencies"];
         put?: never;
-        /** Create an agency and invite its Agency Admin */
+        /**
+         * Create an agency and invite its Agency Admin
+         * @description ADR-016 (v0.5.0). Creates the agency with `status: pending_review`, the Agency Admin user (`must_change_password: true`)
+         *     and emails the admin a temporary password; logs `agency.invited` in the audit log. 409 CONFLICT if `admin_email` already has an account.
+         */
         post: operations["adminCreateAgency"];
         delete?: never;
         options?: never;
@@ -2963,7 +2999,7 @@ export interface components {
          * @description Machine-readable error code in every error body. HTTP status mapping is in docs/08-api-contract.md §3.
          * @enum {string}
          */
-        ErrorCode: "VALIDATION_ERROR" | "UNAUTHENTICATED" | "FORBIDDEN" | "EMAIL_NOT_VERIFIED" | "NOT_FOUND" | "CONFLICT" | "SLOT_UNAVAILABLE" | "PAYMENT_FAILED" | "RATE_LIMITED" | "SERVER_ERROR";
+        ErrorCode: "VALIDATION_ERROR" | "UNAUTHENTICATED" | "FORBIDDEN" | "EMAIL_NOT_VERIFIED" | "PASSWORD_CHANGE_REQUIRED" | "NOT_FOUND" | "CONFLICT" | "SLOT_UNAVAILABLE" | "PAYMENT_FAILED" | "RATE_LIMITED" | "SERVER_ERROR";
         /**
          * @description Platform status of an agency, managed by Super Admin (S-06–S-14). Only active agencies appear in family discovery.
          * @enum {string}
@@ -3229,6 +3265,8 @@ export interface components {
              * @description Null → family must verify (A-14) before booking.
              */
             email_verified_at: string | null;
+            /** @description True after an invitation with a temporary password (ADR-017, Q-032). Clients route to "Set your own password"; the API answers 403 PASSWORD_CHANGE_REQUIRED elsewhere (v0.5.0). */
+            must_change_password: boolean;
             /** @description agency_admin only — the session agency. Null for other roles. */
             agency: components["schemas"]["AgencySummary"] | null;
             /** Format: date-time */
@@ -3310,7 +3348,8 @@ export interface components {
             language?: components["schemas"]["Language"];
         };
         ChangePasswordRequest: {
-            current_password: string;
+            /** @description Required unless user.must_change_password is true (422 errors.current_password when missing or wrong). */
+            current_password?: string;
             password: string;
             password_confirmation: string;
         };
@@ -3435,6 +3474,8 @@ export interface components {
             /** @description Rejection or suspension reason. */
             status_reason: string | null;
             stripe_account_status: components["schemas"]["StripeAccountStatus"];
+            /** @description Optional legal entity name (ADR-016, v0.5.0). May be absent in older data. */
+            legal_name?: string | null;
             /** Format: date-time */
             created_at: string;
             /** Format: date-time */
@@ -3471,17 +3512,24 @@ export interface components {
             default_companion_preference?: components["schemas"]["CompanionPreference"];
         };
         AgencySettings: components["schemas"]["AgencySettingsUpdate"] & unknown;
+        /** @description S-06 "Invite agency" form (ADR-016). */
         AdminAgencyCreate: {
             name: string;
+            /** @description Optional legal entity name. */
+            legal_name?: string | null;
             phone?: string | null;
             /** Format: email */
             email?: string | null;
+            /** @description Agency Admin name (one field, like User.full_name and the S-06 form). */
             admin_full_name: string;
             /**
              * Format: email
-             * @description Receives the Agency Admin invitation.
+             * @description Receives the Agency Admin invitation (temporary password).
              */
             admin_email: string;
+            /** @description Initial service area as display text, e.g. "Upper West Side". */
+            service_area_label?: string;
+            /** @description Initial service area ZIP codes. */
             service_area_zip_codes: string[];
         };
         StripeAccount: {
@@ -3629,6 +3677,8 @@ export interface components {
             rating: components["schemas"]["RatingSummary"];
         };
         AdminCompanion: components["schemas"]["CompanionDetails"] & {
+            /** @description The companion's account (User.id) for /admin/users/{user_id}/suspend|activate (v0.7.0, TASK-094). Not always equal to id. */
+            user_id: string;
             status: components["schemas"]["UserStatus"];
             /** @description Every association, e.g. shown as "Hudson Care Companions +1". */
             agencies: {
@@ -3653,7 +3703,7 @@ export interface components {
             /** Format: date-time */
             responded_at: string | null;
         };
-        /** @description ADR-018 (proposed): a family joins only through its agency's invitation and then belongs to that agency. */
+        /** @description ADR-018 (confirmed v0.5.0): a family joins only through its agency's invitation and then belongs to that agency. */
         FamilyInvitation: {
             id: string;
             agency: components["schemas"]["AgencySummary"];
@@ -3837,7 +3887,7 @@ export interface components {
             unread_notification_count: number;
             unread_message_count: number;
         };
-        /** @description A family as one agency sees it — only data related to this agency's bookings. */
+        /** @description A family as one agency sees it — only data related to this agency's bookings. One agency per family (ADR-018) — a family belongs to exactly the agency that invited it; inviting an email that already belongs to a family of another agency returns 409 CONFLICT. */
         AgencyFamily: {
             family: components["schemas"]["FamilySummary"];
             /** Format: date-time */
@@ -3851,6 +3901,8 @@ export interface components {
         };
         AdminFamily: {
             family: components["schemas"]["FamilySummary"];
+            /** @description The family's account (User.id) for /admin/users/{user_id}/suspend|activate (v0.7.0, TASK-094). Not always equal to family.id. */
+            user_id: string;
             status: components["schemas"]["UserStatus"];
             /** Format: date-time */
             email_verified_at: string | null;
@@ -3913,7 +3965,7 @@ export interface components {
             booking_id: string | null;
             booking_reference: string | null;
             failure: null | {
-                /** @description Stripe-style decline code: card_declined, authentication_failed, insufficient_funds, processing_error, slot_unavailable. */
+                /** @description Stripe-style decline code: card_declined, authentication_failed, insufficient_funds, processing_error, slot_unavailable. Paid but no longer bookable (v0.7.1, BUG-176; the charge is cancelled): agency_unavailable, service_unavailable, recipient_unavailable. Clients show a generic failure for any code they do not know. */
                 code: string;
                 message: string;
             };
@@ -4171,7 +4223,7 @@ export interface components {
         /** @description At least one of body or images is required (422 otherwise). */
         MessageCreate: {
             body?: string;
-            /** @description Images only. Count limit = app-config chat_image.max_count. */
+            /** @description Images only. Count limit = app-config chat_image.max_count. Send one `images[]` part per file (PHP array convention; repeated `images` parts keep only the last file — v0.6.0, TASK-093). */
             images?: string[];
             /** Format: uuid */
             client_message_id?: string;
@@ -4422,7 +4474,7 @@ export interface components {
                 "application/json": components["schemas"]["Error"];
             };
         };
-        /** @description 403 FORBIDDEN (role may not use this surface, account suspended) or EMAIL_NOT_VERIFIED. Web shows "Access restricted" (G-05). */
+        /** @description 403 FORBIDDEN (role may not use this surface, account suspended), EMAIL_NOT_VERIFIED, or PASSWORD_CHANGE_REQUIRED (temporary password not yet replaced → "Set your own password"). Web shows "Access restricted" (G-05) for FORBIDDEN. */
         Forbidden: {
             headers: {
                 [name: string]: unknown;
@@ -5497,6 +5549,7 @@ export interface operations {
         };
         responses: {
             201: components["responses"]["AuthSessionOne"];
+            403: components["responses"]["Forbidden"];
             422: components["responses"]["ValidationFailed"];
             429: components["responses"]["RateLimited"];
         };
@@ -7271,6 +7324,8 @@ export interface operations {
             query?: {
                 page?: components["parameters"]["Page"];
                 per_page?: components["parameters"]["PerPage"];
+                /** @description Field name, prefix "-" for descending. Allowed fields are listed per operation. */
+                sort?: components["parameters"]["Sort"];
                 /** @description Comma-separated booking statuses. */
                 "filter[status]"?: components["parameters"]["FilterBookingStatus"];
             };
@@ -7521,6 +7576,8 @@ export interface operations {
             query?: {
                 page?: components["parameters"]["Page"];
                 per_page?: components["parameters"]["PerPage"];
+                /** @description Field name, prefix "-" for descending. Allowed fields are listed per operation. */
+                sort?: components["parameters"]["Sort"];
                 /** @description Comma-separated booking statuses. */
                 "filter[status]"?: components["parameters"]["FilterBookingStatus"];
             };

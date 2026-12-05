@@ -4,9 +4,10 @@ out/
 coverage/
 *.tsbuildinfo
 .env*.local
+.env
 !.env.example
 
 # Playwright (npm run test:e2e)
 /test-results/
 /playwright-report/
-config.bat
+.next-*/

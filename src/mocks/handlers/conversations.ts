@@ -121,8 +121,10 @@ async function send(ctx: MockContext): Promise<Response> {
   if (isConversationClosed(c.booking_status)) return fail(ctx.request, 409, 'CONFLICT');
 
   const body = typeof form.get('body') === 'string' ? (form.get('body') as string).trim() : '';
-  const files = form.getAll('images').filter((v): v is File => typeof v !== 'string');
-  if (form.getAll('images').some((v) => typeof v === 'string')) return imageError(ctx, 'type', getDb().appConfig.chat_image);
+  // Same as the API: `images[]` parts (the web client) or repeated `images` parts.
+  const parts = [...form.getAll('images[]'), ...form.getAll('images')];
+  const files = parts.filter((v): v is File => typeof v !== 'string');
+  if (parts.some((v) => typeof v === 'string')) return imageError(ctx, 'type', getDb().appConfig.chat_image);
   if (!body && files.length === 0) return validation(ctx.request, { body: [zhOrEn(ctx.lang, '请输入消息或添加照片。', 'Write a message or add a photo.')] });
   if (body.length > MESSAGE_MAX_LENGTH) return validation(ctx.request, { body: [zhOrEn(ctx.lang, '消息不能超过 2000 个字符。', 'Use 2,000 characters or fewer.')] });
 

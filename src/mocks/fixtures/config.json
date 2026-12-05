@@ -1,6 +1,6 @@
 {
   "app_config": {
-    "api_version": "0.4.0",
+    "api_version": "0.7.1",
     "timezone": "America/New_York",
     "currency": "USD",
     "supported_languages": [

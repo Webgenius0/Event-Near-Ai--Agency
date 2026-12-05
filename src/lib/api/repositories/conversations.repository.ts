@@ -21,7 +21,8 @@ export const conversationsRepository = {
   send: (conversationId: string, input: SendMessageInput) => {
     const form = new FormData();
     if (input.body.trim()) form.append('body', input.body.trim());
-    for (const image of input.images) form.append('images', image, image.name);
+    // `images[]` (PHP array convention): repeated `images` parts would keep only the last file on Laravel (TASK-093).
+    for (const image of input.images) form.append('images[]', image, image.name);
     form.append('client_message_id', input.clientMessageId);
     return apiClient.post<Message>(`/conversations/${id(conversationId)}/messages`, form);
   },

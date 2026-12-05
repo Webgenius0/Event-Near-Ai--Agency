@@ -1,7 +1,7 @@
 import { LOCALE_COOKIE, ROLE_HINT_COOKIE, isWebRole } from '@/config/routes';
 import { getQueryClient } from '@/lib/query-client';
 import { useSessionStore } from '@/stores/session.store';
-import { apiClient, setRequestLanguage, setUnauthenticatedHandler } from './client';
+import { apiClient, fetchCsrfCookie, setRequestLanguage, setUnauthenticatedHandler } from './client';
 import type { AuthSession, TwoFactorChallenge, User } from './types';
 
 /**
@@ -43,6 +43,8 @@ export function clearLocalSession(): void {
 
 export const session = {
   async login(email: string, password: string): Promise<LoginResult> {
+    // Sanctum SPA: a fresh XSRF-TOKEN before the session starts (no-op in mock mode).
+    await fetchCsrfCookie();
     const data = await apiClient.post<AuthSession | TwoFactorChallenge>('/auth/login', { email, password });
     if (isChallenge(data)) return { kind: 'two_factor', challengeId: data.challenge_id, expiresAt: data.expires_at };
     applySession(data.user);

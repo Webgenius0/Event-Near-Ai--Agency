@@ -1557,7 +1557,11 @@
       "notificationsSaved": "Notification settings saved.",
       "officeAddress": "Office address",
       "officeAddressHint": "Shown to your families in the EverNear app, e.g. 2109 Broadway, Suite 4, New York, NY 10023.",
-      "officeAddressTooLong": "Use 200 characters or fewer for the address."
+      "officeAddressTooLong": "Use 200 characters or fewer for the address.",
+      "setOwnPasswordTitle": "Set your own password",
+      "setOwnPasswordBody": "You signed in with a temporary password. Choose a new password before setting up your agency.",
+      "setOwnPasswordAction": "Save password & continue",
+      "pendingReviewBanner": "Your agency is pending review. Complete and save your agency details below so Super Admin can review and approve your account."
     },
     "notifications": {
       "title": "Notifications",

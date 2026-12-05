@@ -8,6 +8,7 @@ const config = [
   {
     ignores: [
       '.next/**',
+      '.next-*/**', // NEXT_DIST_DIR builds (e2e-api dev server, TASK-093)
       'node_modules/**',
       'public/mockServiceWorker.js',
       'src/types/*.generated.ts',

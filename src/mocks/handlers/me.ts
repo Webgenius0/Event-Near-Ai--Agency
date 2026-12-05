@@ -38,18 +38,21 @@ export const meHandlers = [
     return ok(me);
   }),
   // G-82 Change password (ISO-S): the demo account's password, same rule as reset (8+ characters with a number).
+  // v0.5.0: while `must_change_password` is true (temporary password) `current_password` is not asked for.
   handle('meChangePassword', async (ctx) => {
     const account = getDb().accounts.find((a) => a.user_id === ctx.user!.id);
     if (!account) return notFound(ctx.request);
     const body = await jsonBody<Schema<'ChangePasswordRequest'>>(ctx.request);
     const errors: Record<string, string[]> = {};
-    if (!body.current_password || body.current_password !== account.password) {
+    const temporary = ctx.user!.must_change_password === true;
+    if (!temporary && (!body.current_password || body.current_password !== account.password)) {
       errors.current_password = [zhOrEn(ctx.lang, '当前密码不正确。', 'Your current password is not correct.')];
     }
     if (!body.password || body.password.length < 8 || !/\d/.test(body.password)) errors.password = [zhOrEn(ctx.lang, '密码至少 8 个字符，并包含一个数字。', 'Use at least 8 characters, including a number.')];
     if (body.password_confirmation !== body.password) errors.password_confirmation = [zhOrEn(ctx.lang, '两次输入的密码不一致。', 'The passwords do not match.')];
     if (Object.keys(errors).length) return validation(ctx.request, errors);
     account.password = body.password!;
+    ctx.user!.must_change_password = false;
     return noContent();
   }),
   // G-82 Notifications card (ISO-S): the caller's own preferences.

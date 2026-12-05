@@ -10,6 +10,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2025-01-06T14:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-01-06T14:00:00Z"
     },
@@ -23,6 +24,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2025-03-04T15:00:00Z",
+      "must_change_password": false,
       "agency": {
         "id": "11",
         "name": "Hudson Care Companions",
@@ -40,6 +42,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2025-08-12T15:00:00Z",
+      "must_change_password": false,
       "agency": {
         "id": "12",
         "name": "Lotus Bridge Companions",
@@ -57,6 +60,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2026-11-05T15:00:00Z",
+      "must_change_password": false,
       "agency": {
         "id": "13",
         "name": "Harlem Hearth Companions",
@@ -74,6 +78,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2026-11-14T16:20:00Z",
+      "must_change_password": false,
       "agency": {
         "id": "14",
         "name": "Gramercy Golden Hours",
@@ -91,6 +96,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2025-05-02T15:00:00Z",
+      "must_change_password": false,
       "agency": {
         "id": "15",
         "name": "Chelsea Evergreen Companions",
@@ -108,6 +114,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2026-10-20T15:00:00Z",
+      "must_change_password": false,
       "agency": {
         "id": "16",
         "name": "Battery Park Helping Hands",
@@ -125,6 +132,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/121.jpg",
       "status": "active",
       "email_verified_at": "2025-03-25T15:10:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-03-25T15:00:00Z"
     },
@@ -138,6 +146,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2025-04-14T13:05:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-04-14T13:00:00Z"
     },
@@ -151,6 +160,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2025-05-03T22:05:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-05-03T22:00:00Z"
     },
@@ -164,6 +174,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2025-09-12T14:05:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-09-12T14:00:00Z"
     },
@@ -177,6 +188,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2025-05-20T12:05:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-05-20T12:00:00Z"
     },
@@ -190,6 +202,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2026-11-16T20:05:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2026-11-16T20:00:00Z"
     },
@@ -203,6 +216,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": null,
+      "must_change_password": false,
       "agency": null,
       "created_at": "2026-11-17T13:40:00Z"
     },
@@ -216,6 +230,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2026-10-02T15:05:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2026-10-02T15:00:00Z"
     },
@@ -229,6 +244,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2025-08-30T14:05:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-08-30T14:00:00Z"
     },
@@ -242,6 +258,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2025-08-20T14:05:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-08-20T14:00:00Z"
     },
@@ -255,6 +272,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/141.jpg",
       "status": "active",
       "email_verified_at": "2025-03-20T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-03-20T15:00:00Z"
     },
@@ -268,6 +286,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/142.jpg",
       "status": "active",
       "email_verified_at": "2025-03-22T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-03-22T15:00:00Z"
     },
@@ -281,6 +300,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/143.jpg",
       "status": "active",
       "email_verified_at": "2025-04-02T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-04-02T15:00:00Z"
     },
@@ -294,6 +314,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/144.jpg",
       "status": "active",
       "email_verified_at": "2025-04-10T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-04-10T15:00:00Z"
     },
@@ -307,6 +328,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/145.jpg",
       "status": "active",
       "email_verified_at": "2025-05-06T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-05-06T15:00:00Z"
     },
@@ -320,6 +342,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/146.jpg",
       "status": "active",
       "email_verified_at": "2025-06-15T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-06-15T15:00:00Z"
     },
@@ -333,6 +356,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/147.jpg",
       "status": "active",
       "email_verified_at": "2025-06-20T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-06-20T15:00:00Z"
     },
@@ -346,6 +370,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/148.jpg",
       "status": "active",
       "email_verified_at": "2025-07-01T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-07-01T15:00:00Z"
     },
@@ -359,6 +384,7 @@
       "avatar_url": null,
       "status": "active",
       "email_verified_at": "2026-11-10T16:05:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2026-11-10T16:05:00Z"
     },
@@ -372,6 +398,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/150.jpg",
       "status": "active",
       "email_verified_at": "2025-08-25T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-08-25T15:00:00Z"
     },
@@ -385,6 +412,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/151.jpg",
       "status": "active",
       "email_verified_at": "2025-09-02T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-09-02T15:00:00Z"
     },
@@ -398,6 +426,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/152.jpg",
       "status": "active",
       "email_verified_at": "2025-09-10T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-09-10T15:00:00Z"
     },
@@ -411,6 +440,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/153.jpg",
       "status": "active",
       "email_verified_at": "2025-05-15T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-05-15T15:00:00Z"
     },
@@ -424,6 +454,7 @@
       "avatar_url": "https://media.mock.invalid/avatars/154.jpg",
       "status": "active",
       "email_verified_at": "2025-05-20T15:00:00Z",
+      "must_change_password": false,
       "agency": null,
       "created_at": "2025-05-20T15:00:00Z"
     }

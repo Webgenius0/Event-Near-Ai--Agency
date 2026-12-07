@@ -30,8 +30,9 @@ import { cn } from '@/lib/utils';
 import { useSessionStore } from '@/stores/session.store';
 import { PAYMENT_STATUS_VALUES } from '@/types/api.generated';
 import { useAgencyPayments, useAgencyRefunds, useFinancialSummary } from '../hooks';
+import { StripeAccountView } from './stripe-account-view';
 
-type Tab = 'payments' | 'transactions' | 'refunds' | 'summary';
+type Tab = 'payments' | 'transactions' | 'refunds' | 'summary' | 'stripe';
 
 function MarketplaceBanner({ title, body }: { title: string; body: string }) {
   return (
@@ -66,7 +67,9 @@ export function PaymentsPage() {
         ? t('tabTransactionsBreadcrumb')
         : tab === 'refunds'
           ? t('tabRefundsBreadcrumb')
-          : t('summaryTitle');
+          : tab === 'summary'
+            ? t('summaryTitle')
+            : t('tabStripe');
 
   useBreadcrumb([
     { label: nav('paymentsRefunds'), href: routes.agencyPayments },
@@ -107,6 +110,7 @@ export function PaymentsPage() {
           { id: 'transactions', label: t('tabTransactions') },
           { id: 'refunds', label: t('tabRefunds') },
           { id: 'summary', label: t('tabSummary') },
+          { id: 'stripe', label: t('tabStripe') },
         ]}
       />
 
@@ -122,6 +126,7 @@ export function PaymentsPage() {
             agencyName={agencyName}
           />
         )}
+        {tab === 'stripe' && <StripeAccountView />}
       </div>
     </section>
   );

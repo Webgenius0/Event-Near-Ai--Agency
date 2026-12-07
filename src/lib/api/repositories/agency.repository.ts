@@ -31,10 +31,24 @@ import type {
 /** Agency Dashboard surface (`/agency/*`, ISO-A: the server scopes everything to the session agency). */
 const id = (value: string) => encodeURIComponent(value);
 
+export type StripeAccountDetails = StripeAccount & {
+  stripe_account_id?: string | null;
+  publishable_key?: string | null;
+  has_secret_key?: boolean;
+};
+
+export interface SaveStripeAccountInput {
+  stripe_account_id?: string | null;
+  publishable_key?: string | null;
+  secret_key?: string | null;
+}
+
 export const agencyRepository = {
   overview: (range?: { from: string; to: string }) =>
     apiClient.get<AgencyOverview>('/agency/overview', range ? { query: { 'filter[from]': range.from, 'filter[to]': range.to } } : {}),
-  stripeAccount: () => apiClient.get<StripeAccount>('/agency/stripe-account'),
+  stripeAccount: () => apiClient.get<StripeAccountDetails>('/agency/stripe-account'),
+  saveStripeAccount: (body: SaveStripeAccountInput) => apiClient.put<StripeAccountDetails>('/agency/stripe-account', body),
+  disconnectStripeAccount: () => apiClient.delete<StripeAccountDetails>('/agency/stripe-account'),
 
   companions: (query: ListQuery, signal?: AbortSignal) => apiClient.page<AgencyCompanion>('/agency/companions', query, signal),
   companion: (companionId: string) => apiClient.get<AgencyCompanion>(`/agency/companions/${id(companionId)}`),

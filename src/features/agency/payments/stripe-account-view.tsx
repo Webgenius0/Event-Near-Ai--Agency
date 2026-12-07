@@ -20,7 +20,6 @@ export function StripeAccountView() {
   const query = useStripeAccount();
   const data = query.data;
 
-  const [accountId, setAccountId] = React.useState('');
   const [publishableKey, setPublishableKey] = React.useState('');
   const [secretKey, setSecretKey] = React.useState('');
   const [fieldErrors, setFieldErrors] = React.useState<Record<string, string>>({});
@@ -28,7 +27,6 @@ export function StripeAccountView() {
 
   React.useEffect(() => {
     if (!data) return;
-    setAccountId(data.stripe_account_id ?? '');
     setPublishableKey(data.publishable_key ?? '');
     setSecretKey('');
   }, [data]);
@@ -36,7 +34,6 @@ export function StripeAccountView() {
   const save = useAgencyMutation(
     () =>
       agencyRepository.saveStripeAccount({
-        stripe_account_id: accountId.trim() || null,
         publishable_key: publishableKey.trim() || null,
         secret_key: secretKey.trim() || null,
       }),
@@ -104,21 +101,11 @@ export function StripeAccountView() {
               {formError}
             </p>
           )}
-          <Field id="stripe-account-id" label={t('stripeAccountIdLabel')} hint={t('stripeAccountIdHint')} error={fieldErrors.stripe_account_id}>
-            {(c) => (
-              <Input
-                {...c}
-                autoComplete="off"
-                placeholder="acct_1234567890"
-                value={accountId}
-                onChange={(e) => setAccountId(e.target.value)}
-              />
-            )}
-          </Field>
           <Field id="stripe-publishable-key" label={t('stripePublishableKeyLabel')} hint={t('stripePublishableKeyHint')} error={fieldErrors.publishable_key}>
             {(c) => (
               <Input
                 {...c}
+                name="stripe_publishable_key"
                 autoComplete="off"
                 placeholder="pk_test_..."
                 value={publishableKey}
@@ -135,8 +122,9 @@ export function StripeAccountView() {
             {(c) => (
               <Input
                 {...c}
+                name="stripe_secret_key"
                 type="password"
-                autoComplete="off"
+                autoComplete="new-password"
                 placeholder={data?.has_secret_key ? '••••••••••••••••' : 'sk_test_...'}
                 value={secretKey}
                 onChange={(e) => setSecretKey(e.target.value)}
@@ -155,7 +143,6 @@ export function StripeAccountView() {
                 onClick={() =>
                   disconnect.mutate(undefined, {
                     onSuccess: () => {
-                      setAccountId('');
                       setPublishableKey('');
                       setSecretKey('');
                       void query.refetch();

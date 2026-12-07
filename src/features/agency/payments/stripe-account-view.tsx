@@ -108,6 +108,7 @@ export function StripeAccountView() {
             {(c) => (
               <Input
                 {...c}
+                autoComplete="off"
                 placeholder="acct_1234567890"
                 value={accountId}
                 onChange={(e) => setAccountId(e.target.value)}
@@ -118,6 +119,7 @@ export function StripeAccountView() {
             {(c) => (
               <Input
                 {...c}
+                autoComplete="off"
                 placeholder="pk_test_..."
                 value={publishableKey}
                 onChange={(e) => setPublishableKey(e.target.value)}

@@ -3,6 +3,7 @@
 import * as React from 'react';
 import { AlertTriangle, Banknote, Calendar, Download, RefreshCw, Search, Undo2 } from 'lucide-react';
 import Link from 'next/link';
+import { useSearchParams } from 'next/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import {
   BarChart,
@@ -56,7 +57,13 @@ export function PaymentsPage() {
   const user = useSessionStore((s) => s.user);
   const agencyName = user?.agency?.name ?? '';
 
-  const [tab, setTab] = React.useState<Tab>('payments');
+  const params = useSearchParams();
+  const initialTab = params.get('tab');
+  const [tab, setTab] = React.useState<Tab>(
+    initialTab === 'transactions' || initialTab === 'refunds' || initialTab === 'summary' || initialTab === 'stripe'
+      ? initialTab
+      : 'payments',
+  );
   const payments = useTableState({ sort: '-paid_at' });
   const refunds = useTableState();
 

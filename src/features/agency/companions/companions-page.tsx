@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { Mail, MailPlus, UserPlus, Users } from 'lucide-react';
+import { AlertTriangle, Mail, MailPlus, UserPlus, Users } from 'lucide-react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { useLocale, useTranslations } from 'next-intl';
@@ -11,13 +11,14 @@ import { RowMenu } from '@/components/dashboard/row-menu';
 import type { RowMenuItem } from '@/components/dashboard/row-menu';
 import { DataTable, downloadBlob, tableResult, toListQuery, useTableState } from '@/components/data-table';
 import type { Column } from '@/components/data-table';
-import { Button } from '@/components/ui/button';
+import { Button, buttonClasses } from '@/components/ui/button';
 import { focusRing } from '@/components/ui/focus';
 import { Skeleton } from '@/components/ui/skeleton';
 import { EmptyState, ErrorState } from '@/components/ui/state-views';
 import { StatusChip } from '@/components/ui/status-chip';
 import type { ChipEnum } from '@/components/ui/status-chip';
-import { agencyCompanionPath } from '@/config/routes';
+import { agencyCompanionPath, routes } from '@/config/routes';
+import { env } from '@/config/env';
 import { isApiError } from '@/lib/api/errors';
 import { agencyRepository } from '@/lib/api/repositories/agency.repository';
 import type { AgencyCompanion, Invitation } from '@/lib/api/types';
@@ -25,7 +26,7 @@ import { clientNow } from '@/lib/clock';
 import { formatDayET, formatList } from '@/lib/format';
 import type { AppLocale } from '@/lib/format';
 import { cn } from '@/lib/utils';
-import { useAgencyCompanions, useAgencyMutation, useAgencyServices, useInvitations } from '../hooks';
+import { useAgencyCompanions, useAgencyMutation, useAgencyServices, useInvitations, useStripeAccount } from '../hooks';
 import { ReactivateDialog, SuspendDialog } from './companion-dialogs';
 import { InviteDialog } from './invite-dialog';
 import { useLanguageName } from './language-name';
@@ -46,13 +47,15 @@ export function CompanionsPage() {
   const active = useAgencyCompanions({ page: 1, perPage: 1, filter: { status: 'active' } });
   const suspended = useAgencyCompanions({ page: 1, perPage: 1, filter: { status: 'suspended' } });
   const pending = useInvitations({ page: 1, perPage: 1, filter: { status: 'pending' } });
+  const stripe = useStripeAccount();
+  const stripeMissing = env.dataSource === 'api' && !stripe.isPending && stripe.data !== undefined && stripe.data.status !== 'enabled' && !stripe.data.charges_enabled;
   const total = all.data?.meta.total;
   const pendingTotal = pending.data?.meta.total;
   const noCompanions = total === 0 && pendingTotal === 0;
 
   const subtitle = tab === 'invitations' ? t('invitationsSubtitle') : total === undefined || pendingTotal === undefined ? undefined : t('subtitle', { count: total, pending: pendingTotal });
   const inviteButton = (
-    <Button onClick={() => setInviting(true)}>
+    <Button onClick={() => setInviting(true)} disabled={stripeMissing}>
       <UserPlus aria-hidden className="h-4 w-4" />
       {t('invite')}
     </Button>
@@ -61,6 +64,20 @@ export function CompanionsPage() {
   return (
     <section className="flex flex-col gap-xl" aria-labelledby="companions-title">
       <PageHeader titleId="companions-title" title={tab === 'invitations' ? t('invitationsTitle') : t('title')} subtitle={subtitle} actions={inviteButton} />
+      {stripeMissing && (
+        <div role="status" className="flex flex-wrap items-center justify-between gap-md rounded-xl border border-dashed border-amber-300 bg-amber-50/70 px-base py-md text-amber-900">
+          <div className="flex items-start gap-sm">
+            <AlertTriangle aria-hidden className="mt-2xs h-4 w-4 shrink-0 text-amber-600" />
+            <div className="flex flex-col gap-2xs">
+              <p className="text-body-m-14 font-medium text-amber-900">{t('stripeRequiredTitle')}</p>
+              <p className="text-body-s-13 text-amber-800/90">{t('stripeRequiredBody')}</p>
+            </div>
+          </div>
+          <Link href={`${routes.agencyPayments}?tab=stripe`} className={buttonClasses({ variant: 'secondary' })}>
+            {t('stripeRequiredAction')}
+          </Link>
+        </div>
+      )}
       {total === undefined || pendingTotal === undefined ? (
         all.isError || pending.isError ? (
           <ErrorState error={all.error ?? pending.error} onRetry={() => void Promise.all([all.refetch(), pending.refetch()])} />
@@ -91,7 +108,7 @@ export function CompanionsPage() {
           </div>
         </>
       )}
-      <InviteDialog open={inviting} onOpenChange={setInviting} onSent={() => setTab('invitations')} />
+      <InviteDialog open={inviting && !stripeMissing} onOpenChange={setInviting} onSent={() => setTab('invitations')} />
     </section>
   );
 }

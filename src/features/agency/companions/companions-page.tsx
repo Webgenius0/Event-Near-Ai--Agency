@@ -27,7 +27,7 @@ import { formatDayET, formatList } from '@/lib/format';
 import type { AppLocale } from '@/lib/format';
 import { cn } from '@/lib/utils';
 import { useAgencyCompanions, useAgencyMutation, useAgencyServices, useInvitations, useStripeAccount } from '../hooks';
-import { ReactivateDialog, SuspendDialog } from './companion-dialogs';
+import { DeleteCompanionDialog, ReactivateDialog, SuspendDialog } from './companion-dialogs';
 import { InviteDialog } from './invite-dialog';
 import { useLanguageName } from './language-name';
 
@@ -133,6 +133,7 @@ function CompanionsTable({ status, onInvite }: { status: 'active' | 'suspended' 
   const services = useAgencyServices({ page: 1, perPage: 100 });
   const [suspending, setSuspending] = React.useState<AgencyCompanion | null>(null);
   const [reactivating, setReactivating] = React.useState<AgencyCompanion | null>(null);
+  const [deleting, setDeleting] = React.useState<AgencyCompanion | null>(null);
 
   const columns = React.useMemo<Column<AgencyCompanion>[]>(
     () => [
@@ -179,6 +180,7 @@ function CompanionsTable({ status, onInvite }: { status: 'active' | 'suspended' 
           const items: RowMenuItem[] = [{ label: t('viewProfile'), href: agencyCompanionPath(r.companion.id) }];
           if (r.status === 'active') items.push({ label: t('suspend'), onSelect: () => setSuspending(r), danger: true });
           if (r.status === 'suspended' || r.status === 'inactive') items.push({ label: t('reactivate'), onSelect: () => setReactivating(r) });
+          items.push({ label: t('delete'), onSelect: () => setDeleting(r), danger: true });
           return (
             <span className="flex items-center justify-end gap-xs">
               <Link href={agencyCompanionPath(r.companion.id)} aria-label={t('viewFor', { name: r.companion.full_name })} className={cn('rounded-sm px-xs font-medium text-brand hover:underline', focusRing)}>
@@ -214,6 +216,7 @@ function CompanionsTable({ status, onInvite }: { status: 'active' | 'suspended' 
       />
       {suspending && <SuspendDialog rel={suspending} open onOpenChange={(open) => !open && setSuspending(null)} />}
       {reactivating && <ReactivateDialog rel={reactivating} open onOpenChange={(open) => !open && setReactivating(null)} />}
+      {deleting && <DeleteCompanionDialog rel={deleting} open onOpenChange={(open) => !open && setDeleting(null)} />}
     </>
   );
 }

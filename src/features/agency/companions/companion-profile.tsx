@@ -23,7 +23,7 @@ import { useSessionStore } from '@/stores/session.store';
 import { useAgencyCompanion, useAgencyMutation, useAgencyServices } from '../hooks';
 import { BookingHistory } from '../shared/booking-history';
 import { AvailabilityPanel } from './availability-panel';
-import { ReactivateDialog, SuspendDialog } from './companion-dialogs';
+import { DeleteCompanionDialog, ReactivateDialog, SuspendDialog } from './companion-dialogs';
 import { DocumentsPanel } from './documents-panel';
 import { useLanguageName } from './language-name';
 
@@ -143,6 +143,8 @@ function HeaderCard({ rel }: { rel: AgencyCompanion }) {
   const locale = useLocale() as AppLocale;
   const [suspending, setSuspending] = React.useState(false);
   const [reactivating, setReactivating] = React.useState(false);
+  const [deleting, setDeleting] = React.useState(false);
+  const router = useRouter();
   const c = rel.companion;
   const contact = [c.email, c.phone ? formatPhoneUS(c.phone) : null, rel.activated_at ? t('joined', { date: formatDateET(rel.activated_at, locale) }) : null].filter(Boolean).join(' · ');
   const docsLabel = rel.documents.under_review > 0 ? t('docsUnderReview', { count: rel.documents.under_review }) : rel.documents.missing + rel.documents.rejected + rel.documents.expired > 0 ? t('docsOutstanding', { count: rel.documents.missing + rel.documents.rejected + rel.documents.expired }) : t('docsApproved');
@@ -167,6 +169,9 @@ function HeaderCard({ rel }: { rel: AgencyCompanion }) {
           )}
           {(rel.status === 'suspended' || rel.status === 'inactive') && <Button onClick={() => setReactivating(true)}>{t('reactivate')}</Button>}
           {rel.status === 'invited' && <p className="max-w-xs text-body-s-13 text-secondary">{t('invitedNote')}</p>}
+          <Button variant="secondary" className="border-status-danger-fg text-status-danger-fg" onClick={() => setDeleting(true)}>
+            {t('delete')}
+          </Button>
         </div>
       </div>
       <dl className="flex flex-wrap gap-2xl border-t pt-lg">
@@ -177,6 +182,7 @@ function HeaderCard({ rel }: { rel: AgencyCompanion }) {
       </dl>
       <SuspendDialog rel={rel} open={suspending} onOpenChange={setSuspending} />
       <ReactivateDialog rel={rel} open={reactivating} onOpenChange={setReactivating} />
+      <DeleteCompanionDialog rel={rel} open={deleting} onOpenChange={setDeleting} onDeleted={() => router.push(routes.agencyCompanions)} />
     </div>
   );
 }

@@ -451,7 +451,8 @@
       "viewFor": "View {name}",
       "viewProfile": "View profile",
       "views": "Companion views",
-      "visits": "{count, plural, one {# visit} other {# visits}}"
+      "visits": "{count, plural, one {# visit} other {# visits}}",
+      "delete": "Delete"
     },
     "invitations": {
       "tableCaption": "Invitations sent by your agency",
@@ -577,7 +578,12 @@
       "suspendUpcoming": "{count, plural, one {# upcoming booking is} other {# upcoming bookings are}} assigned to {name}",
       "suspendUpcomingHint": "They stay assigned until you reassign them from Bookings.",
       "visits": "{count, plural, one {# visit} other {# visits}}",
-      "yearsAsCompanion": "{count, plural, one {# year as a companion} other {# years as a companion}}"
+      "yearsAsCompanion": "{count, plural, one {# year as a companion} other {# years as a companion}}",
+      "delete": "Delete",
+      "deleteTitle": "Delete {name}'s account?",
+      "deleteBody": "This permanently deletes {name}'s EverNear account, documents and availability. It can't be undone. Companions with bookings or another agency can't be deleted — suspend them instead.",
+      "deleteConfirm": "Delete account",
+      "deleted": "{name}'s account was deleted."
     },
     "documents": {
       "loading": "Loading documents",

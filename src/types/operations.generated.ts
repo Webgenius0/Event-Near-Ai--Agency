@@ -23,7 +23,7 @@ export interface ApiOperation {
   readonly proposed: boolean;
 }
 
-/** All 176 operations in contract order. */
+/** All 177 operations in contract order. */
 export const API_OPERATIONS: readonly ApiOperation[] = [
   { id: 'authRegisterFamily', method: 'POST', path: '/auth/register', roles: ['public'], isolation: 'PUBLIC', idempotent: false, proposed: false },
   { id: 'authLogin', method: 'POST', path: '/auth/login', roles: ['public'], isolation: 'PUBLIC', idempotent: false, proposed: false },
@@ -112,6 +112,7 @@ export const API_OPERATIONS: readonly ApiOperation[] = [
   { id: 'agencyUpdateSettings', method: 'PATCH', path: '/agency/settings', roles: ['agency_admin'], isolation: 'ISO-A', idempotent: false, proposed: false },
   { id: 'agencyListCompanions', method: 'GET', path: '/agency/companions', roles: ['agency_admin'], isolation: 'ISO-A', idempotent: false, proposed: false },
   { id: 'agencyGetCompanion', method: 'GET', path: '/agency/companions/{companion_id}', roles: ['agency_admin'], isolation: 'ISO-A', idempotent: false, proposed: false },
+  { id: 'agencyDeleteCompanion', method: 'DELETE', path: '/agency/companions/{companion_id}', roles: ['agency_admin'], isolation: 'ISO-A', idempotent: false, proposed: false },
   { id: 'agencyActivateCompanion', method: 'POST', path: '/agency/companions/{companion_id}/activate', roles: ['agency_admin'], isolation: 'ISO-A', idempotent: false, proposed: false },
   { id: 'agencySuspendCompanion', method: 'POST', path: '/agency/companions/{companion_id}/suspend', roles: ['agency_admin'], isolation: 'ISO-A', idempotent: false, proposed: false },
   { id: 'agencySetCompanionServices', method: 'PUT', path: '/agency/companions/{companion_id}/services', roles: ['agency_admin'], isolation: 'ISO-A', idempotent: false, proposed: false },

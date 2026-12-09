@@ -5,7 +5,7 @@
  */
 import type { Schema } from '@/lib/api/types';
 import { getDb, nextId, now, nowIso } from '../db';
-import { fail, forRole, handle, notFound, ok, paginate, parseList, validation } from '../engine';
+import { fail, forRole, handle, noContent, notFound, ok, paginate, parseList, validation } from '../engine';
 import type { MockContext } from '../engine';
 import { zhOrEn } from '../messages';
 
@@ -173,6 +173,20 @@ async function suspendCompanion(ctx: MockContext): Promise<Response> {
   syncPlatformCompanion(agencyIdOf(ctx), rel);
   audit(ctx, 'agency_companion.suspended', 'companion', rel.companion.id, reason ? { reason } : {});
   return ok(rel);
+}
+
+/** DELETE …/{companion_id} — no history and no other agency, else 409 (same rule as the API). */
+function deleteCompanion(ctx: MockContext): Response {
+  const rel = relationship(ctx);
+  if (!rel) return notFound(ctx.request);
+  const agencyId = agencyIdOf(ctx);
+  const elsewhere = Object.entries(getDb().agencyCompanions).some(([id, rels]) => id !== agencyId && rels.some((r) => r.companion.id === rel.companion.id && r.status !== 'inactive'));
+  if (elsewhere) return fail(ctx.request, 409, 'CONFLICT', { message: zhOrEn(ctx.lang, '该陪伴员同时为其他机构服务，无法删除其账户。请改为暂停。', 'This companion also works with another agency, so their account can’t be deleted. Suspend them instead.') });
+  if (rel.completed_booking_count > 0 || rel.upcoming_booking_count > 0) return fail(ctx.request, 409, 'CONFLICT', { message: zhOrEn(ctx.lang, '该陪伴员已有预约或其他记录，无法删除其账户。请改为暂停。', 'This companion has bookings or other history, so their account can’t be deleted. Suspend them instead.') });
+  const list = relationshipsOf(agencyId);
+  list.splice(list.indexOf(rel), 1);
+  audit(ctx, 'agency_companion.deleted', 'companion', rel.companion.id, {});
+  return noContent();
 }
 
 function availability(ctx: MockContext): Response {
@@ -495,6 +509,7 @@ export const agencyHandlers = [
   handle('agencyGetCompanion', getCompanion),
   handle('agencyActivateCompanion', activateCompanion),
   handle('agencySuspendCompanion', suspendCompanion),
+  handle('agencyDeleteCompanion', deleteCompanion),
   handle('agencyGetCompanionAvailability', availability),
   handle('agencyListCompanionDocuments', companionDocuments),
   handle('agencyRequestCompanionDocument', requestDocument),

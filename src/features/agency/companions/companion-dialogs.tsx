@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { CircleCheck, TriangleAlert } from 'lucide-react';
+import { CircleCheck, Trash2, TriangleAlert } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { ConfirmDialog } from '@/components/dashboard/confirm-dialog';
 import { Button } from '@/components/ui/button';
@@ -101,6 +101,44 @@ export function ReactivateDialog({ rel, open, onOpenChange }: { rel: AgencyCompa
         activate.mutate(undefined, {
           onSuccess: () => onOpenChange(false),
           onError: (e) => setError(isApiError(e) && e.code === 'CONFLICT' ? t('changedMeanwhile') : errors('SERVER_ERROR')),
+        })
+      }
+    />
+  );
+}
+
+/**
+ * Delete companion — permanently removes the companion's EverNear account (owner decision, 2026-12-09). The API
+ * refuses (409) while they work for another agency or have any booking history; its message says to suspend instead.
+ */
+export function DeleteCompanionDialog({ rel, open, onOpenChange, onDeleted }: { rel: AgencyCompanion; open: boolean; onOpenChange: (open: boolean) => void; onDeleted?: () => void }) {
+  const t = useTranslations('agency.profile');
+  const errors = useTranslations('errors');
+  const [error, setError] = React.useState<string | null>(null);
+  const remove = useAgencyMutation(() => agencyRepository.deleteCompanion(rel.companion.id), () => t('deleted', { name: rel.companion.full_name }));
+  return (
+    <ConfirmDialog
+      open={open}
+      onOpenChange={(next) => {
+        if (!next) setError(null);
+        onOpenChange(next);
+      }}
+      icon={Trash2}
+      tone="danger"
+      destructive
+      title={t('deleteTitle', { name: rel.companion.full_name })}
+      body={t('deleteBody', { name: firstName(rel) })}
+      confirmLabel={t('deleteConfirm')}
+      cancelLabel={t('cancel')}
+      busy={remove.isPending}
+      error={error}
+      onConfirm={() =>
+        remove.mutate(undefined, {
+          onSuccess: () => {
+            onOpenChange(false);
+            onDeleted?.();
+          },
+          onError: (e) => setError(isApiError(e) && e.code === 'CONFLICT' ? e.message : errors('SERVER_ERROR')),
         })
       }
     />

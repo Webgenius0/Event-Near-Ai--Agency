@@ -52,6 +52,7 @@ export const agencyRepository = {
 
   companions: (query: ListQuery, signal?: AbortSignal) => apiClient.page<AgencyCompanion>('/agency/companions', query, signal),
   companion: (companionId: string) => apiClient.get<AgencyCompanion>(`/agency/companions/${id(companionId)}`),
+  deleteCompanion: (companionId: string) => apiClient.delete<void>(`/agency/companions/${id(companionId)}`),
   activateCompanion: (companionId: string) => apiClient.post<AgencyCompanion>(`/agency/companions/${id(companionId)}/activate`),
   suspendCompanion: (companionId: string, reason: string | null) =>
     apiClient.post<AgencyCompanion>(`/agency/companions/${id(companionId)}/suspend`, { reason }),

@@ -451,7 +451,8 @@
       "viewFor": "查看 {name}",
       "viewProfile": "查看资料",
       "views": "陪伴员视图",
-      "visits": "{count, plural, other {# 次探访}}"
+      "visits": "{count, plural, other {# 次探访}}",
+      "delete": "删除"
     },
     "invitations": {
       "tableCaption": "本机构发送的邀请",
@@ -577,7 +578,12 @@
       "suspendUpcoming": "{count, plural, other {有 # 个即将进行的预约}}已安排给 {name}",
       "suspendUpcomingHint": "在您从“预约”中重新安排之前，它们仍保持安排。",
       "visits": "{count, plural, other {# 次探访}}",
-      "yearsAsCompanion": "{count, plural, other {担任陪伴员 # 年}}"
+      "yearsAsCompanion": "{count, plural, other {担任陪伴员 # 年}}",
+      "delete": "删除",
+      "deleteTitle": "删除 {name} 的账户？",
+      "deleteBody": "此操作将永久删除 {name} 的 EverNear 账户、文件和可预约时间，且无法撤销。已有预约或同时为其他机构服务的陪伴员无法删除，请改为暂停。",
+      "deleteConfirm": "删除账户",
+      "deleted": "{name} 的账户已删除。"
     },
     "documents": {
       "loading": "正在加载文件",

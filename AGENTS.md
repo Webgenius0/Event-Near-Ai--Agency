@@ -2,6 +2,14 @@
 
 > Owned by `friday` (implementation) and `jarvis` (design standards). Read `README.md` here for the layout.
 
+## 0. Live environment (read first — 2026-12-09)
+
+- **All testing happens on live; nothing is tested locally.** Live site: https://evernear-agency.vercel.app (Vercel project `evernear-agency`, deploy with `vercel --prod`).
+- Vercel Production env vars are required, otherwise the build silently falls back to mock data: `NEXT_PUBLIC_DATA_SOURCE=api`, `NEXT_PUBLIC_API_BASE_URL=/api/v1`, `API_PROXY_TARGET=<live backend URL>`, `NEXT_PUBLIC_APP_ENV=production`.
+- Live backend, database state, deploy steps and owner decisions: **[Backend docs/DATABASE.md](https://github.com/Webgenius0/Ever-Near-Ai-Backend/blob/main/docs/DATABASE.md)** (also `planning/database.md` in the monorepo).
+- Never commit `.env*` files or credentials.
+
+
 ## 1. Stack & Architecture
 - Next.js 15 App Router, TypeScript strict, Tailwind 3 themed only from `src/theme/tokens.generated.ts` (no default palette).
 - Server state: TanStack Query via `src/lib/api/hooks.ts` + repositories. Client state: Zustand (`src/stores/session.store.ts`, `ui.store.ts`) for session/UI only. **No Redux.**

@@ -4,6 +4,7 @@ out/
 coverage/
 *.tsbuildinfo
 .env*.local
+.env
 !.env.example
 
 # Playwright (npm run test:e2e)
@@ -11,4 +12,3 @@ coverage/
 /playwright-report/
 .next-*/
 .vercel
-config.bat

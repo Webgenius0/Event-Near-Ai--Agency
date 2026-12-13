@@ -43,7 +43,7 @@ describe('G-01 / S-01 login · S-04 2-step verification', () => {
 
   it('demo logins list agency admins only (Super Admin is a separate app, ADR-015)', () => {
     renderWithProviders(<LoginForm />);
-    expect(screen.queryByRole('button', { name: 'Super Admin · EverNear' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Super Admin · Compeni AI' })).not.toBeInTheDocument();
   });
 
   it('super admin completes 2-step verification and is turned away from the agency host (G-05)', async () => {
@@ -57,7 +57,7 @@ describe('G-01 / S-01 login · S-04 2-step verification', () => {
   it('family accounts are sent to the app, not into a portal', async () => {
     renderWithProviders(<LoginForm />);
     await fill(FAMILY, DEMO_PASSWORD);
-    expect(await screen.findByText(/Families and companions use the EverNear app/)).toBeInTheDocument();
+    expect(await screen.findByText(/Families and companions use the Compeni AI app/)).toBeInTheDocument();
     expect(routerMock.replace).not.toHaveBeenCalled();
   });
 });

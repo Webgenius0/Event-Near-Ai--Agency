@@ -8,12 +8,12 @@ import './globals.css';
 const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit', display: 'swap' });
 // CJK font: no preload (large); next/font serves unicode-range subsets on demand.
 const notoSansSc = Noto_Sans_SC({ weight: ['400', '500', '600', '700'], variable: '--font-noto-sc', display: 'swap', preload: false });
-// Wordmark serif ("EverNear" in the dashboard sidebar, G-06): token font.family.serif = Fraunces (SIL OFL).
+// Wordmark serif ("Compeni AI" in the dashboard sidebar, G-06): token font.family.serif = Fraunces (SIL OFL).
 const fraunces = Fraunces({ subsets: ['latin'], weight: '400', variable: '--font-fraunces', display: 'swap' });
 
 export const metadata: Metadata = {
-  title: { default: 'EverNear', template: '%s · EverNear' },
-  description: 'EverNear Agency Dashboard',
+  title: { default: 'Compeni AI', template: '%s · Compeni AI' },
+  description: 'Compeni AI Agency Dashboard',
   robots: { index: false, follow: false },
 };
 

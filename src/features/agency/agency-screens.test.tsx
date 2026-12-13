@@ -39,7 +39,7 @@ describe('G-06 / G-07 overview + Stripe banner', () => {
   it('Harlem (new agency): G-07 welcome with the set-up steps, no payout banner (ADR-018)', async () => {
     await signIn(HARLEM_ADMIN);
     renderWithProviders(<OverviewPage />);
-    expect(await screen.findByRole('heading', { level: 1, name: /^Welcome to EverNear, / })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { level: 1, name: /^Welcome to Compeni AI, / })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Get started' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Invite your first companions/ })).toHaveAttribute('href', '/agency/companions?invite=1');
     expect(screen.getByRole('link', { name: /Add services and prices/ })).toHaveAttribute('href', '/agency/services/new');

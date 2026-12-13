@@ -27,7 +27,7 @@ describe('G-62–G-67 payments', () => {
 
     await user.click(screen.getByRole('tab', { name: 'Summary' }));
     expect(await screen.findByText('Net after refunds')).toBeInTheDocument();
-    expect(screen.queryByText('Held by EverNear')).not.toBeInTheDocument();
+    expect(screen.queryByText('Held by Compeni AI')).not.toBeInTheDocument();
     expect(await screen.findByText('25 payments', { exact: false })).toBeInTheDocument();
 
     await user.click(screen.getByRole('tab', { name: 'Refunds' }));
@@ -77,7 +77,7 @@ describe('ADR-018 agency-collected payments', () => {
     renderWithProviders(<PaymentsPage />);
     expect((await screen.findAllByText('Paid directly to your agency')).length).toBeGreaterThan(0);
     expect(screen.queryByRole('link', { name: /Payouts setup/ })).not.toBeInTheDocument();
-    expect(screen.queryByText(/held by EverNear|Released to/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/held by Compeni AI|Released to/i)).not.toBeInTheDocument();
   });
 });
 
@@ -111,7 +111,7 @@ describe('G-75 – G-82 agency settings', () => {
     const user = userEvent.setup();
     renderWithProviders(<SettingsPage />);
     expect(await screen.findByRole('heading', { level: 1, name: 'Hudson Care Companions' })).toBeInTheDocument();
-    expect(screen.getByText(/^Approved by EverNear on /)).toBeInTheDocument();
+    expect(screen.getByText(/^Approved by Compeni AI on /)).toBeInTheDocument();
     for (const label of ['Rating', 'Companions', 'Services', 'Neighborhoods']) expect(screen.getByText(label)).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'About' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Contact' })).toBeInTheDocument();

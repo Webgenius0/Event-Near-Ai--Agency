@@ -13,11 +13,11 @@ function storeLinks() {
 describe('BUG-005 app-link fallback (NFR-21)', () => {
   it('valid invitation: agency name, masked email, app link and both store links (no referrer)', async () => {
     renderWithProviders(<InvitationLinkFallback token="demo-invite-hudson-jordan-valid" stores={STORES} />);
-    expect(screen.getByRole('heading', { name: 'Open in the EverNear app' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Open in the Compeni AI app' })).toBeInTheDocument();
     expect(screen.getByRole('status')).toHaveAttribute('aria-busy', 'true');
-    expect(await screen.findByText('Hudson Care Companions invited you to join EverNear as a companion')).toBeInTheDocument();
+    expect(await screen.findByText('Hudson Care Companions invited you to join Compeni AI as a companion')).toBeInTheDocument();
     expect(screen.getByText(/The invitation is for j\*\*\*@example\.com/)).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Open the EverNear app' })).toHaveAttribute('href', 'evernear://app/auth/invite/demo-invite-hudson-jordan-valid');
+    expect(screen.getByRole('link', { name: 'Open the Compeni AI app' })).toHaveAttribute('href', 'evernear://app/auth/invite/demo-invite-hudson-jordan-valid');
     const stores = storeLinks();
     expect(stores.map((a) => a.getAttribute('href'))).toEqual([STORES.appStore, STORES.googlePlay]);
     for (const a of stores) expect(a).toHaveAttribute('rel', 'noopener noreferrer');
@@ -39,7 +39,7 @@ describe('BUG-005 app-link fallback (NFR-21)', () => {
       const { unmount } = renderWithProviders(<InvitationLinkFallback token={token} stores={STORES} />);
       expect(await screen.findByText("This invitation link isn't valid")).toBeInTheDocument();
       expect(screen.queryByText(/Hudson Care Companions/)).not.toBeInTheDocument();
-      expect(screen.getByRole('heading', { name: 'Open in the EverNear app' })).toBeInTheDocument();
+      expect(screen.getByRole('heading', { name: 'Open in the Compeni AI app' })).toBeInTheDocument();
       unmount();
     }
   });
@@ -53,7 +53,7 @@ describe('BUG-005 app-link fallback (NFR-21)', () => {
   it('app reset link: same token + email in the app scheme', () => {
     renderWithProviders(<AppResetLinkFallback token="demo-reset-token" email="grace.chen@example.com" stores={STORES} />);
     expect(screen.getByText('This link sets a new password for grace.chen@example.com')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Open the EverNear app' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'Open the Compeni AI app' })).toHaveAttribute(
       'href',
       'evernear://app/auth/reset-password?token=demo-reset-token&email=grace.chen%40example.com',
     );
@@ -63,13 +63,13 @@ describe('BUG-005 app-link fallback (NFR-21)', () => {
   it('app reset link without token or email is incomplete', () => {
     renderWithProviders(<AppResetLinkFallback token={null} email="grace.chen@example.com" stores={STORES} />);
     expect(screen.getByText('This reset link is incomplete')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Open the EverNear app' })).toHaveAttribute('href', 'evernear://app/auth/reset-password');
+    expect(screen.getByRole('link', { name: 'Open the Compeni AI app' })).toHaveAttribute('href', 'evernear://app/auth/reset-password');
   });
 
   it('简中', async () => {
     renderWithProviders(<InvitationLinkFallback token="demo-invite-hudson-jordan-valid" stores={STORES} />, { locale: 'zh-Hans' });
-    expect(screen.getByRole('heading', { name: '在 EverNear 应用中打开' })).toBeInTheDocument();
-    expect(await screen.findByText('Hudson Care Companions 邀请您成为 EverNear 陪伴员')).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: '在 Compeni AI 应用中打开' })).toBeInTheDocument();
+    expect(await screen.findByText('Hudson Care Companions 邀请您成为 Compeni AI 陪伴员')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: '在 App Store 下载' })).toBeInTheDocument();
   });
 });

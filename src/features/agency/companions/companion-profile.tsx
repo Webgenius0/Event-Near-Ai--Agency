@@ -147,7 +147,9 @@ function HeaderCard({ rel }: { rel: AgencyCompanion }) {
   const router = useRouter();
   const c = rel.companion;
   const contact = [c.email, c.phone ? formatPhoneUS(c.phone) : null, rel.activated_at ? t('joined', { date: formatDateET(rel.activated_at, locale) }) : null].filter(Boolean).join(' · ');
-  const docsLabel = rel.documents.under_review > 0 ? t('docsUnderReview', { count: rel.documents.under_review }) : rel.documents.missing + rel.documents.rejected + rel.documents.expired > 0 ? t('docsOutstanding', { count: rel.documents.missing + rel.documents.rejected + rel.documents.expired }) : t('docsApproved');
+  const docsTotal = rel.documents.missing + rel.documents.under_review + rel.documents.approved + rel.documents.rejected + rel.documents.expired;
+  // Nothing requested yet is not "all approved" (the app says the same on C-11).
+  const docsLabel = docsTotal === 0 ? t('docsNoneRequested') : rel.documents.under_review > 0 ? t('docsUnderReview', { count: rel.documents.under_review }) : rel.documents.missing + rel.documents.rejected + rel.documents.expired > 0 ? t('docsOutstanding', { count: rel.documents.missing + rel.documents.rejected + rel.documents.expired }) : t('docsApproved');
 
   return (
     <div className="flex flex-col gap-lg rounded-2xl bg-card p-lg shadow-elevation-1-card">

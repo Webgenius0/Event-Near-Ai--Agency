@@ -551,6 +551,7 @@
       "background": "Background",
       "counter": "{count} / {max}",
       "docsApproved": "All approved",
+      "docsNoneRequested": "None requested",
       "docsOutstanding": "{count} outstanding",
       "docsUnderReview": "{count} under review",
       "documentsSubtitle": "Documents required by {agency}",

@@ -551,6 +551,7 @@
       "background": "背景",
       "counter": "{count} / {max}",
       "docsApproved": "全部通过",
+      "docsNoneRequested": "尚未要求",
       "docsOutstanding": "{count} 份待处理",
       "docsUnderReview": "{count} 份待审核",
       "documentsSubtitle": "{agency} 要求的文件",

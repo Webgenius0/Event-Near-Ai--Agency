@@ -25,7 +25,7 @@ import type { ImageRejection, PreparedImage } from '@/lib/images';
 import { MESSAGE_MAX_LENGTH, isConversationClosed } from '@/lib/messaging';
 import { cn } from '@/lib/utils';
 import { companionOf, familyOf } from './conversation-list';
-import { useAttachmentUrl, useConversation, useMarkRead, useMessages, useSendMessage } from './hooks';
+import { useAttachmentUrl, useConversation, useMarkRead, useMessages, useSendMessage, useSendTyping, useTyping } from './hooks';
 
 const ACCEPT = 'image/jpeg,image/png,image/heic,image/heif,image/webp';
 const DEFAULT_LIMITS = { max_mb: 10, max_px: 4096, max_count: 10, allowed_mime: ['image/jpeg', 'image/png', 'image/heic', 'image/webp'] };
@@ -104,10 +104,22 @@ function Thread({ conversation }: { conversation: Conversation }) {
     return out;
   }, [ordered, companion]);
 
+  // Others typing: when someone stops (usually because they sent), fetch their message at once.
+  const typing = useTyping(conversation.id);
+  const typers = React.useMemo(() => typing.data?.typing ?? [], [typing.data]);
+  const typerKey = typers.map((p) => p.user_id).join(',');
+  const previousTypers = React.useRef<string[]>([]);
+  const { refetch: refetchMessages } = messages;
+  React.useEffect(() => {
+    const now = typerKey ? typerKey.split(',') : [];
+    if (previousTypers.current.some((id) => !now.includes(id))) void refetchMessages();
+    previousTypers.current = now;
+  }, [typerKey, refetchMessages]);
+
   const bottom = React.useRef<HTMLDivElement>(null);
   React.useEffect(() => {
     bottom.current?.scrollIntoView?.({ block: 'end' });
-  }, [newestId]);
+  }, [newestId, typerKey]);
 
   const headerName = family?.display_name ?? conversation.booking_reference;
 
@@ -189,6 +201,9 @@ function Thread({ conversation }: { conversation: Conversation }) {
             </ol>
           </>
         )}
+        {typers.map((p) => (
+          <TypingBubble key={p.user_id} name={p.display_name} role={p.role} />
+        ))}
         <div ref={bottom} />
       </div>
 
@@ -241,6 +256,24 @@ function MessageBubble({ message }: { message: Message }) {
   );
 }
 
+/** "…" from someone who is typing: name · role above three bouncing dots (still with reduced motion). */
+function TypingBubble({ name, role }: { name: string; role: string }) {
+  const t = useTranslations('agency.messages');
+  return (
+    <div className="flex flex-col items-start gap-2xs self-start">
+      <span className="sr-only">{t('typing', { name })}</span>
+      <span aria-hidden className="text-caption-12 text-secondary">
+        {name} · {t(`role.${role as 'family' | 'agency_admin' | 'companion'}`)}
+      </span>
+      <span aria-hidden className="flex items-center gap-[5px] rounded-2xl bg-subtle px-base py-md">
+        {[0, 150, 300].map((delay) => (
+          <span key={delay} className="h-[7px] w-[7px] rounded-full bg-current text-tertiary motion-safe:animate-bounce" style={{ animationDelay: `${delay}ms` }} />
+        ))}
+      </span>
+    </div>
+  );
+}
+
 function ChatImage({ attachment, alt }: { attachment: ImageAttachment; alt: string }) {
   const t = useTranslations('agency.messages');
   const expired = Date.parse(attachment.url_expires_at) <= clientNow();
@@ -283,6 +316,7 @@ function Composer({ conversationId }: { conversationId: string }) {
   const config = useAppConfig();
   const limits = config.data?.chat_image ?? DEFAULT_LIMITS;
   const send = useSendMessage(conversationId);
+  const pingTyping = useSendTyping(conversationId);
   const [body, setBody] = React.useState('');
   const [images, setImages] = React.useState<Draft[]>([]);
   const [error, setError] = React.useState<string | null>(null);
@@ -420,7 +454,10 @@ function Composer({ conversationId }: { conversationId: string }) {
           aria-label={t('composerLabel')}
           value={body}
           maxLength={MESSAGE_MAX_LENGTH}
-          onChange={(e) => setBody(e.target.value)}
+          onChange={(e) => {
+            setBody(e.target.value);
+            if (e.target.value.trim()) pingTyping();
+          }}
           aria-invalid={error ? true : undefined}
           placeholder={t('composerPlaceholderShort')}
           className={cn(

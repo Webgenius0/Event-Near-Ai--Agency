@@ -21,6 +21,7 @@ export type Conversation = Schema<'Conversation'>;
 export type ConversationParticipant = Schema<'ConversationParticipant'>;
 export type Message = Schema<'Message'>;
 export type ImageAttachment = Schema<'ImageAttachment'>;
+export type TypingState = Schema<'TypingState'>;
 export type AgencySchedule = Schema<'AgencySchedule'>;
 export type Service = Schema<'Service'>;
 export type ServiceInput = Schema<'ServiceInput'>;

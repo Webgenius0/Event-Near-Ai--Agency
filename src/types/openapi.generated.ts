@@ -3197,6 +3197,13 @@ export interface components {
             role: components["schemas"]["UserRole"] | null;
             display_name: string;
         };
+        TypingState: {
+            typing: {
+                user_id: string;
+                role: components["schemas"]["UserRole"];
+                display_name: string;
+            }[];
+        };
         ImageAttachment: {
             id: string;
             mime: components["schemas"]["ImageMime"];

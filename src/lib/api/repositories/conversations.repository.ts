@@ -1,5 +1,5 @@
 import { apiClient } from '../client';
-import type { Conversation, ImageAttachment, ListQuery, Message } from '../types';
+import type { Conversation, ImageAttachment, ListQuery, Message, TypingState } from '../types';
 
 /**
  * Booking chats (`/conversations*`, ISO-P): shared by every chat role. The agency sees only its own
@@ -27,5 +27,9 @@ export const conversationsRepository = {
     return apiClient.post<Message>(`/conversations/${id(conversationId)}/messages`, form);
   },
   markRead: (conversationId: string) => apiClient.post<void>(`/conversations/${id(conversationId)}/read`),
+  /** "I am typing": a signal that expires on the server after a few seconds. */
+  sendTyping: (conversationId: string) => apiClient.post<void>(`/conversations/${id(conversationId)}/typing`),
+  /** The other participants typing right now (never the caller). */
+  typing: (conversationId: string, signal?: AbortSignal) => apiClient.get<TypingState>(`/conversations/${id(conversationId)}/typing`, { signal }),
   attachment: (attachmentId: string) => apiClient.get<ImageAttachment>(`/attachments/${id(attachmentId)}`),
 };

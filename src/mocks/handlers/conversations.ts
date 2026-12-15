@@ -178,6 +178,17 @@ function markRead(ctx: MockContext): Response {
   return noContent();
 }
 
+/** Mock participants never type: the list is always empty (the live server keeps short-lived signals). */
+function typing(ctx: MockContext): Response {
+  if (!visible(ctx)) return notFound(ctx.request);
+  return ok({ typing: [] });
+}
+
+function sendTyping(ctx: MockContext): Response {
+  if (!visible(ctx)) return notFound(ctx.request);
+  return noContent();
+}
+
 function attachment(ctx: MockContext): Response {
   for (const c of getDb().conversations) {
     if (!canSee(ctx, c)) continue;
@@ -215,5 +226,7 @@ export const conversationHandlers = [
   handle('conversationsListMessages', listMessages),
   handle('conversationsSendMessage', send),
   handle('conversationsMarkRead', markRead),
+  handle('conversationsGetTyping', typing),
+  handle('conversationsSendTyping', sendTyping),
   handle('attachmentsGetSignedUrl', attachment),
 ];

@@ -196,6 +196,8 @@ export const API_OPERATIONS: readonly ApiOperation[] = [
   { id: 'conversationsListMessages', method: 'GET', path: '/conversations/{conversation_id}/messages', roles: ['family', 'companion', 'agency_admin'], isolation: 'ISO-P', idempotent: false, proposed: false },
   { id: 'conversationsSendMessage', method: 'POST', path: '/conversations/{conversation_id}/messages', roles: ['family', 'companion', 'agency_admin'], isolation: 'ISO-P', idempotent: false, proposed: false },
   { id: 'conversationsMarkRead', method: 'POST', path: '/conversations/{conversation_id}/read', roles: ['family', 'companion', 'agency_admin'], isolation: 'ISO-P', idempotent: false, proposed: false },
+  { id: 'conversationsGetTyping', method: 'GET', path: '/conversations/{conversation_id}/typing', roles: ['family', 'companion', 'agency_admin'], isolation: 'ISO-P', idempotent: false, proposed: false },
+  { id: 'conversationsSendTyping', method: 'POST', path: '/conversations/{conversation_id}/typing', roles: ['family', 'companion', 'agency_admin'], isolation: 'ISO-P', idempotent: false, proposed: false },
   { id: 'attachmentsGetSignedUrl', method: 'GET', path: '/attachments/{attachment_id}', roles: ['family', 'companion', 'agency_admin', 'super_admin'], isolation: 'ISO-P', idempotent: false, proposed: false },
   { id: 'notificationsList', method: 'GET', path: '/notifications', roles: ['family', 'companion', 'agency_admin', 'super_admin'], isolation: 'ISO-S', idempotent: false, proposed: false },
   { id: 'notificationsMarkRead', method: 'POST', path: '/notifications/{notification_id}/read', roles: ['family', 'companion', 'agency_admin', 'super_admin'], isolation: 'ISO-S', idempotent: false, proposed: false },

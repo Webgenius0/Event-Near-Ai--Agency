@@ -1,5 +1,6 @@
 'use client';
 
+import * as React from 'react';
 import { keepPreviousData, useInfiniteQuery, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { queryKeys } from '@/lib/api/query-keys';
 import { conversationsRepository } from '@/lib/api/repositories/conversations.repository';
@@ -13,6 +14,8 @@ import { useSessionStore } from '@/stores/session.store';
  */
 export const THREAD_POLL_MS = 15_000;
 export const UNREAD_POLL_MS = 30_000;
+/** "Who is typing" check while a thread is open; also how often this side says "I am typing". */
+export const TYPING_POLL_MS = 3_000;
 const MESSAGES_PAGE_SIZE = 30;
 
 function useChatKey() {
@@ -52,6 +55,28 @@ export function useMessages(conversationId: string) {
     enabled,
     refetchInterval: THREAD_POLL_MS,
   });
+}
+
+/** The other participants typing right now (the server forgets a signal after a few seconds). */
+export function useTyping(conversationId: string) {
+  const { enabled, key } = useChatKey();
+  return useQuery({
+    queryKey: key('conversation', conversationId, 'typing'),
+    queryFn: ({ signal }) => conversationsRepository.typing(conversationId, signal),
+    enabled,
+    refetchInterval: TYPING_POLL_MS,
+  });
+}
+
+/** Returns a callback for each keystroke; it tells the others "I am typing" at most once per TYPING_POLL_MS. */
+export function useSendTyping(conversationId: string) {
+  const lastSent = React.useRef(0);
+  return React.useCallback(() => {
+    const now = Date.now();
+    if (now - lastSent.current < TYPING_POLL_MS) return;
+    lastSent.current = now;
+    conversationsRepository.sendTyping(conversationId).catch(() => undefined);
+  }, [conversationId]);
 }
 
 export function useAttachmentUrl(attachmentId: string, enabled: boolean) {

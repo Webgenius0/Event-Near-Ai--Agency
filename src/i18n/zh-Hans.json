@@ -1243,6 +1243,7 @@
       "tabFamilies": "家庭",
       "tabCompanions": "陪伴员",
       "readReceipt": "已读",
+      "typing": "{name}正在输入…",
       "attachPhotoButton": "添加照片",
       "composerPlaceholderShort": "输入消息...",
       "breadcrumbEmpty": "消息 — 空状态",

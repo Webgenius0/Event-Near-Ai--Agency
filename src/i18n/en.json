@@ -1243,6 +1243,7 @@
       "tabFamilies": "Families",
       "tabCompanions": "Companions",
       "readReceipt": "Read",
+      "typing": "{name} is typing…",
       "attachPhotoButton": "Attach photo",
       "composerPlaceholderShort": "Write a message...",
       "breadcrumbEmpty": "Messages — Empty",

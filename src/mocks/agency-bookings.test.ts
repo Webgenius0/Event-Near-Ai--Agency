@@ -123,4 +123,25 @@ describe('agency services (G-27–G-34)', () => {
     expect((await errorOf(agencyRepository.service(LOTUS_SERVICE))).code).toBe('NOT_FOUND');
     expect((await errorOf(agencyRepository.updateService(LOTUS_SERVICE, { status: 'inactive' }))).code).toBe('NOT_FOUND');
   });
+
+  it('refund after the visit: part, then the rest; too much is 422, nothing left is 409', async () => {
+    await signIn(HUDSON_ADMIN);
+    const before = await agencyRepository.booking(COMPLETED);
+    const total = before.refundable_cents ?? 0;
+    expect(total).toBeGreaterThan(0);
+    expect(before.allowed_actions).toContain('refund');
+
+    const part = await agencyRepository.refundBooking(COMPLETED, { amount_cents: 1000, note: 'Companion was 40 minutes late' }, 'key-refund-1');
+    expect(part.payment_status).toBe('partially_refunded');
+    expect(part.refundable_cents).toBe(total - 1000);
+    expect(part.status).toBe('completed');
+
+    const tooMuch = await errorOf(agencyRepository.refundBooking(COMPLETED, { amount_cents: total, note: null }, 'key-refund-2'));
+    expect(tooMuch.fieldErrors.amount_cents?.[0]).toBeTruthy();
+
+    const rest = await agencyRepository.refundBooking(COMPLETED, { amount_cents: total - 1000, note: null }, 'key-refund-3');
+    expect(rest.payment_status).toBe('refunded');
+    expect(rest.allowed_actions).not.toContain('refund');
+    expect((await errorOf(agencyRepository.refundBooking(COMPLETED, { amount_cents: 1, note: null }, 'key-refund-4'))).code).toBe('CONFLICT');
+  });
 });

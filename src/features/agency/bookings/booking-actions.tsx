@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import { AlertTriangle, CalendarClock, Check, MessagesSquare, UserRoundCheck, X } from 'lucide-react';
+import { AlertTriangle, CalendarClock, Check, MessagesSquare, RotateCcw, UserRoundCheck, X } from 'lucide-react';
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import { Button, buttonClasses } from '@/components/ui/button';
@@ -15,16 +15,16 @@ import { isApiError } from '@/lib/api/errors';
 import { agencyRepository } from '@/lib/api/repositories/agency.repository';
 import type { AssignmentConflict, Booking, BookingAction } from '@/lib/api/types';
 import { clientNow } from '@/lib/clock';
-import { etDateOf, etLocalToUtcIso, etTimeOf, formatDateTimeET, formatDuration, formatTimeET } from '@/lib/format';
+import { etDateOf, etLocalToUtcIso, etTimeOf, formatDateTimeET, formatDuration, formatMoney, formatTimeET } from '@/lib/format';
 import type { AppLocale } from '@/lib/format';
 import { useAgencyCompanions, useAgencyMutation, useBookingConflicts, useIdempotencyKey } from '../hooks';
 
-type DialogAction = 'decline' | 'cancel' | 'assign' | 'reschedule';
+type DialogAction = 'decline' | 'cancel' | 'assign' | 'reschedule' | 'refund';
 /**
  * Agency actions in display order. Rendered only when the booking's `allowed_actions` contains them
  * (domain-lexicon §4). `message` is a link to the booking chat (G-57–G-61).
  */
-const ORDER: readonly BookingAction[] = ['confirm', 'assign', 'reschedule', 'decline', 'cancel', 'message'];
+const ORDER: readonly BookingAction[] = ['confirm', 'assign', 'reschedule', 'decline', 'cancel', 'refund', 'message'];
 const HARD: readonly AssignmentConflict['kind'][] = ['own_booking', 'unavailable'];
 
 /** Maps an action error to copy: 409 → "changed meanwhile", SLOT_UNAVAILABLE → server text, else generic. */
@@ -106,6 +106,12 @@ export function BookingActionBar({ booking, size = 'md' }: { booking: Booking; s
             {t('cancel')}
           </Button>
         )}
+        {actions.includes('refund') && (booking.refundable_cents ?? 0) > 0 && (
+          <Button size={size} variant="secondary" onClick={() => setOpen('refund')}>
+            <RotateCcw aria-hidden className="h-4 w-4" />
+            {t('refund')}
+          </Button>
+        )}
         {actions.includes('message') && booking.conversation_id && (
           <Link href={agencyConversationPath(booking.conversation_id)} className={buttonClasses({ variant: 'secondary', size: size === 'sm' ? 'sm' : 'md' })}>
             <MessagesSquare aria-hidden className="h-4 w-4" />
@@ -122,6 +128,7 @@ export function BookingActionBar({ booking, size = 'md' }: { booking: Booking; s
       {open === 'cancel' && <ReasonDialog booking={booking} kind="cancel" onClose={close} />}
       {open === 'assign' && <AssignDialog booking={booking} onClose={close} />}
       {open === 'reschedule' && <RescheduleDialog booking={booking} onClose={close} />}
+      {open === 'refund' && <RefundDialog booking={booking} onClose={close} />}
     </div>
   );
 }
@@ -166,6 +173,80 @@ function ReasonDialog({ booking, kind, onClose }: { booking: Booking; kind: 'dec
           </Button>
           <Button type="submit" variant="destructive" isLoading={action.isPending}>
             {kind === 'decline' ? t('declineConfirm') : t('cancelConfirm')}
+          </Button>
+        </div>
+      </form>
+    </Dialog>
+  );
+}
+
+/**
+ * Refund after the visit started (e.g. the companion was late): part or all of what is left goes back to the
+ * family's card through the agency's own Stripe. The booking status does not change.
+ */
+function RefundDialog({ booking, onClose }: { booking: Booking; onClose: () => void }) {
+  const t = useTranslations('agency.actions');
+  const describe = useActionError();
+  const key = useIdempotencyKey();
+  const maxCents = booking.refundable_cents ?? 0;
+  const max = formatMoney(maxCents, booking.price.currency);
+  const [amount, setAmount] = React.useState('');
+  const [note, setNote] = React.useState('');
+  const [errors, setErrors] = React.useState<{ amount?: string; note?: string; form?: string }>({});
+  const cents = /^\d+(\.\d{1,2})?$/.test(amount.trim()) ? Math.round(Number(amount.trim()) * 100) : NaN;
+  const valid = Number.isFinite(cents) && cents >= 1 && cents <= maxCents;
+  const refund = useAgencyMutation(
+    (body: { amount_cents: number; note: string | null }) => agencyRepository.refundBooking(booking.id, body, key.current()),
+    (b) => t('refunded', { amount: formatMoney(cents, b.price.currency), reference: b.reference }),
+  );
+
+  return (
+    <Dialog open onOpenChange={(next) => !next && onClose()} title={t('refundTitle', { reference: booking.reference })} description={t('refundBody', { max })}>
+      <form
+        noValidate
+        className="flex flex-col gap-base"
+        onSubmit={(e) => {
+          e.preventDefault();
+          const next: typeof errors = {};
+          if (!valid) next.amount = t('refundAmountInvalid', { max });
+          if (note.trim().length > 500) next.note = t('reasonTooLong');
+          setErrors(next);
+          if (Object.keys(next).length) return;
+          refund.mutate(
+            { amount_cents: cents, note: note.trim() || null },
+            {
+              onSettled: (_d, err) => key.settle(err ?? undefined),
+              onSuccess: onClose,
+              onError: (err) => {
+                if (isApiError(err) && err.fieldErrors.amount_cents?.[0]) return setErrors({ amount: err.fieldErrors.amount_cents[0] });
+                setErrors({ form: describe(err) });
+              },
+            },
+          );
+        }}
+      >
+        <Field id="refund-amount" label={t('refundAmount')} hint={t('refundAmountHint', { max })} error={errors.amount}>
+          {(c) => <Input {...c} inputMode="decimal" value={amount} onChange={(e) => setAmount(e.target.value)} placeholder="0.00" className="w-44" autoFocus />}
+        </Field>
+        <div>
+          <Button size="sm" variant="secondary" onClick={() => setAmount((maxCents / 100).toFixed(2))}>
+            {t('refundFull', { max })}
+          </Button>
+        </div>
+        <Field id="refund-note" label={t('refundNote')} hint={t('refundNoteHint')} error={errors.note}>
+          {(c) => <Textarea {...c} value={note} onChange={(e) => setNote(e.target.value)} maxLength={500} />}
+        </Field>
+        {errors.form && (
+          <p role="alert" className="text-sm text-danger">
+            {errors.form}
+          </p>
+        )}
+        <div className="flex flex-wrap justify-end gap-sm">
+          <Button variant="secondary" onClick={onClose}>
+            {t('close')}
+          </Button>
+          <Button type="submit" variant="destructive" isLoading={refund.isPending}>
+            {valid ? t('refundConfirm', { amount: formatMoney(cents, booking.price.currency) }) : t('refund')}
           </Button>
         </div>
       </form>

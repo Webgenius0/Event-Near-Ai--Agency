@@ -251,7 +251,8 @@
       "booking_expired": "请求已过期",
       "booking_cancelled": "预约已取消",
       "issue_resolution": "问题处理",
-      "other": "其他"
+      "other": "其他",
+      "no_show": "陪护人员未到达"
     },
     "DisputeStatus": {
       "needs_response": "需要回应",
@@ -1070,7 +1071,18 @@
       "rescheduleReason": "原因（选填）",
       "rescheduleReasonHint": "家庭用户会看到这条原因。",
       "rescheduleConfirm": "确认改期",
-      "message": "发消息"
+      "message": "发消息",
+      "refund": "退款",
+      "refundTitle": "为 {reference} 退款",
+      "refundBody": "款项将通过您的 Stripe 账户退回家庭的银行卡。最多可退 {max}。",
+      "refundAmount": "金额（美元）",
+      "refundAmountHint": "最多 {max}。探访迟到可退部分金额，也可全额退款。",
+      "refundAmountInvalid": "请输入 $0.01 至 {max} 之间的金额。",
+      "refundNote": "给家庭的备注（可选）",
+      "refundNoteHint": "例如：陪护人员迟到了 40 分钟。",
+      "refundFull": "全额退款（{max}）",
+      "refundConfirm": "退款 {amount}",
+      "refunded": "已为 {reference} 退款 {amount}。"
     },
     "schedule": {
       "title": "日程",

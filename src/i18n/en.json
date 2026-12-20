@@ -251,7 +251,8 @@
       "booking_expired": "Request expired",
       "booking_cancelled": "Booking cancelled",
       "issue_resolution": "Issue resolution",
-      "other": "Other"
+      "other": "Other",
+      "no_show": "Companion did not arrive"
     },
     "DisputeStatus": {
       "needs_response": "Response needed",
@@ -1070,7 +1071,18 @@
       "rescheduleReason": "Reason (optional)",
       "rescheduleReasonHint": "The family will see this reason.",
       "rescheduleConfirm": "Reschedule visit",
-      "message": "Message"
+      "message": "Message",
+      "refund": "Refund",
+      "refundTitle": "Refund {reference}",
+      "refundBody": "The money goes back to the family's card through your Stripe account. You can refund up to {max}.",
+      "refundAmount": "Amount (USD)",
+      "refundAmountHint": "Up to {max}. Use part of it for a late visit, or all of it.",
+      "refundAmountInvalid": "Enter an amount from $0.01 to {max}.",
+      "refundNote": "Note for the family (optional)",
+      "refundNoteHint": "For example: the companion arrived 40 minutes late.",
+      "refundFull": "Refund all ({max})",
+      "refundConfirm": "Refund {amount}",
+      "refunded": "{amount} refunded on {reference}."
     },
     "schedule": {
       "title": "Schedule",

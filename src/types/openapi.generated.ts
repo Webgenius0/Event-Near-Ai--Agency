@@ -3029,7 +3029,7 @@ export interface components {
          * @description Why a refund was issued. Refund rules themselves are TBD (README §8.4).
          * @enum {string}
          */
-        RefundReason: "booking_declined" | "booking_expired" | "booking_cancelled" | "issue_resolution" | "other";
+        RefundReason: "booking_declined" | "booking_expired" | "booking_cancelled" | "issue_resolution" | "other" | "no_show";
         /**
          * @description Chargeback status, mirrored from Stripe.
          * @enum {string}
@@ -3079,7 +3079,7 @@ export interface components {
          * @description Actions the caller may take on a booking right now, computed by the server (booking.allowed_actions). Clients render only these buttons, so the state machine is never re-implemented in the UI and no dead buttons appear.
          * @enum {string}
          */
-        BookingAction: "cancel" | "review" | "report_issue" | "message" | "confirm" | "decline" | "assign" | "reschedule" | "start_visit" | "finish_visit" | "add_visit_notes" | "add_visit_photo";
+        BookingAction: "cancel" | "review" | "report_issue" | "message" | "confirm" | "decline" | "assign" | "reschedule" | "start_visit" | "finish_visit" | "add_visit_notes" | "add_visit_photo" | "report_no_show" | "refund";
         /**
          * @description Kind of scheduling conflict returned by the agency conflict check (G-49).
          * @enum {string}
@@ -3245,6 +3245,11 @@ export interface components {
         };
         ReasonRequest: {
             reason?: string | null;
+        };
+        BookingRefundRequest: {
+            /** @description At most what is left to refund on the payment. */
+            amount_cents: number;
+            note?: string | null;
         };
         ReasonRequiredRequest: {
             reason: string;
@@ -4032,6 +4037,8 @@ export interface components {
             release_status: components["schemas"]["ReleaseStatus"];
             payment_id: string | null;
             open_issue_count: number;
+            /** @description Cents of the payment that can still be refunded (agency `refund` action; 0 when nothing is left). */
+            refundable_cents?: number;
             /** @description Detail endpoints only. */
             issues?: components["schemas"]["BookingIssue"][];
             /**

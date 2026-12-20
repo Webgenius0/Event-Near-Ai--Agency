@@ -237,10 +237,12 @@ export const RefundReason = {
   IssueResolution: 'issue_resolution',
   /** Any other reason; see the reason note. */
   Other: 'other',
+  /** The companion did not arrive; full refund (reported by the family or closed by the system). */
+  NoShow: 'no_show',
 } as const;
 export type RefundReason = (typeof RefundReason)[keyof typeof RefundReason];
 /** All RefundReason wire values in contract order (usable with z.enum). */
-export const REFUND_REASON_VALUES = ['booking_declined', 'booking_expired', 'booking_cancelled', 'issue_resolution', 'other'] as const;
+export const REFUND_REASON_VALUES = ['booking_declined', 'booking_expired', 'booking_cancelled', 'issue_resolution', 'other', 'no_show'] as const;
 export function isRefundReason(value: unknown): value is RefundReason {
   return typeof value === 'string' && (REFUND_REASON_VALUES as readonly string[]).includes(value);
 }
@@ -461,10 +463,14 @@ export const BookingAction = {
   AddVisitNotes: 'add_visit_notes',
   /** Companion: add a visit photo (agency setting on). */
   AddVisitPhoto: 'add_visit_photo',
+  /** Family: the companion did not arrive (30 minutes after the start); cancels with a full refund. */
+  ReportNoShow: 'report_no_show',
+  /** Agency: refund part or all of the payment after the visit started (e.g. the companion was late). */
+  Refund: 'refund',
 } as const;
 export type BookingAction = (typeof BookingAction)[keyof typeof BookingAction];
 /** All BookingAction wire values in contract order (usable with z.enum). */
-export const BOOKING_ACTION_VALUES = ['cancel', 'review', 'report_issue', 'message', 'confirm', 'decline', 'assign', 'reschedule', 'start_visit', 'finish_visit', 'add_visit_notes', 'add_visit_photo'] as const;
+export const BOOKING_ACTION_VALUES = ['cancel', 'review', 'report_issue', 'message', 'confirm', 'decline', 'assign', 'reschedule', 'start_visit', 'finish_visit', 'add_visit_notes', 'add_visit_photo', 'report_no_show', 'refund'] as const;
 export function isBookingAction(value: unknown): value is BookingAction {
   return typeof value === 'string' && (BOOKING_ACTION_VALUES as readonly string[]).includes(value);
 }

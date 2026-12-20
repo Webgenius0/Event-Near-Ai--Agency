@@ -9,7 +9,7 @@
  */
 import type { Schema } from '@/lib/api/types';
 import { etDateOf } from '@/lib/format';
-import { withAllowedActions } from '../allowed-actions';
+import { refundableOf, withAllowedActions } from '../allowed-actions';
 import { getDb, nextId, now, nowIso } from '../db';
 import { fail, forRole, handle, notFound, ok, validation } from '../engine';
 import type { MockContext } from '../engine';
@@ -152,6 +152,24 @@ async function cancel(ctx: MockContext): Promise<Response> {
   return respond(ctx, booking);
 }
 
+async function refund(ctx: MockContext): Promise<Response> {
+  const booking = ownBooking(ctx);
+  if (!booking) return notFound(ctx.request);
+  const body = await jsonBody<Schema<'BookingRefundRequest'>>(ctx.request);
+  if (booking.status !== 'in_progress' && booking.status !== 'completed') return fail(ctx.request, 409, 'CONFLICT');
+  const left = refundableOf(booking);
+  if (left <= 0) return fail(ctx.request, 409, 'CONFLICT');
+  const cents = body.amount_cents;
+  if (typeof cents !== 'number' || !Number.isInteger(cents) || cents < 1 || cents > left) {
+    const max = (left / 100).toFixed(2);
+    return validation(ctx.request, { amount_cents: [zhOrEn(ctx.lang, `请输入 $0.01 至 $${max} 之间的金额。`, `Enter an amount from $0.01 to $${max}.`)] });
+  }
+  booking.refundable_cents = left - cents;
+  booking.payment_status = booking.refundable_cents === 0 ? 'refunded' : 'partially_refunded';
+  audit(ctx, 'booking.refunded', 'booking', booking.id, { amount_cents: cents, ...(body.note ? { note: body.note } : {}) });
+  return respond(ctx, booking);
+}
+
 function slotTaken(ctx: MockContext): Response {
   return fail(ctx.request, 409, 'SLOT_UNAVAILABLE', {
     message: zhOrEn(ctx.lang, '该陪伴员在这个时间不可用，请选择其他陪伴员或时间。', 'This companion is not available at that time. Choose another companion or time.'),
@@ -222,4 +240,5 @@ export const agencyBookingHandlers = [
   handle('agencyAssignCompanion', assign),
   handle('agencyRescheduleBooking', reschedule),
   handle('agencyCancelBooking', cancel),
+  handle('agencyRefundBooking', refund),
 ];

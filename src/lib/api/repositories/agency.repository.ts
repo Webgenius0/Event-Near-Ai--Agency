@@ -112,6 +112,8 @@ export const agencyRepository = {
     apiClient.post<Booking>(`/agency/bookings/${id(bookingId)}/decline`, { reason }, { idempotencyKey }),
   cancelBooking: (bookingId: string, reason: string, idempotencyKey: string) =>
     apiClient.post<Booking>(`/agency/bookings/${id(bookingId)}/cancel`, { reason }, { idempotencyKey }),
+  refundBooking: (bookingId: string, body: { amount_cents: number; note: string | null }, idempotencyKey: string) =>
+    apiClient.post<Booking>(`/agency/bookings/${id(bookingId)}/refund`, body, { idempotencyKey }),
   assignCompanion: (bookingId: string, body: { companion_id: string; acknowledge_conflicts: boolean }, idempotencyKey: string) =>
     apiClient.post<Booking>(`/agency/bookings/${id(bookingId)}/assign`, body, { idempotencyKey }),
   rescheduleBooking: (bookingId: string, body: { starts_at: string; reason: string | null; acknowledge_conflicts: boolean }, idempotencyKey: string) =>

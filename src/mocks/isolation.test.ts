@@ -50,7 +50,8 @@ describe('mock tenant isolation (ISO-A) and role gate', () => {
     await signIn(HUDSON_ADMIN);
     expect((await bookingsRepository.get('agency', '1001')).allowed_actions).toEqual(['confirm', 'decline', 'reschedule', 'cancel', 'message']);
     expect((await bookingsRepository.get('agency', '1004')).allowed_actions).toEqual(['assign', 'reschedule', 'cancel', 'message']);
-    expect((await bookingsRepository.get('agency', '1009')).allowed_actions).toEqual(['message']);
+    // A completed visit with a held payment: refund (e.g. the companion was late) + the chat.
+    expect((await bookingsRepository.get('agency', '1009')).allowed_actions).toEqual(['refund', 'message']);
     await signIn(SUPER_ADMIN);
     expect((await bookingsRepository.get('admin', '1001')).allowed_actions).toEqual([]);
   });
